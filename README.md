@@ -26,6 +26,11 @@ npm run build      # static site in dist/ (works from any folder because base is
   - Riddles are in `RIDDLES`. Answers are base64-wrapped in the data so they aren't in plain sight. **The answer key is `RIDDLE-ANSWERS.md`**, and it's regenerated every time you run `npm run data`.
 - **Fog of war** (`src/lib/fog.js`): a canvas between the map and the markers. It lifts 550 m around every treasure you've found and 380 m around everywhere you've stood. Your path is saved in localStorage (`fountainhop.trail.v1`), one point per 120 m moved. It can be turned off with the Fog toggle.
 - **Mysteries**: every list entry without a location. Tap "📸 Found it!" and take a photo, and the pin drops at your GPS position. These pins are saved only on the device for now (`fountainhop.mine.v1`, photos shrunk to about 560 px JPEG). Moving them to a backend is the next step for sharing and voting.
+- **Accounts (18+ only)**: optional sign-in with an emailed link, via Supabase (`src/lib/cloud.js`, `src/components/AccountModal.jsx`).
+  - Players must tick "I am 18 or older" before a link is sent. That's saved on the account, and the database rules in `supabase/schema.sql` refuse saves from any account without it.
+  - Signed-in progress (stars, riddles, fog trail, mystery pins) is saved to the `saves` table. Mystery photos go to the private `photos` bucket. On first sign-in, this device's progress is merged in, so nothing is lost.
+  - Players can delete their own account and photos.
+  - Setup: run `supabase/schema.sql` in the Supabase SQL Editor and put the public key in `src/lib/cloud.js` (or set `VITE_SUPABASE_ANON_KEY`). Without a key the sign-in button is hidden and the app works as before.
 - **Areas**: colors and emoji are set in `src/lib/util.js` (`AREAS`). Neighborhood borders come later.
 
 ## Next ideas

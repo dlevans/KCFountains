@@ -7,6 +7,8 @@ import { FILTER_KINDS, KINDS, decodeSecret } from './lib/kinds.js';
 import FountainCard from './components/FountainCard.jsx';
 import ListPanel from './components/ListPanel.jsx';
 import ChartModal from './components/ChartModal.jsx';
+import AccountModal from './components/AccountModal.jsx';
+import { cloudEnabled, deletePhoto, isAdult, loadSave, mergeSaves, signOut, supabase, writeSave } from './lib/cloud.js';
 
 const MINE_KEY = 'fountainhop.mine.v1';
 const TRAIL_KEY = 'fountainhop.trail.v1';
@@ -104,6 +106,76 @@ export default function App() {
   const setShow = (k) => setShowRaw(show === k && k !== 'all' ? 'all' : k);
 
   useEffect(() => saveVisits(visits), [visits]);
+
+  // ---- Accounts (adults only) and cloud saves
+  const [user, setUser] = useState(null);
+  const [sync, setSync] = useState('off');
+  const [showAccount, setShowAccount] = useState(false);
+  const [accountNotice, setAccountNotice] = useState(null);
+  const cloudReady = useRef(false);
+  const latest = useRef();
+  latest.current = { visits, riddles: riddleState, trail, pins: mine };
+
+  useEffect(() => {
+    if (!cloudEnabled) return;
+    supabase.auth.getSession().then(({ data }) => setUser(data.session?.user ?? null));
+    const { data } = supabase.auth.onAuthStateChange((_e, session) => setUser(session?.user ?? null));
+    return () => data.subscription.unsubscribe();
+  }, []);
+
+  const applySave = (s) => {
+    setVisits(s.visits);
+    setRiddleState(s.riddles);
+    setTrail(s.trail);
+    saveJSON(TRAIL_KEY, s.trail);
+    setMine(s.pins);
+    saveJSON(MINE_KEY, s.pins);
+  };
+
+  // On sign-in: combine this device's progress with the account's, then keep saving
+  const userId = user?.id;
+  useEffect(() => {
+    cloudReady.current = false;
+    if (!user) return setSync('off');
+    if (!isAdult(user)) {
+      signOut();
+      setAccountNotice('Accounts are for adults 18 and older. Please confirm your age to sign in.');
+      setShowAccount(true);
+      return;
+    }
+    let live = true;
+    setSync('loading');
+    loadSave(user.id)
+      .then((cloud) => {
+        if (!live) return;
+        applySave(mergeSaves(latest.current, cloud));
+        cloudReady.current = true;
+        setSync('saving');
+      })
+      .catch(() => live && setSync('error'));
+    return () => void (live = false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [userId]);
+
+  useEffect(() => {
+    if (!cloudReady.current || !userId) return;
+    setSync('saving');
+    const t = setTimeout(async () => {
+      try {
+        const pins = await writeSave(userId, latest.current);
+        // Remember where newly uploaded photos live
+        if (pins.some((p, i) => p.photo?.path !== mine[i]?.photo?.path)) {
+          setMine(pins);
+          saveJSON(MINE_KEY, pins);
+        }
+        setSync('saved');
+      } catch {
+        setSync('error');
+      }
+    }, 1500);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [userId, visits, riddleState, trail, mine]);
   useEffect(() => () => watchId.current != null && navigator.geolocation.clearWatch(watchId.current), []);
 
   // Remember everywhere you've stood, so the fog stays lifted there
@@ -228,6 +300,7 @@ export default function App() {
   };
 
   const unchart = (f) => {
+    if (userId) deletePhoto(f.photo?.path);
     const next = mine.filter((m) => m.id !== f.id);
     saveJSON(MINE_KEY, next);
     setMine(next);
@@ -294,6 +367,15 @@ export default function App() {
       {/* Side buttons */}
       <div className="tools">
         <button className="fab" onClick={() => openList('map')} title="Field guide (list)">📜</button>
+        {cloudEnabled && (
+          <button
+            className={`fab fab--wide ${user ? 'fab--on' : ''}`}
+            onClick={() => setShowAccount(true)}
+            title={user ? `Signed in as ${user.email}` : 'Sign in to save your progress (18+)'}
+          >
+            {user ? (sync === 'error' ? '⚠️ Saved here' : sync === 'saved' ? '☁️ Saved' : '🔄 Saving') : '🔐 Sign in'}
+          </button>
+        )}
         <button className={`fab ${locating ? 'fab--busy' : ''}`} onClick={() => locate(true)} title="Where am I?">
           🤠
         </button>
@@ -380,6 +462,18 @@ export default function App() {
           onLocate={() => locate(false)}
           onChart={chartMystery}
           onClose={() => setCharting(null)}
+        />
+      )}
+
+      {showAccount && (
+        <AccountModal
+          user={user}
+          sync={sync}
+          notice={accountNotice}
+          onClose={() => {
+            setShowAccount(false);
+            setAccountNotice(null);
+          }}
         />
       )}
 

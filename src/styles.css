@@ -411,3 +411,12 @@ button.chip:hover { background: color-mix(in srgb, var(--chip) 40%, white); }
 .toast--cold { background: #cfe3ea; }
 .mark--riddle .mark__icon { transform: none; }
 .riddles { list-style: none; margin: 0; padding: 0 4px 0 0; overflow-y: auto; flex: 1; }
+
+/* ---- Account / sign-in */
+.account form { display: flex; flex-direction: column; gap: 10px; }
+.account__input { width: 100%; box-sizing: border-box; margin: 4px 0 0; }
+.account__check { display: flex; gap: 10px; align-items: flex-start; text-align: left; font-size: 0.92rem; line-height: 1.35; cursor: pointer; }
+.account__check input { width: 20px; height: 20px; flex: none; margin-top: 2px; accent-color: #b5452b; }
+.account__email { font-weight: 700; word-break: break-all; }
+.account__danger { margin-top: 10px; padding: 10px; border: 2px dashed #b5452b; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; }
+.account__danger p { margin: 0; font-size: 0.9rem; }
