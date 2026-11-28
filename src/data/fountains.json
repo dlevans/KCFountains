@@ -1,0 +1,3024 @@
+{
+  "fountains": [
+    {
+      "kind": "fountain",
+      "id": "j-c-nichols-memorial-fountain",
+      "name": "J.C. Nichols Memorial Fountain",
+      "lat": 39.04262,
+      "lng": -94.58754,
+      "area": "Country Club Plaza",
+      "blurb": "The big one. Four horsemen (said to be the Mississippi, Volga, Seine and Rhine) plus kids riding dolphins. Made in France in 1910 and set up here in 1960.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/JC%20Nichols%20Fountain%20by%20Henri-L%C3%A9on%20Gr%C3%A9ber%20Kansas%20City.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:JC_Nichols_Fountain_by_Henri-L%C3%A9on_Gr%C3%A9ber_Kansas_City.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "fountain-of-bacchus",
+      "name": "Fountain of Bacchus",
+      "lat": 39.04203,
+      "lng": -94.58887,
+      "area": "Country Club Plaza",
+      "blurb": "The god of wine, cast from about 10,000 lbs of lead. Hard to miss on 47th Street.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fountain%20of%20Bacchus%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Fountain_of_Bacchus_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "neptune-fountain",
+      "name": "Neptune Fountain",
+      "lat": 39.04244,
+      "lng": -94.59047,
+      "area": "Country Club Plaza",
+      "blurb": "The sea god and his horses, at 47th & Wornall.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Neptune%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Neptune_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "mermaid-fountain",
+      "name": "Mermaid Fountain",
+      "lat": 39.04108,
+      "lng": -94.59148,
+      "area": "Country Club Plaza",
+      "blurb": "Also called the Sea Sirens, at Nichols Road & Broadway.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea%20Sirens%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Sea_Sirens_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "boy-and-frog",
+      "name": "Boy and Frog",
+      "lat": 39.04152,
+      "lng": -94.59066,
+      "area": "Country Club Plaza",
+      "blurb": "A little bronze boy and his frog, by Raffaello Romanelli of Florence.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Boy%20and%20Frog%20fountain%20by%20Raffaello%20Romanelli.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Boy_and_Frog_fountain_by_Raffaello_Romanelli.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "allen-memorial-fountain",
+      "name": "Allen Memorial Fountain",
+      "lat": 39.04147,
+      "lng": -94.59103,
+      "area": "Country Club Plaza",
+      "blurb": "A Plaza corner classic. Bring a coin.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kansas%20City%2C%20Missouri%20-%20Country%20Club%20Plaza%20-%20Allen%20Memorial%20-%20panoramio.jpg?width=640",
+        "credit": "MARELBU",
+        "license": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kansas_City,_Missouri_-_Country_Club_Plaza_-_Allen_Memorial_-_panoramio.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "pool-of-the-four-fauns",
+      "name": "Pool of the Four Fauns",
+      "lat": 39.04143,
+      "lng": -94.59131,
+      "area": "Country Club Plaza",
+      "blurb": "Four playful fauns spitting water at each other."
+    },
+    {
+      "kind": "fountain",
+      "id": "seville-light-fountain",
+      "name": "Seville Light Fountain",
+      "lat": 39.04238,
+      "lng": -94.58822,
+      "area": "Country Club Plaza",
+      "blurb": "Tiled and Spanish-flavored, like the Plaza itself."
+    },
+    {
+      "kind": "fountain",
+      "id": "diana-and-cherubs",
+      "name": "Diana and Cherubs",
+      "lat": 39.03963,
+      "lng": -94.59196,
+      "area": "Country Club Plaza",
+      "blurb": "The goddess of the hunt with cherubs, at Ward Parkway & Wornall.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana%20and%20Cherubs%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Diana_and_Cherubs_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "pomona-fountain",
+      "name": "Pomona Fountain",
+      "lat": 39.0408,
+      "lng": -94.5888,
+      "area": "Country Club Plaza",
+      "blurb": "The goddess of orchards, by Donatello Gabbrielli, near Ward Parkway & Broadway.",
+      "approx": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pomona%20Fountain%20by%20Donatello%20Gabbrielli%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Pomona_Fountain_by_Donatello_Gabbrielli_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "brush-creek-fountains",
+      "name": "Brush Creek Fountains",
+      "lat": 39.0404,
+      "lng": -94.59,
+      "area": "Country Club Plaza",
+      "blurb": "Jets of water shooting up out of Brush Creek along Ward Parkway.",
+      "approx": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fountains%20in%20Brush%20Creek%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Fountains_in_Brush_Creek_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "william-volker-memorial-fountain",
+      "name": "William Volker Memorial Fountain",
+      "lat": 39.0388,
+      "lng": -94.58129,
+      "area": "Country Club Plaza",
+      "blurb": "Carl Milles' last sculptures: St. Martin on horseback, two angels (one wearing a wristwatch!) and a sneaky little demon.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Volker%20Fountain%20Waterfall%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Volker_Fountain_Waterfall_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "adam-and-eve-fountains",
+      "name": "Adam and Eve Fountains",
+      "lat": 39.03397,
+      "lng": -94.59419,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "A matched pair of fountains in Jacob L. Loose Park."
+    },
+    {
+      "kind": "fountain",
+      "id": "laura-conyers-smith-fountain",
+      "name": "Laura Conyers Smith Fountain",
+      "lat": 39.03373,
+      "lng": -94.59534,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "Right in the middle of the Loose Park Rose Garden. Best in June.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Loose%20Park%20Rose%20Garden.jpg?width=640",
+        "credit": "Brit By Birth",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Loose_Park_Rose_Garden.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "meyer-circle-sea-horse-fountain",
+      "name": "Meyer Circle Sea Horse Fountain",
+      "lat": 39.01282,
+      "lng": -94.60233,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "A 17th-century Venetian sea horse sculpture in a roundabout on Ward Parkway.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Meyer%20Circle%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Meyer_Circle_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "ward-parkway-mirror-pool",
+      "name": "Ward Parkway Mirror Pool",
+      "lat": 39.01599,
+      "lng": -94.60215,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "A long, calm reflecting pool in the Ward Parkway median."
+    },
+    {
+      "kind": "fountain",
+      "id": "romany-fountain",
+      "name": "Romany Fountain",
+      "lat": 39.00246,
+      "lng": -94.60304,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "A quiet neighborhood fountain off Ward Parkway."
+    },
+    {
+      "kind": "fountain",
+      "id": "sixty-ninth-street-fountain",
+      "name": "Sixty-Ninth Street Fountain",
+      "lat": 39.00527,
+      "lng": -94.60286,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "Ward Parkway at 69th Street."
+    },
+    {
+      "kind": "fountain",
+      "id": "belinder-court-fountain",
+      "name": "Belinder Court Fountain",
+      "lat": 39.01226,
+      "lng": -94.61654,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "A tucked-away fountain right at the state line."
+    },
+    {
+      "kind": "fountain",
+      "id": "westwood-park-fountain",
+      "name": "Westwood Park Fountain",
+      "lat": 39.03736,
+      "lng": -94.6021,
+      "area": "Kansas Side",
+      "blurb": "Just over the line in Westwood, Kansas."
+    },
+    {
+      "kind": "fountain",
+      "id": "armour-center-fountain",
+      "name": "Armour Center Fountain",
+      "lat": 39.00359,
+      "lng": -94.59222,
+      "area": "Brookside & South",
+      "blurb": "A Brookside neighborhood favorite.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Armour%20Center%20Fountain.jpg?width=640",
+        "credit": "Heidi Pashman",
+        "license": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Armour_Center_Fountain.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "armour-green-fountain",
+      "name": "Armour Green Fountain",
+      "lat": 39.00299,
+      "lng": -94.58624,
+      "area": "Brookside & South",
+      "blurb": "On the green median along Armour Boulevard."
+    },
+    {
+      "kind": "fountain",
+      "id": "romanelli-gardens-fountain",
+      "name": "Romanelli Gardens Fountain",
+      "lat": 39.00356,
+      "lng": -94.59436,
+      "area": "Brookside & South",
+      "blurb": "Named for the Romanelli family of Florentine sculptors."
+    },
+    {
+      "kind": "fountain",
+      "id": "harold-d-rice-fountain",
+      "name": "Harold D. Rice Fountain",
+      "lat": 38.99747,
+      "lng": -94.56479,
+      "area": "Brookside & South",
+      "blurb": "A south Kansas City neighborhood fountain."
+    },
+    {
+      "kind": "fountain",
+      "id": "marlborough-plaza-fountain",
+      "name": "Marlborough Plaza Fountain",
+      "lat": 38.98407,
+      "lng": -94.56667,
+      "area": "Brookside & South",
+      "blurb": "The centerpiece of the Marlborough neighborhood."
+    },
+    {
+      "kind": "fountain",
+      "id": "thomas-h-swope-memorial-fountain",
+      "name": "Thomas H. Swope Memorial Fountain",
+      "lat": 39.00332,
+      "lng": -94.51724,
+      "area": "Swope Park",
+      "blurb": "Honors the man who gave the city Swope Park, one of the biggest city parks in the country."
+    },
+    {
+      "kind": "fountain",
+      "id": "delbert-j-haff-circle-fountain",
+      "name": "Delbert J. Haff Circle Fountain",
+      "lat": 39.00751,
+      "lng": -94.54422,
+      "area": "Swope Park",
+      "blurb": "At the Meyer Boulevard entrance to Swope Park, with sculpture by Jorgen Dreyer."
+    },
+    {
+      "kind": "fountain",
+      "id": "martha-jack-steadman-fountain",
+      "name": "Martha & Jack Steadman Fountain",
+      "lat": 39.00744,
+      "lng": -94.53343,
+      "area": "Swope Park",
+      "blurb": "Near the Kansas City Zoo. Good stop before or after a zoo trip."
+    },
+    {
+      "kind": "fountain",
+      "id": "shirley-bush-helzberg-garden-of-the-stars",
+      "name": "Shirley Bush Helzberg Garden of the Stars",
+      "lat": 39.00727,
+      "lng": -94.53183,
+      "area": "Swope Park",
+      "blurb": "A garden and fountain by Starlight Theatre."
+    },
+    {
+      "kind": "fountain",
+      "id": "henry-wollman-bloch-fountain",
+      "name": "Henry Wollman Bloch Fountain",
+      "lat": 39.08384,
+      "lng": -94.58493,
+      "area": "Union Station & Crown Center",
+      "blurb": "The big dancing-water fountain in front of Union Station.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Wollman%20Bloch%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Henry_Wollman_Bloch_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "crown-center-square-fountain",
+      "name": "Crown Center Square Fountain",
+      "lat": 39.08277,
+      "lng": -94.58149,
+      "area": "Union Station & Crown Center",
+      "blurb": "Synchronized \"dancing waters\" with jets up to 60 ft. Kids run through it all summer.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Crown%20Center%20Square%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Crown_Center_Square_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "liberty-memorial-north-fountains",
+      "name": "Liberty Memorial North Fountains",
+      "lat": 39.0815,
+      "lng": -94.58581,
+      "area": "Union Station & Crown Center",
+      "blurb": "Below the WWI Memorial, looking out at Union Station and downtown.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fountain%20at%20Liberty%20Memorial%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Fountain_at_Liberty_Memorial_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "liberty-memorial-south-fountain",
+      "name": "Liberty Memorial South Fountain",
+      "lat": 39.08043,
+      "lng": -94.58616,
+      "area": "Union Station & Crown Center",
+      "blurb": "On the quieter back side of the National WWI Museum."
+    },
+    {
+      "kind": "fountain",
+      "id": "ilus-w-davis-civic-mall-fountain",
+      "name": "Ilus W. Davis Civic Mall Fountain",
+      "lat": 39.10172,
+      "lng": -94.57783,
+      "area": "Downtown",
+      "blurb": "In the long civic park between City Hall and the courthouse."
+    },
+    {
+      "kind": "fountain",
+      "id": "sea-horse-fountain-at-city-hall",
+      "name": "Sea Horse Fountain at City Hall",
+      "lat": 39.1003,
+      "lng": -94.5786,
+      "area": "Downtown",
+      "blurb": "Hippocamps and dolphins outside City Hall.",
+      "approx": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippocamp%20and%20Dolphins%20Kansas%20City-City%20Hall.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Hippocamp_and_Dolphins_Kansas_City-City_Hall.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "muse-of-the-missouri",
+      "name": "Muse of the Missouri",
+      "lat": 39.10407,
+      "lng": -94.58311,
+      "area": "Downtown",
+      "blurb": "A bronze river goddess at 9th & Main, by Wheeler Williams."
+    },
+    {
+      "kind": "fountain",
+      "id": "kemper-memorial-fountain",
+      "name": "Kemper Memorial Fountain",
+      "lat": 39.10218,
+      "lng": -94.58324,
+      "area": "Downtown",
+      "blurb": "William T. & Charlotte Kemper Memorial, in the heart of downtown."
+    },
+    {
+      "kind": "fountain",
+      "id": "umb-waterpad-fountain",
+      "name": "UMB Waterpad Fountain",
+      "lat": 39.10146,
+      "lng": -94.58155,
+      "area": "Downtown",
+      "blurb": "A modern downtown water feature."
+    },
+    {
+      "kind": "fountain",
+      "id": "barney-allis-plaza-fountain",
+      "name": "Barney Allis Plaza Fountain",
+      "lat": 39.0998,
+      "lng": -94.5853,
+      "area": "Downtown",
+      "blurb": "In the plaza across from the Municipal Auditorium.",
+      "approx": true
+    },
+    {
+      "kind": "fountain",
+      "id": "women-s-leadership-fountain",
+      "name": "Women's Leadership Fountain",
+      "lat": 39.1036,
+      "lng": -94.5664,
+      "area": "Downtown",
+      "blurb": "The oldest fountain in the city, designed by George Kessler in 1898 at 9th & the Paseo.",
+      "approx": true
+    },
+    {
+      "kind": "fountain",
+      "id": "firefighters-fountain",
+      "name": "Firefighters Fountain",
+      "lat": 39.07151,
+      "lng": -94.59113,
+      "area": "Midtown & Westport",
+      "blurb": "Honors KC's firefighters, at 31st & Broadway.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Firefighters%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Firefighters_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "vietnam-veterans-memorial-fountain",
+      "name": "Vietnam Veterans Memorial Fountain",
+      "lat": 39.05008,
+      "lng": -94.58799,
+      "area": "Midtown & Westport",
+      "blurb": "A series of pools at Broadway & 41st in Westport.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kansas%20City%20Vietnam%20Veterans%20Memorial%20Fountain.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Kansas_City_Vietnam_Veterans_Memorial_Fountain.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "eagle-scout-memorial-fountain",
+      "name": "Eagle Scout Memorial Fountain",
+      "lat": 39.0567,
+      "lng": -94.5795,
+      "area": "Midtown & Westport",
+      "blurb": "Its sculpture came from New York's old Penn Station when it was torn down.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle%20Scout%20Memorial%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Eagle_Scout_Memorial_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "bernard-powell-memorial-fountain",
+      "name": "Bernard Powell Memorial Fountain",
+      "lat": 39.07532,
+      "lng": -94.55746,
+      "area": "Midtown & Westport",
+      "blurb": "Dedicated in 1988, with a bronze sculpture added in 1991."
+    },
+    {
+      "kind": "fountain",
+      "id": "northeast-concourse-fountain",
+      "name": "Northeast Concourse Fountain",
+      "lat": 39.11257,
+      "lng": -94.54501,
+      "area": "Northeast",
+      "blurb": "On St. John Ave. along the bluffs, with great views.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Northeast%20Concourse%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Northeast_Concourse_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "american-legion-fountain-at-budd-park",
+      "name": "American Legion Fountain at Budd Park",
+      "lat": 39.11089,
+      "lng": -94.52563,
+      "area": "Northeast",
+      "blurb": "A memorial fountain in historic Budd Park."
+    },
+    {
+      "kind": "fountain",
+      "id": "carl-j-dicapo-fountain",
+      "name": "Carl J. DiCapo Fountain",
+      "lat": 39.1188,
+      "lng": -94.53186,
+      "area": "Northeast",
+      "blurb": "Named for a longtime Northeast KC civic leader."
+    },
+    {
+      "kind": "fountain",
+      "id": "spirit-of-the-northland-fountain",
+      "name": "Spirit of the Northland Fountain",
+      "lat": 39.18078,
+      "lng": -94.57576,
+      "area": "Northland",
+      "blurb": "The big Northland Fountain at Oak Trafficway & Vivion Road.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Northland%20Fountain%20Kansas%20City%20MO.jpg?width=640",
+        "credit": "Charvex",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Northland_Fountain_Kansas_City_MO.jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "children-s-fountain",
+      "name": "Children's Fountain",
+      "lat": 39.15165,
+      "lng": -94.58025,
+      "area": "Northland",
+      "blurb": "Six bronze kids playing in the water, by Tom Corbin, at North Oak & Burlington."
+    },
+    {
+      "kind": "fountain",
+      "id": "central-park-fountain",
+      "name": "Central Park Fountain",
+      "lat": 39.22117,
+      "lng": -94.57136,
+      "area": "Northland",
+      "blurb": "In Gladstone's Central Park."
+    },
+    {
+      "kind": "fountain",
+      "id": "linden-square-fountain",
+      "name": "Linden Square Fountain",
+      "lat": 39.22115,
+      "lng": -94.57271,
+      "area": "Northland",
+      "blurb": "Gladstone's town square fountain."
+    },
+    {
+      "kind": "fountain",
+      "id": "sunken-fountain",
+      "name": "Sunken Fountain",
+      "lat": 39.17405,
+      "lng": -94.48852,
+      "area": "Northland",
+      "blurb": "A lesser-known Northland find."
+    },
+    {
+      "kind": "fountain",
+      "id": "barnes-memorial-fountain",
+      "name": "Barnes Memorial Fountain",
+      "lat": 39.24531,
+      "lng": -94.41048,
+      "area": "Northland",
+      "blurb": "Out in Liberty, Missouri."
+    },
+    {
+      "kind": "fountain",
+      "id": "water-spectacular-at-kauffman-stadium",
+      "name": "Water Spectacular at Kauffman Stadium",
+      "lat": 39.051364,
+      "lng": -94.480608,
+      "area": "East Side",
+      "blurb": "The famous outfield fountains at Royals games. You need a ticket for this one.",
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20fountains%20at%20Kauffman%20Stadium%2C%20right%20before%20fireworks.%20(5321477651).jpg?width=640",
+        "credit": "Minda Haas Kuhlmann from Omaha",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_fountains_at_Kauffman_Stadium,_right_before_fireworks._(5321477651).jpg"
+      }
+    },
+    {
+      "kind": "fountain",
+      "id": "eubank-memorial-fountain",
+      "name": "Eubank Memorial Fountain",
+      "lat": 39.01572,
+      "lng": -94.46323,
+      "area": "East Side",
+      "blurb": "Out in Raytown."
+    },
+    {
+      "kind": "fountain",
+      "id": "dwight-d-eisenhower-fountain",
+      "name": "Dwight D. Eisenhower Fountain",
+      "lat": 39.1264,
+      "lng": -94.82407,
+      "area": "Kansas Side",
+      "blurb": "Over on the Kansas side."
+    }
+  ],
+  "unmapped": [
+    "49/63 Neighborhood Fountain",
+    "5901 College Boulevard",
+    "7007 College Boulevard",
+    "7101 Tower",
+    "Adams Dairy Parkway Fountain",
+    "Aleman Court Fountain",
+    "Alfred Benjamin Memorial Fountain",
+    "American Legion Fountain at Swope Park",
+    "American War Mothers Memorial Fountain",
+    "Ameristar",
+    "Antioch Park",
+    "Boy with Frog",
+    "Brookwood Fountain",
+    "Bronze Boar Fountain",
+    "CarMax",
+    "Children at Play Wall Fountain",
+    "City of Westwood Hills",
+    "Clock Tower Plaza Fountain",
+    "Colonial Court",
+    "Commerce Bank",
+    "Commerce Bank - Country Club Plaza",
+    "Commerce Tower Sunken Garden Fountain",
+    "Court of Lions Fountains",
+    "Court of Lions Fountain II",
+    "Court of Lions Fountain III",
+    "Court of the Penguins Fountain",
+    "Crown Center Entrance Fountains",
+    "D. W. Newcomers Sons Funeral Home Fountains",
+    "Diane: Sitting",
+    "Double Monopole",
+    "E. F. Pierson Sculpture Garden Fountain",
+    "Eighth Street Fountain I",
+    "Eighth Street Fountain II",
+    "Embassy Suites Atrium Fountain",
+    "Epperson House Wall Fountain",
+    "Ewing & Muriel Kauffman Memorial Fountain",
+    "Federal Building",
+    "The Fountains Luxury Retail Center",
+    "Frank S. Land Memorial Fountain",
+    "Grandview City Hall Veterans Memorial",
+    "H & R Bloch Courtyard Fountain",
+    "Hallmark Corporate Entrance",
+    "Harry Evans Minty Memorial Fountain",
+    "Harvester KC",
+    "Helen Cuddy Memorial Rose Garden Fountain",
+    "Helen Spradling Boylan Memorial",
+    "Hillside Fountain",
+    "Hyatt Regency Crown Center",
+    "Jay Wolfe Memorial",
+    "Jefferson Pointe Apartments",
+    "Joe Dennis Park",
+    "John Knox Fountain",
+    "Kansas City Board of Trade Fountain",
+    "Kansas City Life 100-year Commemorative Plaza",
+    "Kansas City Star Fountain",
+    "Kansas City University Fountains",
+    "Kingswood Manor Fountain",
+    "Leawood City Hall Courtyard Fountain",
+    "Lenexa City Hall Fountain",
+    "Liberty Courtyard Fountain",
+    "Lighton Plaza I",
+    "Lighton Plaza II",
+    "Loose Park Lake",
+    "Marriott Kansas City Downtown",
+    "Marriott Residence Inn",
+    "Mary A. Fraser Memorial Fountain",
+    "The Meadows",
+    "A Mind Soothed at The Nelson-Atkins Museum of Art",
+    "Mission Hills City Hall",
+    "Molamphy Memorial",
+    "Nebraska Furniture Mart II",
+    "Nebraska Furniture Mart III",
+    "Newport Apartment Fountain",
+    "One Sun/34 Moons",
+    "Parkville Spirit Fountain",
+    "Parkway Towers fountain",
+    "Penn Tower Building Atrium Fountain",
+    "Prairie Village Gateway",
+    "Pratt Memorial Fountain, Dagg Park",
+    "Prospect Plaza Fountain",
+    "Providence Medical Center Fountain",
+    "Quenching Cup",
+    "R.R. Osborne Plaza",
+    "Renner Boulevard Fountains (4)",
+    "Robert H. Gillham Fountain",
+    "Rockhurst",
+    "Russell Stover Fountain",
+    "Scottish Rite Temple",
+    "Shawnee Mission Pkwy",
+    "Silverbrooke Community Waterfall",
+    "South Garden Reflecting Pool and Patio",
+    "Spirit of Freedom Fountain",
+    "Station Park Plaza",
+    "Stowers Gift of Life Fountain",
+    "Stratford Garden Park Fountain",
+    "Swan Fountain",
+    "Thousand Oaks fountain/sculpture",
+    "Three Lakes Apartments",
+    "Tomahawk Fountain",
+    "Veterans of Foreign Wars Centennial Plaza",
+    "Waterfall, Park University",
+    "Westin Crown Center Hotel Lobby Fountain",
+    "Westside Fountain",
+    "William T. Fitzsimons Memorial",
+    "Willow Lake",
+    "Wornall Road & 67th Street Fountain"
+  ],
+  "landmarks": [
+    {
+      "id": "lm-a-great-place-to-land",
+      "name": "A Great Place to Land",
+      "kind": "landmark",
+      "lat": 38.982356,
+      "lng": -94.673478,
+      "area": "Kansas Side",
+      "blurb": "A sculpture by Gary Kahle, made of steel."
+    },
+    {
+      "id": "lm-abraham-lincoln-and-his-son-tad",
+      "name": "Abraham Lincoln and his son, Tad",
+      "kind": "landmark",
+      "lat": 39.100001,
+      "lng": -94.577952,
+      "area": "Downtown",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-alfred-benjamin-memorial",
+      "name": "Alfred Benjamin Memorial",
+      "kind": "landmark",
+      "lat": 39.008402,
+      "lng": -94.535635,
+      "area": "Swope Park",
+      "blurb": "A memorial on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-american-legion-memorial-ii",
+      "name": "American Legion Memorial II",
+      "kind": "landmark",
+      "lat": 39.006803,
+      "lng": -94.539591,
+      "area": "Swope Park",
+      "blurb": "A memorial on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-andrew-drumm",
+      "name": "Andrew Drumm",
+      "kind": "landmark",
+      "lat": 39.06821,
+      "lng": -94.392387,
+      "area": "East Side",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-andrew-jackson",
+      "name": "Andrew Jackson",
+      "kind": "landmark",
+      "lat": 39.092476,
+      "lng": -94.4169,
+      "area": "East Side",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-bellerophon-taming-pegasus",
+      "name": "Bellerophon Taming Pegasus",
+      "kind": "landmark",
+      "lat": 39.04614,
+      "lng": -94.585402,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by Jacques Lipchitz (1964), made of bronze."
+    },
+    {
+      "id": "lm-blackbird",
+      "name": "Blackbird",
+      "kind": "landmark",
+      "lat": 38.974756,
+      "lng": -94.684005,
+      "area": "Kansas Side",
+      "blurb": "A statue by Larry Young, made of metal."
+    },
+    {
+      "id": "lm-bull-wall",
+      "name": "Bull Wall",
+      "kind": "landmark",
+      "lat": 39.091041,
+      "lng": -94.604587,
+      "area": "Union Station & Crown Center",
+      "blurb": "A sculpture by Robert Morris."
+    },
+    {
+      "id": "lm-cantilever-drum",
+      "name": "Cantilever Drum",
+      "kind": "landmark",
+      "lat": 39.036714,
+      "lng": -94.538152,
+      "area": "Swope Park",
+      "blurb": "A sculpture by Dick Hollander, made of steel."
+    },
+    {
+      "id": "lm-chinese-warriors",
+      "name": "Chinese Warriors",
+      "kind": "landmark",
+      "lat": 39.04063,
+      "lng": -94.590235,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-city-employees-memorial",
+      "name": "City Employees Memorial",
+      "kind": "landmark",
+      "lat": 39.101502,
+      "lng": -94.577482,
+      "area": "Downtown",
+      "blurb": "A memorial (1998), made of granite."
+    },
+    {
+      "id": "lm-cloud-gate",
+      "name": "Cloud Gate",
+      "kind": "landmark",
+      "lat": 38.901314,
+      "lng": -94.648409,
+      "area": "Kansas Side",
+      "blurb": "A sculpture on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-constrained-chaos",
+      "name": "Constrained Chaos",
+      "kind": "landmark",
+      "lat": 39.11307,
+      "lng": -94.544984,
+      "area": "Northeast",
+      "blurb": "A sculpture by Dick Jobe;Beth Nygard."
+    },
+    {
+      "id": "lm-corps-of-discovery",
+      "name": "Corps of Discovery",
+      "kind": "landmark",
+      "lat": 39.104904,
+      "lng": -94.592093,
+      "area": "Downtown",
+      "blurb": "Lewis, Clark, York, Sacagawea and Seaman the dog, looking out over the rivers from Case Park."
+    },
+    {
+      "id": "lm-crying-giant",
+      "name": "Crying Giant",
+      "kind": "landmark",
+      "lat": 39.045879,
+      "lng": -94.585386,
+      "area": "Country Club Plaza",
+      "blurb": "Tom Otterness' giant, mid-sob, outside the Kemper Museum."
+    },
+    {
+      "id": "lm-divine-mercy",
+      "name": "Divine Mercy",
+      "kind": "landmark",
+      "lat": 39.163453,
+      "lng": -94.566924,
+      "area": "Northland",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-embracing-heart",
+      "name": "Embracing Heart",
+      "kind": "landmark",
+      "lat": 38.956465,
+      "lng": -94.696296,
+      "area": "Kansas Side",
+      "blurb": "A sculpture by David Platter."
+    },
+    {
+      "id": "lm-ewing-and-muriel-kauffman",
+      "name": "Ewing and Muriel Kauffman",
+      "kind": "landmark",
+      "lat": 39.052356,
+      "lng": -94.479805,
+      "area": "East Side",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-fitzsimons-battenfeld-monument",
+      "name": "Fitzsimons-Battenfeld Monument",
+      "kind": "landmark",
+      "lat": 39.03924,
+      "lng": -94.568675,
+      "area": "Country Club Plaza",
+      "blurb": "A memorial on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-general-andrew-jackson",
+      "name": "General Andrew Jackson",
+      "kind": "landmark",
+      "lat": 39.099575,
+      "lng": -94.577967,
+      "area": "Downtown",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-george-washington-memorial",
+      "name": "George Washington Memorial",
+      "kind": "landmark",
+      "lat": 39.08453,
+      "lng": -94.582121,
+      "area": "Union Station & Crown Center",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-granada-light",
+      "name": "Granada Light",
+      "kind": "landmark",
+      "lat": 39.041446,
+      "lng": -94.593386,
+      "area": "Country Club Plaza",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-green-wings",
+      "name": "Green Wings",
+      "kind": "landmark",
+      "lat": 39.038086,
+      "lng": -94.532317,
+      "area": "Swope Park",
+      "blurb": "A sculpture by William Reed."
+    },
+    {
+      "id": "lm-harry-s-truman",
+      "name": "Harry S. Truman",
+      "kind": "landmark",
+      "lat": 39.092457,
+      "lng": -94.41594,
+      "area": "East Side",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-james-bridger-tombstone",
+      "name": "James Bridger Tombstone",
+      "kind": "landmark",
+      "lat": 39.097807,
+      "lng": -94.470808,
+      "area": "East Side",
+      "blurb": "A memorial on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-james-pendergast-memorial",
+      "name": "James Pendergast Memorial",
+      "kind": "landmark",
+      "lat": 39.104408,
+      "lng": -94.592484,
+      "area": "Downtown",
+      "blurb": "A statue by Frederick Cleveland Hibbard, made of bronze."
+    },
+    {
+      "id": "lm-jim-bridger",
+      "name": "Jim Bridger",
+      "kind": "landmark",
+      "lat": 39.053662,
+      "lng": -94.590583,
+      "area": "Midtown & Westport",
+      "blurb": "A plaque on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-large-interior-form",
+      "name": "Large Interior Form",
+      "kind": "landmark",
+      "lat": 39.042217,
+      "lng": -94.579003,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by Henry Moore."
+    },
+    {
+      "id": "lm-lt-william-fitzsimons-md",
+      "name": "Lt. William Fitzsimons, MD",
+      "kind": "landmark",
+      "lat": 39.099445,
+      "lng": -94.563761,
+      "area": "Downtown",
+      "blurb": "A memorial on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-major-murray-davis-memorial",
+      "name": "Major Murray Davis Memorial",
+      "kind": "landmark",
+      "lat": 39.054338,
+      "lng": -94.585975,
+      "area": "Midtown & Westport",
+      "blurb": "A war memorial on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-married-love",
+      "name": "Married Love",
+      "kind": "landmark",
+      "lat": 39.039927,
+      "lng": -94.591907,
+      "area": "Country Club Plaza",
+      "blurb": "Winston and Clementine Churchill, holding hands on the Plaza."
+    },
+    {
+      "id": "lm-massasoit",
+      "name": "Massasoit",
+      "kind": "landmark",
+      "lat": 39.041885,
+      "lng": -94.586206,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by Cyrus E. Dallin (1997)."
+    },
+    {
+      "id": "lm-mercury",
+      "name": "Mercury",
+      "kind": "landmark",
+      "lat": 39.040362,
+      "lng": -94.593408,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by Paul McGovney."
+    },
+    {
+      "id": "lm-monkey-business",
+      "name": "Monkey Business",
+      "kind": "landmark",
+      "lat": 39.040731,
+      "lng": -94.591178,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by Mark Lundeen (1990)."
+    },
+    {
+      "id": "lm-new-friends",
+      "name": "New Friends",
+      "kind": "landmark",
+      "lat": 39.040457,
+      "lng": -94.591188,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture (1997)."
+    },
+    {
+      "id": "lm-out-to-lunch",
+      "name": "Out to Lunch",
+      "kind": "landmark",
+      "lat": 39.042423,
+      "lng": -94.590178,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by J. Seward Johnson, Jr.."
+    },
+    {
+      "id": "lm-pegasus",
+      "name": "Pegasus",
+      "kind": "landmark",
+      "lat": 39.041119,
+      "lng": -94.591649,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by Paul McGovney."
+    },
+    {
+      "id": "lm-pierced-sky",
+      "name": "Pierced Sky",
+      "kind": "landmark",
+      "lat": 38.941492,
+      "lng": -94.667993,
+      "area": "Kansas Side",
+      "blurb": "A sculpture by Matt Kirby."
+    },
+    {
+      "id": "lm-pioneer-mother",
+      "name": "Pioneer Mother",
+      "kind": "landmark",
+      "lat": 39.077245,
+      "lng": -94.589567,
+      "area": "Union Station & Crown Center",
+      "blurb": "A pioneer mother on horseback, by A. Phimister Proctor, in Penn Valley Park."
+    },
+    {
+      "id": "lm-quiet-talk",
+      "name": "Quiet Talk",
+      "kind": "landmark",
+      "lat": 39.042462,
+      "lng": -94.59143,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by Dennis Smith (1987), made of bronze."
+    },
+    {
+      "id": "lm-rosedale-world-war-i-memorial-arch",
+      "name": "Rosedale World War I Memorial Arch",
+      "kind": "landmark",
+      "lat": 39.063854,
+      "lng": -94.615027,
+      "area": "Kansas Side",
+      "blurb": "A memorial on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-ruth",
+      "name": "Ruth",
+      "kind": "landmark",
+      "lat": 39.041679,
+      "lng": -94.589249,
+      "area": "Country Club Plaza",
+      "blurb": "A statue by Pasquale Romanelli."
+    },
+    {
+      "id": "lm-salvatore-grisafe-memorial",
+      "name": "Salvatore Grisafe Memorial",
+      "kind": "landmark",
+      "lat": 39.09405,
+      "lng": -94.56435,
+      "area": "Downtown",
+      "blurb": "A memorial on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-santa-maria-light",
+      "name": "Santa Maria Light",
+      "kind": "landmark",
+      "lat": 39.041204,
+      "lng": -94.593704,
+      "area": "Country Club Plaza",
+      "blurb": "A statue on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-sending-love-skywalk-memorial",
+      "name": "Sending Love (Skywalk Memorial)",
+      "kind": "landmark",
+      "lat": 39.085983,
+      "lng": -94.578663,
+      "area": "Union Station & Crown Center",
+      "blurb": "A sculpture by Rita Blitt, made of bronze."
+    },
+    {
+      "id": "lm-shim-sham-shimmy",
+      "name": "Shim, Sham, Shimmy",
+      "kind": "landmark",
+      "lat": 38.913272,
+      "lng": -94.669152,
+      "area": "Kansas Side",
+      "blurb": "A sculpture by David Stromeyer."
+    },
+    {
+      "id": "lm-shiva",
+      "name": "Shiva",
+      "kind": "landmark",
+      "lat": 39.0837,
+      "lng": -94.582107,
+      "area": "Union Station & Crown Center",
+      "blurb": "A swirling Alexander Calder mobile-stabile."
+    },
+    {
+      "id": "lm-sleeping-child",
+      "name": "Sleeping Child",
+      "kind": "landmark",
+      "lat": 39.04233,
+      "lng": -94.591728,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture by Paul McGovney (1963)."
+    },
+    {
+      "id": "lm-spider",
+      "name": "Spider",
+      "kind": "landmark",
+      "lat": 39.046211,
+      "lng": -94.584788,
+      "area": "Country Club Plaza",
+      "blurb": "Louise Bourgeois' huge bronze spider. Not for arachnophobes."
+    },
+    {
+      "id": "lm-the-bill-of-rights",
+      "name": "The Bill of Rights",
+      "kind": "landmark",
+      "lat": 39.103265,
+      "lng": -94.577454,
+      "area": "Downtown",
+      "blurb": "A memorial by Kwan Wu (1991), made of bronze."
+    },
+    {
+      "id": "lm-the-boy-scout",
+      "name": "The Boy Scout",
+      "kind": "landmark",
+      "lat": 38.94205,
+      "lng": -94.583789,
+      "area": "Brookside & South",
+      "blurb": "A sculpture on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-the-eagle",
+      "name": "The Eagle",
+      "kind": "landmark",
+      "lat": 39.007644,
+      "lng": -94.602694,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "A sculpture on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-the-hereford-bull",
+      "name": "The Hereford Bull",
+      "kind": "landmark",
+      "lat": 39.099428,
+      "lng": -94.594467,
+      "area": "Downtown",
+      "blurb": "A giant golden bull on a pylon in the West Bottoms, a nod to the old stockyards."
+    },
+    {
+      "id": "lm-the-hiker",
+      "name": "The Hiker",
+      "kind": "landmark",
+      "lat": 39.076588,
+      "lng": -94.587674,
+      "area": "Union Station & Crown Center",
+      "blurb": "A Spanish-American War soldier, in Penn Valley Park."
+    },
+    {
+      "id": "lm-the-needle",
+      "name": "The Needle",
+      "kind": "landmark",
+      "lat": 39.104722,
+      "lng": -94.588901,
+      "area": "Downtown",
+      "blurb": "A sculpture by Dave Stevens, made of steel."
+    },
+    {
+      "id": "lm-the-pioneers",
+      "name": "The Pioneers",
+      "kind": "landmark",
+      "lat": 39.053705,
+      "lng": -94.590634,
+      "area": "Midtown & Westport",
+      "blurb": "A statue by Tom Beard, made of bronze."
+    },
+    {
+      "id": "lm-the-scout",
+      "name": "The Scout",
+      "kind": "landmark",
+      "lat": 39.075666,
+      "lng": -94.592798,
+      "area": "Midtown & Westport",
+      "blurb": "A Sioux scout on horseback, gazing over the whole city from Penn Valley Park. Best view in town."
+    },
+    {
+      "id": "lm-the-thinker",
+      "name": "The Thinker",
+      "kind": "landmark",
+      "lat": 39.044402,
+      "lng": -94.580991,
+      "area": "Country Club Plaza",
+      "blurb": "One of Rodin's famous Thinkers, outside the Nelson-Atkins."
+    },
+    {
+      "id": "lm-the-wagon-master",
+      "name": "The Wagon Master",
+      "kind": "landmark",
+      "lat": 39.039414,
+      "lng": -94.593118,
+      "area": "Country Club Plaza",
+      "blurb": "Honoring the wagon masters who led settlers down the Santa Fe Trail."
+    },
+    {
+      "id": "lm-thomas-hart-benton",
+      "name": "Thomas Hart Benton",
+      "kind": "landmark",
+      "lat": 39.113326,
+      "lng": -94.544286,
+      "area": "Northeast",
+      "blurb": "A stele, made of stone."
+    },
+    {
+      "id": "lm-trails-west",
+      "name": "Trails West",
+      "kind": "landmark",
+      "lat": 39.053526,
+      "lng": -94.590494,
+      "area": "Midtown & Westport",
+      "blurb": "Map embedded in plaza showing historic California, Santa Fe, and Oregon Trails routes into the western territories of the United States."
+    },
+    {
+      "id": "lm-transformed-flower",
+      "name": "Transformed Flower",
+      "kind": "landmark",
+      "lat": 39.042223,
+      "lng": -94.597017,
+      "area": "Country Club Plaza",
+      "blurb": "A sculpture on the City of Fountains Foundation's list of KC sculptures & monuments."
+    },
+    {
+      "id": "lm-triple-crown",
+      "name": "Triple Crown",
+      "kind": "landmark",
+      "lat": 39.078525,
+      "lng": -94.584116,
+      "area": "Union Station & Crown Center",
+      "blurb": "A sculpture by Kenneth Snelson (1991), made of metal."
+    },
+    {
+      "id": "lm-venetian-relief",
+      "name": "Venetian Relief",
+      "kind": "landmark",
+      "lat": 39.010297,
+      "lng": -94.60253,
+      "area": "Loose Park & Ward Parkway",
+      "blurb": "A sculpture on the City of Fountains Foundation's list of KC sculptures & monuments."
+    }
+  ],
+  "unmappedLandmarks": [
+    "A Legacy",
+    "A Young Native American",
+    "Above It All",
+    "Academic Jayhawk, Edwards Campus",
+    "An Honest Try",
+    "Andrew Drips Marker",
+    "Apparent Systems (Green Grass)",
+    "Avanim Vetseiadim",
+    "Barnacles",
+    "Ben Franklin",
+    "Bird",
+    "Bird Lives (Charlie Parker Memorial)",
+    "Birds in Flight",
+    "Blossom",
+    "Blue Spring",
+    "Bonfire and Meridian",
+    "Boy with Thorn",
+    "Bull Ridge",
+    "Butterfly Series #2",
+    "Cancer…There's Hope",
+    "Captain Rufus Ford Montgall",
+    "Cartwheel Kids",
+    "Celestial Flyways",
+    "Childhood",
+    "Children with Hanging Key",
+    "Chinese Lions",
+    "Choice",
+    "Christ and Mary",
+    "Civic Sculpture",
+    "The Clay County Veterans Memorial",
+    "Comic Book",
+    "Contemporaries",
+    "Copper Hopper Chopper",
+    "Court of the Penguins",
+    "Creek",
+    "Dancing",
+    "Dandeblome",
+    "Dawn Sentinels",
+    "DaVinci's Dream",
+    "Delight",
+    "Descent of Civilization",
+    "Dragonfly",
+    "Dreaming",
+    "Dutton Brookfield Memorial",
+    "Eagle and Nest of Eaglets",
+    "Edamame",
+    "Editorial Without Words",
+    "Elements",
+    "Empatheia",
+    "Enlightenment",
+    "Etruscan Urns 1, 2 and 3",
+    "Exposed Structures (system mapping)",
+    "Faith",
+    "Falcon",
+    "Ferro Sphere #1",
+    "Fishing Rock",
+    "For the Goal",
+    "Forma Seitz",
+    "Frank S. Land Memorial",
+    "Freedom",
+    "Friendship from Afar",
+    "Fulfillment",
+    "Garden Bell",
+    "Geese",
+    "Giving More Than You Take",
+    "Going West on the Santa Fe Trail",
+    "Golden Hedges",
+    "Gravity of Intention",
+    "Growing",
+    "Harvest Tablet",
+    "Harvester KC",
+    "Heading Home",
+    "Hope for Life",
+    "Horse",
+    "House Dreaming",
+    "Ilus Winfield Davis",
+    "Infinite Awareness",
+    "Inspiration",
+    "Inspired Child",
+    "Introspection",
+    "Invincible Spirit",
+    "Jacob L. Loose Memorial",
+    "Jazz I",
+    "Jazz II",
+    "Jazz Pantheon",
+    "Jubilee",
+    "Jet Stream",
+    "Just Imagine",
+    "Karen Slack Memorial",
+    "Le Grand Noeud (The Grand Knot)",
+    "L'Chaim: To Life",
+    "Lend a Helping Hand",
+    "Lending a Hand",
+    "Lest We Forget",
+    "Life Force",
+    "Lillith",
+    "Lionesses",
+    "Little Scoundrel",
+    "Lllooppi",
+    "Major William Bland Memorial",
+    "Man in Despair",
+    "Man on Payphone",
+    "Mark Twain – Parkville",
+    "Memorial to the Six Million",
+    "Michael Jackson",
+    "Michelangelo as a Youth Carving a Face of a Faun",
+    "Modern Communication",
+    "Monet",
+    "Mountain Monarchs",
+    "Moving the Stars",
+    "My Mind",
+    "Na Nex Se",
+    "Nessie",
+    "New Life",
+    "Nymph",
+    "Oh!",
+    "Open Book: The Life of R.R. Osborne",
+    "Organic Solidarity II",
+    "Pair of Hippos",
+    "Pair of Rhinos",
+    "Pastoral Dreamer",
+    "Patient Persistence",
+    "Peacock Dance",
+    "Police Monument I",
+    "Police Monument II",
+    "Pompeiian Urn",
+    "Pony Express",
+    "Porch Lights",
+    "Prairie Lessons",
+    "Private Wayne Miner",
+    "Protectors",
+    "Pu Songling",
+    "Putto 2x2x4",
+    "Quasarc",
+    "Reaching",
+    "Rebirth Kansas City",
+    "Red Eye",
+    "Reflective Spaces",
+    "Restless Recovery",
+    "Reverend John Wesley Williams",
+    "Rodin Rodannadanna",
+    "Run Red Run",
+    "Salute",
+    "Sanford Brown Plaza Park",
+    "Seasons",
+    "Seven Sentinels",
+    "Silver Whirlwind",
+    "Silvery Dream",
+    "Skate: A Metaphysical Park",
+    "Skyward",
+    "Solar Gantry",
+    "Solar Outpost",
+    "Soldiers and Sailors Memorial Hall",
+    "Sovereign Wings",
+    "Spirit's Delight",
+    "Spirits of Commerce and Industry",
+    "Spooked",
+    "Spring Days",
+    "Sprout",
+    "St. Michael the Archangel: Defender of the Faith",
+    "Standing Couple",
+    "Statue of Liberty – Kansas City",
+    "Statue of Liberty – Overland Park",
+    "Stella at the Spring",
+    "Strange Attractor to Kansas City",
+    "Strange Strange Sam",
+    "Summer at the Pond",
+    "Sun Chaser",
+    "Synergy",
+    "The Chinese Pioneers",
+    "The Community of Faith",
+    "The East and the West – The President and the Empress",
+    "The East and the West – The Same Man",
+    "The Exodus Family",
+    "The Golfer",
+    "The Race is Not Always to the Swift",
+    "The River",
+    "The Sentinel",
+    "The Shadow Garden",
+    "The Star",
+    "The Wind Catching Boy",
+    "The Wisdom of the East – Confucianism",
+    "Thomas J. Kiely Park",
+    "Three Figures/Fifteen Elements",
+    "Tikkun Olam",
+    "Tom Watson",
+    "Tree in the Park",
+    "Triple Blome",
+    "Twisting Steel Ribbon",
+    "Two Frogs",
+    "Untitled – 8400 Ward Parkway",
+    "Untitled – Greenwood",
+    "Untitled – Pioneer Crossing Park",
+    "Untitled – Ridgeview Road Railroad Bridge",
+    "Urban Palisades",
+    "Variance",
+    "Vast Sky",
+    "Welcome Home",
+    "Wild Flower",
+    "William B. Strang, Jr.",
+    "Women of the World (aka World on Hands)",
+    "Wood Spider",
+    "World War I and World War II Memorial (Blue Springs)",
+    "Yelloweyes Medicine Wheel",
+    "Zig Zag"
+  ],
+  "extras": [
+    {
+      "id": "mar-chouteau-s-church-st-francis-regis",
+      "kind": "marker",
+      "name": "Chouteau’s Church (St. Francis Regis)",
+      "lat": 39.100975,
+      "lng": -94.589896,
+      "blurb": "A historical marker about Chouteau’s Church (St. Francis Regis). Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-battle-of-westport-union-flanking-movement",
+      "kind": "marker",
+      "name": "Battle of Westport Union Flanking Movement",
+      "lat": 39.036266,
+      "lng": -94.598,
+      "blurb": "Soldiers sneaked around the side here to surprise the other army during the Battle of Westport.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-first-home-of-the-kansas-city-country-club",
+      "kind": "marker",
+      "name": "First Home of the Kansas City Country Club",
+      "lat": 39.033946,
+      "lng": -94.593529,
+      "blurb": "Before it was a park, this was the first home of the Kansas City Country Club.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-confederate-position",
+      "kind": "marker",
+      "name": "Confederate Position",
+      "lat": 39.035228,
+      "lng": -94.594399,
+      "blurb": "One side of the Battle of Westport (1864) held this spot.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-unread-plaque",
+      "kind": "marker",
+      "name": "Unread plaque #1",
+      "lat": 39.01296,
+      "lng": -94.571031,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Brookside & South"
+    },
+    {
+      "id": "mar-chez-les-canses-or-chouteau-s",
+      "kind": "marker",
+      "name": "Chez Les Canses or \"Chouteau's\"",
+      "lat": 39.102755,
+      "lng": -94.592411,
+      "blurb": "French fur traders set up a trading post near here in the 1820s, before Kansas City existed.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-unread-plaque-near-shirley-bush-helzberg-garden-of-the-stars",
+      "kind": "marker",
+      "name": "Unread plaque near Shirley Bush Helzberg Garden of the Stars",
+      "lat": 39.013529,
+      "lng": -94.529889,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Swope Park"
+    },
+    {
+      "id": "mar-unread-plaque-near-eagle-scout-memorial-fountain",
+      "kind": "marker",
+      "name": "Unread plaque near Eagle Scout Memorial Fountain #1",
+      "lat": 39.055799,
+      "lng": -94.579418,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-unread-plaque-near-northeast-concourse-fountain",
+      "kind": "marker",
+      "name": "Unread plaque near Northeast Concourse Fountain #1",
+      "lat": 39.106461,
+      "lng": -94.546107,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Northeast"
+    },
+    {
+      "id": "mar-unread-plaque-near-northeast-concourse-fountain-2",
+      "kind": "marker",
+      "name": "Unread plaque near Northeast Concourse Fountain #2",
+      "lat": 39.111821,
+      "lng": -94.545857,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Northeast"
+    },
+    {
+      "id": "mar-unread-plaque-near-bull-wall",
+      "kind": "marker",
+      "name": "Unread plaque near Bull Wall",
+      "lat": 39.093549,
+      "lng": -94.605125,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-battle-of-westport-action-on-the-third-day",
+      "kind": "marker",
+      "name": "Battle of Westport Action on the Third Day",
+      "lat": 39.026508,
+      "lng": -94.594743,
+      "blurb": "On the third day of the Battle of Westport (1864), soldiers fought across what is now Loose Park.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-unread-plaque-near-adam-and-eve-fountains",
+      "kind": "marker",
+      "name": "Unread plaque near Adam and Eve Fountains #1",
+      "lat": 39.029088,
+      "lng": -94.584099,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-unread-plaque-near-adam-and-eve-fountains-2",
+      "kind": "marker",
+      "name": "Unread plaque near Adam and Eve Fountains #2",
+      "lat": 39.027314,
+      "lng": -94.584652,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-mcghee-s-charge",
+      "kind": "marker",
+      "name": "McGhee's Charge",
+      "lat": 39.030205,
+      "lng": -94.592372,
+      "blurb": "A cavalry charge thundered across this ground during the Battle of Westport in 1864.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-the-french-and-the-osage",
+      "kind": "marker",
+      "name": "The French and the Osage",
+      "lat": 39.032332,
+      "lng": -94.592368,
+      "blurb": "A historical marker about The French and the Osage. Walk up and read the whole story.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-union-artillery",
+      "kind": "marker",
+      "name": "Union Artillery",
+      "lat": 39.034509,
+      "lng": -94.592455,
+      "blurb": "Cannons were lined up here during the Battle of Westport. Imagine the boom!",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-union-position",
+      "kind": "marker",
+      "name": "Union Position",
+      "lat": 39.039006,
+      "lng": -94.59485,
+      "blurb": "The other side of the Battle of Westport (1864) held this spot.",
+      "area": "Country Club Plaza"
+    },
+    {
+      "id": "mar-bent-ward-houses",
+      "kind": "marker",
+      "name": "Bent & Ward Houses",
+      "lat": 39.028245,
+      "lng": -94.601815,
+      "blurb": "A historical marker about Bent & Ward Houses. Walk up and read the whole story.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-wornall-homestead-battle-of-westport",
+      "kind": "marker",
+      "name": "Wornall Homestead - Battle of Westport",
+      "lat": 39.01665,
+      "lng": -94.592575,
+      "blurb": "In October 1864 the Battle of Westport, the biggest Civil War battle west of the Mississippi, swept right past this farmhouse.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "mar-hinkle-s-grove",
+      "kind": "marker",
+      "name": "Hinkle's Grove",
+      "lat": 39.013676,
+      "lng": -94.587176,
+      "blurb": "A historical marker about Hinkle's Grove. Walk up and read the whole story.",
+      "area": "Brookside & South"
+    },
+    {
+      "id": "mar-unread-plaque-near-armour-green-fountain",
+      "kind": "marker",
+      "name": "Unread plaque near Armour Green Fountain",
+      "lat": 39.002427,
+      "lng": -94.574629,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Brookside & South"
+    },
+    {
+      "id": "mar-unread-plaque-near-delbert-j-haff-circle-fountain",
+      "kind": "marker",
+      "name": "Unread plaque near Delbert J. Haff Circle Fountain #1",
+      "lat": 39.006875,
+      "lng": -94.557446,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Swope Park"
+    },
+    {
+      "id": "mar-unread-plaque-near-american-legion-memorial-ii",
+      "kind": "marker",
+      "name": "Unread plaque near American Legion Memorial II",
+      "lat": 39.006869,
+      "lng": -94.540588,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Swope Park"
+    },
+    {
+      "id": "mar-unread-plaque-near-delbert-j-haff-circle-fountain-2",
+      "kind": "marker",
+      "name": "Unread plaque near Delbert J. Haff Circle Fountain #2",
+      "lat": 39.01113,
+      "lng": -94.542558,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Swope Park"
+    },
+    {
+      "id": "mar-unread-plaque-near-alfred-benjamin-memorial",
+      "kind": "marker",
+      "name": "Unread plaque near Alfred Benjamin Memorial",
+      "lat": 39.012476,
+      "lng": -94.53277,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Swope Park"
+    },
+    {
+      "id": "mar-unread-plaque-2",
+      "kind": "marker",
+      "name": "Unread plaque #2",
+      "lat": 39.018322,
+      "lng": -94.530093,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Swope Park"
+    },
+    {
+      "id": "mar-truman-house",
+      "kind": "marker",
+      "name": "Truman House",
+      "lat": 39.093905,
+      "lng": -94.423626,
+      "blurb": "Harry and Bess Truman’s home. They called it the \"Summer White House.\"",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-first-baptist-church",
+      "kind": "marker",
+      "name": "First Baptist Church",
+      "lat": 39.094079,
+      "lng": -94.4211,
+      "blurb": "A historical marker about First Baptist Church. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-historic-courthouse",
+      "kind": "marker",
+      "name": "Historic Courthouse",
+      "lat": 39.092631,
+      "lng": -94.416311,
+      "blurb": "A historical marker about Historic Courthouse. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-first-battle-of-independence",
+      "kind": "marker",
+      "name": "First Battle of Independence",
+      "lat": 39.092292,
+      "lng": -94.41669,
+      "blurb": "A historical marker about First Battle of Independence. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-jackson-county-marshal-s-house-and-jail-museum",
+      "kind": "marker",
+      "name": "Jackson County Marshal's House and Jail Museum",
+      "lat": 39.093398,
+      "lng": -94.415564,
+      "blurb": "An old frontier jail you can tour. Frank James was once locked up here.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-bess-truman-birthplace",
+      "kind": "marker",
+      "name": "Bess Truman Birthplace",
+      "lat": 39.085201,
+      "lng": -94.416555,
+      "blurb": "Bess Truman, who grew up to be First Lady of the United States, was born here in 1885.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-unread-plaque-near-andrew-jackson",
+      "kind": "marker",
+      "name": "Unread plaque near Andrew Jackson #1",
+      "lat": 39.086496,
+      "lng": -94.41869,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-unread-plaque-near-harry-s-truman",
+      "kind": "marker",
+      "name": "Unread plaque near Harry S. Truman",
+      "lat": 39.093267,
+      "lng": -94.411435,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-woodson-house",
+      "kind": "marker",
+      "name": "Woodson House",
+      "lat": 39.086561,
+      "lng": -94.435937,
+      "blurb": "A historical marker about Woodson House. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-battle-line-at-railroad-cut",
+      "kind": "marker",
+      "name": "Battle Line at Railroad Cut",
+      "lat": 39.087313,
+      "lng": -94.43235,
+      "blurb": "A historical marker about Battle Line at Railroad Cut. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-unread-plaque-near-andrew-jackson-2",
+      "kind": "marker",
+      "name": "Unread plaque near Andrew Jackson #2",
+      "lat": 39.091408,
+      "lng": -94.428323,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-first-presbyterian-church",
+      "kind": "marker",
+      "name": "First Presbyterian Church",
+      "lat": 39.092547,
+      "lng": -94.421354,
+      "blurb": "A historical marker about First Presbyterian Church. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-trolley-tom",
+      "kind": "marker",
+      "name": "Trolley Tom",
+      "lat": 39.108145,
+      "lng": -94.584253,
+      "blurb": "A plaque about Kansas City’s old trolley cars. Can you find the streetcar today?",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-the-first-golf-course-in-kansas-city",
+      "kind": "marker",
+      "name": "The First Golf Course in Kansas City",
+      "lat": 39.061723,
+      "lng": -94.581385,
+      "blurb": "Kansas City’s very first golf course was right here. Fore!",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-historic-harris-kearney-house",
+      "kind": "marker",
+      "name": "Historic Harris-Kearney House",
+      "lat": 39.05389,
+      "lng": -94.587643,
+      "blurb": "A historical marker about Historic Harris-Kearney House. Walk up and read the whole story.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-lewis-and-clark-in-missouri-the-louisiana-purchase",
+      "kind": "marker",
+      "name": "Lewis and Clark in Missouri: The Louisiana Purchase",
+      "lat": 39.16731,
+      "lng": -94.386729,
+      "blurb": "A historical marker about Lewis and Clark in Missouri: The Louisiana Purchase. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-lewis-and-clark-in-missouri-the-banks-of-the-missouri",
+      "kind": "marker",
+      "name": "Lewis and Clark in Missouri: The Banks of the Missouri",
+      "lat": 39.16772,
+      "lng": -94.380893,
+      "blurb": "A historical marker about Lewis and Clark in Missouri: The Banks of the MIssouri. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-lewis-and-clark-in-missouri-hay-cabin-creek",
+      "kind": "marker",
+      "name": "Lewis and Clark in Missouri: Hay Cabin Creek",
+      "lat": 39.167542,
+      "lng": -94.378601,
+      "blurb": "A historical marker about Lewis and Clark in Missouri: Hay Cabin Creek. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-unread-plaque-near-the-hereford-bull",
+      "kind": "marker",
+      "name": "Unread plaque near The Hereford Bull",
+      "lat": 39.10174,
+      "lng": -94.601253,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-first-united-methodist-church",
+      "kind": "marker",
+      "name": "First United Methodist Church",
+      "lat": 39.092998,
+      "lng": -94.420324,
+      "blurb": "A historical marker about First United Methodist Church. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-the-minor-house",
+      "kind": "marker",
+      "name": "The Minor House",
+      "lat": 39.094474,
+      "lng": -94.419973,
+      "blurb": "A historical marker about The Minor House. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-1827-log-courthouse",
+      "kind": "marker",
+      "name": "1827 Log Courthouse",
+      "lat": 39.090962,
+      "lng": -94.416298,
+      "blurb": "A log cabin courthouse from 1827, built when this whole area was the frontier.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-hughes-house",
+      "kind": "marker",
+      "name": "Hughes House",
+      "lat": 39.083915,
+      "lng": -94.41538,
+      "blurb": "A historical marker about Hughes House. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-second-battle-of-independence-october-1864",
+      "kind": "marker",
+      "name": "Second Battle of Independence October 1864",
+      "lat": 39.093682,
+      "lng": -94.415827,
+      "blurb": "A historical marker about Second Battle of Independence October 1864. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-truman-boyhood-home",
+      "kind": "marker",
+      "name": "Truman Boyhood Home",
+      "lat": 39.096499,
+      "lng": -94.426933,
+      "blurb": "Young Harry Truman lived here as a kid, long before he became President.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-first-fireproof-building-in-independence",
+      "kind": "marker",
+      "name": "First Fireproof Building in Independence",
+      "lat": 39.092947,
+      "lng": -94.419041,
+      "blurb": "A historical marker about First Fireproof Building in Independence. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-the-city-of-independence-veterans-courtyard",
+      "kind": "marker",
+      "name": "The City of Independence Veterans Courtyard",
+      "lat": 39.093025,
+      "lng": -94.420503,
+      "blurb": "Dedicated June 5, 2004. Plaque placed by Independence Pioneers Chapter, Daughters of the American Revolution, November 11, 2009.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-first-christian-church",
+      "kind": "marker",
+      "name": "First Christian Church",
+      "lat": 39.091528,
+      "lng": -94.421203,
+      "blurb": "A historical marker about First Christian Church. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-trinity-episcopal-church",
+      "kind": "marker",
+      "name": "Trinity Episcopal Church",
+      "lat": 39.095065,
+      "lng": -94.416827,
+      "blurb": "A historical marker about Trinity Episcopal Church. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-saint-mary-s-catholic-church",
+      "kind": "marker",
+      "name": "Saint Mary's Catholic Church",
+      "lat": 39.096972,
+      "lng": -94.416719,
+      "blurb": "A historical marker about Saint Mary's Catholic Church. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-vaile-mansion",
+      "kind": "marker",
+      "name": "Vaile Mansion",
+      "lat": 39.107496,
+      "lng": -94.416483,
+      "blurb": "A historical marker about Vaile Mansion. Walk up and read the whole story.",
+      "area": "Independence"
+    },
+    {
+      "id": "mar-saint-mary-s-church",
+      "kind": "marker",
+      "name": "Saint Mary's Church",
+      "lat": 39.098266,
+      "lng": -94.574948,
+      "blurb": "A historical marker about Saint Mary's Church. Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-mill-creek-viaduct-historic-marker",
+      "kind": "marker",
+      "name": "Mill Creek Viaduct Historic Marker",
+      "lat": 39.049281,
+      "lng": -94.587982,
+      "blurb": "A historical marker about Mill Creek Viaduct Historic Marker. Walk up and read the whole story.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-steeple-of-light",
+      "kind": "marker",
+      "name": "Steeple Of Light",
+      "lat": 39.043148,
+      "lng": -94.586649,
+      "blurb": "A historical marker about Steeple Of Light. Walk up and read the whole story.",
+      "area": "Country Club Plaza"
+    },
+    {
+      "id": "mar-community-christian-church",
+      "kind": "marker",
+      "name": "Community Christian Church",
+      "lat": 39.043057,
+      "lng": -94.586587,
+      "blurb": "A historical marker about Community Christian Church. Walk up and read the whole story.",
+      "area": "Country Club Plaza"
+    },
+    {
+      "id": "mar-kansas-city-board-of-trade",
+      "kind": "marker",
+      "name": "Kansas City Board Of Trade",
+      "lat": 39.038615,
+      "lng": -94.587316,
+      "blurb": "A historical marker about Kansas City Board Of Trade. Walk up and read the whole story.",
+      "area": "Country Club Plaza"
+    },
+    {
+      "id": "mar-time-capsule-thomas-g-patterson-plaza",
+      "kind": "marker",
+      "name": "Time Capsule: Thomas G Patterson Plaza",
+      "lat": 39.054962,
+      "lng": -94.58593,
+      "blurb": "Somebody buried a time capsule here! What did they put inside? Read the plaque for clues.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-unread-plaque-near-eagle-scout-memorial-fountain-2",
+      "kind": "marker",
+      "name": "Unread plaque near Eagle Scout Memorial Fountain #2",
+      "lat": 39.060572,
+      "lng": -94.585657,
+      "blurb": "Nobody has told us what this one says yet. Go read it and find out!",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-future-farmers-of-america",
+      "kind": "marker",
+      "name": "Future Farmers of America",
+      "lat": 39.102721,
+      "lng": -94.584299,
+      "blurb": "A historical marker about Future Farmers of America. Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-the-old-french-cemetery",
+      "kind": "marker",
+      "name": "The Old French Cemetery",
+      "lat": 39.101053,
+      "lng": -94.591778,
+      "blurb": "A historical marker about The Old French Cemetery. Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-kansas-city-stock-yards",
+      "kind": "marker",
+      "name": "Kansas City Stock Yards",
+      "lat": 39.092895,
+      "lng": -94.606393,
+      "blurb": "Once one of the biggest cattle markets in the world. That’s why the giant golden bull stands nearby.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-kansas-city-streetcars-and-trolleys",
+      "kind": "marker",
+      "name": "Kansas City Streetcars And Trolleys",
+      "lat": 39.108161,
+      "lng": -94.584226,
+      "blurb": "A historical marker about Kansas City Streetcars And Trolleys. Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-general-orders-no-11",
+      "kind": "marker",
+      "name": "General Orders No 11",
+      "lat": 39.108886,
+      "lng": -94.58451,
+      "blurb": "A historical marker about General Orders No 11. Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-pacific-house-built-1868",
+      "kind": "marker",
+      "name": "Pacific House Built 1868",
+      "lat": 39.108837,
+      "lng": -94.584228,
+      "blurb": "A hotel from 1868, built when Kansas City was a rough-and-tumble river town.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-town-of-kansas",
+      "kind": "marker",
+      "name": "Town Of Kansas",
+      "lat": 39.111234,
+      "lng": -94.58373,
+      "blurb": "Kansas City started right here, as a little steamboat landing on the Missouri River.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-liberty-memorial",
+      "kind": "marker",
+      "name": "Liberty Memorial",
+      "lat": 39.083458,
+      "lng": -94.585337,
+      "blurb": "A historical marker about Liberty Memorial. Walk up and read the whole story.",
+      "area": "Union Station & Crown Center"
+    },
+    {
+      "id": "mar-restoration-of-native-grassland",
+      "kind": "marker",
+      "name": "Restoration Of Native Grassland",
+      "lat": 39.053565,
+      "lng": -94.587756,
+      "blurb": "A historical marker about Restoration Of Native Grassland. Walk up and read the whole story.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-arnold-house",
+      "kind": "marker",
+      "name": "Arnold House",
+      "lat": 39.253648,
+      "lng": -94.501522,
+      "blurb": "A historical marker about Arnold House. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-fox-cabin",
+      "kind": "marker",
+      "name": "Fox Cabin",
+      "lat": 39.253663,
+      "lng": -94.501419,
+      "blurb": "A historical marker about Fox Cabin. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-mt-ararat-baptist-church",
+      "kind": "marker",
+      "name": "Mt. Ararat Baptist Church",
+      "lat": 39.253832,
+      "lng": -94.501412,
+      "blurb": "A historical marker about Mt. Ararat Baptist Church. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-richard-thomas-coles",
+      "kind": "marker",
+      "name": "Richard Thomas Coles",
+      "lat": 39.090047,
+      "lng": -94.56763,
+      "blurb": "A historical marker about Richard Thomas Coles. Walk up and read the whole story.",
+      "area": "Union Station & Crown Center"
+    },
+    {
+      "id": "mar-the-garrison-field-house",
+      "kind": "marker",
+      "name": "The Garrison Field House",
+      "lat": 39.111,
+      "lng": -94.568759,
+      "blurb": "A historical marker about The Garrison Field House. Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-the-french-and-the-lewis-clark-expedition",
+      "kind": "marker",
+      "name": "The French and the Lewis & Clark Expedition",
+      "lat": 39.104998,
+      "lng": -94.592333,
+      "blurb": "A historical marker about The French and the Lewis & Clark Expedition. Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-lewis-and-clark-memorial",
+      "kind": "marker",
+      "name": "Lewis and Clark Memorial",
+      "lat": 39.105043,
+      "lng": -94.591823,
+      "blurb": "Lewis and Clark passed this bluff in 1804 on their way west.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-lewis-and-clark-expedition-across-missouri",
+      "kind": "marker",
+      "name": "Lewis and Clark Expedition Across Missouri",
+      "lat": 39.105185,
+      "lng": -94.592181,
+      "blurb": "A historical marker about Lewis and Clark Expedition Across Missouri. Walk up and read the whole story.",
+      "area": "Downtown"
+    },
+    {
+      "id": "mar-alexander-majors",
+      "kind": "marker",
+      "name": "Alexander Majors",
+      "lat": 39.05365,
+      "lng": -94.590615,
+      "blurb": "A historical marker about Alexander Majors. Walk up and read the whole story.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-john-calvin-mccoy",
+      "kind": "marker",
+      "name": "John Calvin McCoy",
+      "lat": 39.053655,
+      "lng": -94.590598,
+      "blurb": "A historical marker about John Calvin McCoy. Walk up and read the whole story.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-james-bridger",
+      "kind": "marker",
+      "name": "James Bridger",
+      "lat": 39.053662,
+      "lng": -94.590583,
+      "blurb": "A historical marker about James Bridger. Walk up and read the whole story.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-west-port-missouri",
+      "kind": "marker",
+      "name": "West Port, Missouri",
+      "lat": 39.053896,
+      "lng": -94.590744,
+      "blurb": "A historical marker about West Port, Missouri. Walk up and read the whole story.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-pioneer-park",
+      "kind": "marker",
+      "name": "Pioneer Park",
+      "lat": 39.053459,
+      "lng": -94.590441,
+      "blurb": "A historical marker about Pioneer Park. Walk up and read the whole story.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "mar-jumping-off-the-river",
+      "kind": "marker",
+      "name": "Jumping Off The River",
+      "lat": 39.135214,
+      "lng": -94.424727,
+      "blurb": "A historical marker about Jumping Off The RIver. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-the-lewis-and-clark-expedition",
+      "kind": "marker",
+      "name": "The Lewis and Clark Expedition",
+      "lat": 39.135156,
+      "lng": -94.42475,
+      "blurb": "A historical marker about The Lewis and Clark Expedition. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-highway-between-nations",
+      "kind": "marker",
+      "name": "Highway Between Nations",
+      "lat": 39.13477,
+      "lng": -94.42466,
+      "blurb": "A historical marker about Highway Between Nations. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-walking-west-from-missouri",
+      "kind": "marker",
+      "name": "Walking West from Missouri",
+      "lat": 39.134622,
+      "lng": -94.424716,
+      "blurb": "A historical marker about Walking West from Missouri. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-trails",
+      "kind": "marker",
+      "name": "Trails",
+      "lat": 39.134405,
+      "lng": -94.424678,
+      "blurb": "A historical marker about Trails. Walk up and read the whole story.",
+      "area": "Northland"
+    },
+    {
+      "id": "mar-byram-s-ford",
+      "kind": "marker",
+      "name": "Byram's Ford",
+      "lat": 39.017684,
+      "lng": -94.521319,
+      "blurb": "A river crossing on the Big Blue where soldiers fought during the Battle of Westport in 1864.",
+      "area": "Swope Park"
+    },
+    {
+      "id": "mar-harry-houdini-marker",
+      "kind": "marker",
+      "name": "Harry Houdini Marker",
+      "lat": 39.10212,
+      "lng": -94.58312,
+      "approx": true,
+      "blurb": "On Sept. 8, 1915, Harry Houdini hung upside down high above this corner and wriggled out of a straitjacket while a huge crowd watched. It was his first-ever suspended straitjacket escape! This marker went up in September 2026.",
+      "area": "Downtown"
+    },
+    {
+      "id": "sig-peck-s-department-store",
+      "kind": "sign",
+      "name": "Peck's Department Store",
+      "lat": 39.100839,
+      "lng": -94.583144,
+      "approx": true,
+      "blurb": "Peck's sold the first big order of dresses for Nell Donnelly in 1916. Those 16 dresses grew into Nelly Don, one of the biggest dress companies in the world! 📍 1044 Main St.",
+      "area": "Downtown"
+    },
+    {
+      "id": "sig-seiden-s-furs",
+      "kind": "sign",
+      "name": "Seiden's Furs",
+      "lat": 39.1024,
+      "lng": -94.588315,
+      "approx": true,
+      "blurb": "This building is from 1874. Its tall old sign survived a roof collapse in 2021! 📍 10th St. & Broadway",
+      "area": "Downtown"
+    },
+    {
+      "id": "sig-the-boss-boss-manufacturing-co",
+      "kind": "sign",
+      "name": "\"The Boss\" (Boss Manufacturing Co.)",
+      "lat": 39.105638,
+      "lng": -94.588157,
+      "approx": true,
+      "blurb": "They made work gloves here. Later the building roasted coffee for Folgers, so the whole neighborhood smelled like coffee! 📍 701 Broadway",
+      "area": "Downtown"
+    },
+    {
+      "id": "sig-emery-bird-thayer-co",
+      "kind": "sign",
+      "name": "Emery, Bird, Thayer Co.",
+      "lat": 39.094488,
+      "lng": -94.582363,
+      "approx": true,
+      "blurb": "A warehouse for a giant old department store, built in 1899. Its name is painted across six stories of brick. 📍 1601 Walnut St.",
+      "area": "Downtown"
+    },
+    {
+      "id": "sig-thos-corrigan-building",
+      "kind": "sign",
+      "name": "Thos. Corrigan Building",
+      "lat": 39.091758,
+      "lng": -94.582502,
+      "approx": true,
+      "blurb": "Named for an Irish immigrant who helped start KC’s first streetcar. The streetcar stops right outside today! Look for the name carved in stone. 📍 1828 Walnut St.",
+      "area": "Union Station & Crown Center"
+    },
+    {
+      "id": "sig-why-not-takhoma-biscuit",
+      "kind": "sign",
+      "name": "\"Why not Takhoma Biscuit?\"",
+      "lat": 39.111238,
+      "lng": -94.623938,
+      "approx": true,
+      "blurb": "An old ad for biscuits from the Loose-Wiles company. Yes, the same Loose family that Loose Park is named after! Look on the north and south walls. 📍 N. 6th St. & Sandusky Ave., KCK",
+      "area": "Kansas Side"
+    },
+    {
+      "id": "sig-linden-pharmacy",
+      "kind": "sign",
+      "name": "Linden Pharmacy",
+      "lat": 39.050205,
+      "lng": -94.606401,
+      "approx": true,
+      "blurb": "A faded white drugstore sign on the side of a café. Nobody remembers much about the pharmacy. A real mystery! 📍 Westport Rd. & Bell St., Midtown",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "sig-abernathy-furniture-co",
+      "kind": "sign",
+      "name": "Abernathy Furniture Co.",
+      "lat": 39.10437,
+      "lng": -94.60443,
+      "approx": true,
+      "blurb": "This furniture company was started in 1856, when Kansas wasn’t even a state yet! It might be the oldest ghost sign in town. 📍 W. 9th St. & Wyoming St. (West Bottoms)",
+      "area": "Downtown"
+    },
+    {
+      "id": "sig-askew-saddlery-co",
+      "kind": "sign",
+      "name": "Askew Saddlery Co.",
+      "lat": 39.110585,
+      "lng": -94.584919,
+      "approx": true,
+      "blurb": "They made saddles and harnesses back when everybody got around by horse. Look up! 📍 2nd St. & Delaware St. (River Market)",
+      "area": "Downtown"
+    },
+    {
+      "id": "sig-richards-conover-hardware",
+      "kind": "sign",
+      "name": "Richards & Conover Hardware",
+      "lat": 39.10783,
+      "lng": -94.585315,
+      "approx": true,
+      "blurb": "An old hardware company’s name, painted big so wagon drivers could see it from far away. 📍 5th St. & Wyandotte St. (River Market)",
+      "area": "Downtown"
+    },
+    {
+      "id": "sig-bunting-stone-hardware",
+      "kind": "sign",
+      "name": "Bunting-Stone Hardware",
+      "lat": 39.089157,
+      "lng": -94.584843,
+      "approx": true,
+      "blurb": "A faded hardware store sign in the Crossroads arts district. 📍 2012 Baltimore Ave. (Crossroads)",
+      "area": "Union Station & Crown Center"
+    },
+    {
+      "id": "loo-lookout-near-town-of-kansas",
+      "kind": "lookout",
+      "name": "Lookout near Town Of Kansas",
+      "lat": 39.113005,
+      "lng": -94.58442,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Downtown"
+    },
+    {
+      "id": "loo-african-plains-viewpoint",
+      "kind": "lookout",
+      "name": "African Plains Viewpoint",
+      "lat": 39.002161,
+      "lng": -94.522944,
+      "blurb": "A lookout inside the Kansas City Zoo (you need a zoo ticket). Who can you spot? Finding a lookout clears extra fog.",
+      "area": "Swope Park"
+    },
+    {
+      "id": "loo-secret-lookout-1",
+      "kind": "lookout",
+      "name": "Secret lookout #1",
+      "lat": 39.009441,
+      "lng": -94.685294,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Kansas Side"
+    },
+    {
+      "id": "loo-prairie-observation-deck",
+      "kind": "lookout",
+      "name": "Prairie Observation Deck",
+      "lat": 38.882534,
+      "lng": -94.570836,
+      "blurb": "Climb up and look out over the tall grass prairie. Finding a lookout clears extra fog.",
+      "area": "Brookside & South"
+    },
+    {
+      "id": "loo-elephant-overlook",
+      "kind": "lookout",
+      "name": "Elephant Overlook",
+      "lat": 39.003401,
+      "lng": -94.529234,
+      "blurb": "A lookout inside the Kansas City Zoo (you need a zoo ticket). Who can you spot? Finding a lookout clears extra fog.",
+      "area": "Swope Park"
+    },
+    {
+      "id": "loo-chimpanzee-viewpoint",
+      "kind": "lookout",
+      "name": "Chimpanzee Viewpoint",
+      "lat": 39.000534,
+      "lng": -94.519041,
+      "blurb": "A lookout inside the Kansas City Zoo (you need a zoo ticket). Who can you spot? Finding a lookout clears extra fog.",
+      "area": "Swope Park"
+    },
+    {
+      "id": "loo-lookout-near-lewis-and-clark-expedition-across-missouri",
+      "kind": "lookout",
+      "name": "Lookout near Lewis and Clark Expedition Across Missouri",
+      "lat": 39.105092,
+      "lng": -94.592209,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Downtown"
+    },
+    {
+      "id": "loo-lookout-near-the-scout",
+      "kind": "lookout",
+      "name": "Lookout near The Scout",
+      "lat": 39.075705,
+      "lng": -94.592849,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "loo-lookout-near-liberty-memorial-north-fountains",
+      "kind": "lookout",
+      "name": "Lookout near Liberty Memorial North Fountains",
+      "lat": 39.081246,
+      "lng": -94.585907,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Union Station & Crown Center"
+    },
+    {
+      "id": "loo-scarritt-point",
+      "kind": "lookout",
+      "name": "Scarritt Point",
+      "lat": 39.116714,
+      "lng": -94.543115,
+      "blurb": "A bluff in the Northeast with a big view over the river valley. There’s a history plaque here too. Finding a lookout clears extra fog.",
+      "area": "Northeast"
+    },
+    {
+      "id": "loo-secret-lookout-2",
+      "kind": "lookout",
+      "name": "Secret lookout #2",
+      "lat": 39.085761,
+      "lng": -94.357382,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Independence"
+    },
+    {
+      "id": "loo-secret-lookout-3",
+      "kind": "lookout",
+      "name": "Secret lookout #3",
+      "lat": 39.264565,
+      "lng": -94.716831,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Northland"
+    },
+    {
+      "id": "loo-secret-lookout-4",
+      "kind": "lookout",
+      "name": "Secret lookout #4",
+      "lat": 39.196692,
+      "lng": -94.677525,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Northland"
+    },
+    {
+      "id": "loo-lookout-near-sunken-fountain",
+      "kind": "lookout",
+      "name": "Lookout near Sunken Fountain",
+      "lat": 39.17505,
+      "lng": -94.486583,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Northland"
+    },
+    {
+      "id": "loo-lookout-near-jumping-off-the-river",
+      "kind": "lookout",
+      "name": "Lookout near Jumping Off The River",
+      "lat": 39.13522,
+      "lng": -94.424761,
+      "blurb": "A spot with a great view. Get up here and see how far you can look! Finding a lookout clears extra fog.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-northland",
+      "kind": "library",
+      "name": "Little Free Library, Northland #1",
+      "lat": 39.183398,
+      "lng": -94.613559,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-northland-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #2",
+      "lat": 39.202635,
+      "lng": -94.610432,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-northland-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #3",
+      "lat": 39.24796,
+      "lng": -94.411837,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-kansas-side",
+      "kind": "library",
+      "name": "Little Free Library, Kansas Side #1",
+      "lat": 38.963759,
+      "lng": -94.711484,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Kansas Side"
+    },
+    {
+      "id": "lib-little-free-library-northland-2-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #4",
+      "lat": 39.216721,
+      "lng": -94.61967,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-northland-2-2-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #5",
+      "lat": 39.217926,
+      "lng": -94.598682,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-union-station-crown-center",
+      "kind": "library",
+      "name": "Little Free Library, Union Station & Crown Center #1",
+      "lat": 39.079147,
+      "lng": -94.577186,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Union Station & Crown Center"
+    },
+    {
+      "id": "lib-little-free-library-northeast",
+      "kind": "library",
+      "name": "Little Free Library, Northeast",
+      "lat": 39.116739,
+      "lng": -94.542306,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northeast"
+    },
+    {
+      "id": "lib-little-free-library-northland-2-2-2-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #6",
+      "lat": 39.237819,
+      "lng": -94.566858,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-northland-2-2-2-2-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #7",
+      "lat": 39.23346,
+      "lng": -94.568229,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-northland-2-2-2-2-2-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #8",
+      "lat": 39.274179,
+      "lng": -94.57728,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-midtown-westport",
+      "kind": "library",
+      "name": "Little Free Library, Midtown & Westport #1",
+      "lat": 39.048578,
+      "lng": -94.560756,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "lib-little-free-library-loose-park-ward-parkway",
+      "kind": "library",
+      "name": "Little Free Library, Loose Park & Ward Parkway",
+      "lat": 39.03248,
+      "lng": -94.587561,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Loose Park & Ward Parkway"
+    },
+    {
+      "id": "lib-little-free-library-brookside-south",
+      "kind": "library",
+      "name": "Little Free Library, Brookside & South #1",
+      "lat": 38.998191,
+      "lng": -94.589181,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Brookside & South"
+    },
+    {
+      "id": "lib-little-free-library-brookside-south-2",
+      "kind": "library",
+      "name": "Little Free Library, Brookside & South #2",
+      "lat": 38.994051,
+      "lng": -94.589567,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Brookside & South"
+    },
+    {
+      "id": "lib-little-free-library-midtown-westport-2",
+      "kind": "library",
+      "name": "Little Free Library, Midtown & Westport #2",
+      "lat": 39.049767,
+      "lng": -94.58673,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "lib-little-free-library-kansas-side-2",
+      "kind": "library",
+      "name": "Little Free Library, Kansas Side #2",
+      "lat": 39.026883,
+      "lng": -94.634247,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Kansas Side"
+    },
+    {
+      "id": "lib-little-free-library-brookside-south-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Brookside & South #3",
+      "lat": 39.01632,
+      "lng": -94.583717,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Brookside & South"
+    },
+    {
+      "id": "lib-little-free-library-midtown-westport-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Midtown & Westport #3",
+      "lat": 39.060509,
+      "lng": -94.579944,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "lib-little-free-library-northland-2-2-2-2-2-2-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #9",
+      "lat": 39.221392,
+      "lng": -94.494911,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-union-station-crown-center-2",
+      "kind": "library",
+      "name": "Little Free Library, Union Station & Crown Center #2",
+      "lat": 39.079351,
+      "lng": -94.597688,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Union Station & Crown Center"
+    },
+    {
+      "id": "lib-little-free-library-northland-2-2-2-2-2-2-2-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Northland #10",
+      "lat": 39.217266,
+      "lng": -94.483141,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Northland"
+    },
+    {
+      "id": "lib-little-free-library-midtown-westport-2-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Midtown & Westport #4",
+      "lat": 39.063159,
+      "lng": -94.583477,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Midtown & Westport"
+    },
+    {
+      "id": "lib-beano-s-books-little-free-library",
+      "kind": "library",
+      "name": "Beano’s Books (Little Free Library)",
+      "lat": 38.868305,
+      "lng": -94.744938,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Kansas Side"
+    },
+    {
+      "id": "lib-little-free-library-kansas-side-2-2",
+      "kind": "library",
+      "name": "Little Free Library, Kansas Side #3",
+      "lat": 38.863802,
+      "lng": -94.757485,
+      "blurb": "A tiny library on a post. Take a book, leave a book! Bring one from home to swap.",
+      "area": "Kansas Side"
+    }
+  ],
+  "unmappedExtras": [
+    {
+      "name": "Stowe Hardware (West Bottoms)",
+      "kind": "sign"
+    },
+    {
+      "name": "Liberty Storage Co. (Union Ave., West Bottoms)",
+      "kind": "sign"
+    },
+    {
+      "name": "Westhaven Hotel",
+      "kind": "sign"
+    },
+    {
+      "name": "Townley Metal Company",
+      "kind": "sign"
+    }
+  ],
+  "riddles": [
+    {
+      "id": "rid-the-giant-birdies",
+      "title": "The Giant Birdies",
+      "lines": [
+        "A giant played badminton and swung way too hard.",
+        "Four birdies flew off and came down in a yard.",
+        "Not a yard with a fence, but a lawn green and wide,",
+        "In front of a museum with treasures inside."
+      ],
+      "hint": "Look for a huge lawn by an art museum on 45th Street.",
+      "secret": "eyJhbnN3ZXIiOiJTaHV0dGxlY29ja3MgYXQgdGhlIE5lbHNvbi1BdGtpbnMgTXVzZXVtIG9mIEFydCIsImxhdCI6MzkuMDQ0NTQsImxuZyI6LTk0LjU4MTI1LCJyYWRpdXMiOjMwMCwid2hlcmUiOiI0NTI1IE9hayBTdC4sIG9uIHRoZSBzb3V0aCBsYXduIiwiZmFjdCI6IkFydGlzdHMgQ2xhZXMgT2xkZW5idXJnIGFuZCBDb29zamUgdmFuIEJydWdnZW4gbWFkZSB0aGVzZSBnaWFudCBiaXJkaWVzIGluIDE5OTQuIEVhY2ggb25lIGlzIGFib3V0IDE4IGZlZXQgdGFsbCEiLCJhcmVhIjoiQ291bnRyeSBDbHViIFBsYXphIn0="
+    },
+    {
+      "id": "rid-the-boat-in-the-cornfield",
+      "title": "The Boat in the Cornfield",
+      "lines": [
+        "I sank in the river in 1856,",
+        "with dishes and boots and buttons and bricks.",
+        "The river moved over, and years later, still,",
+        "they dug me up from a farmer’s field."
+      ],
+      "hint": "Head to the River Market, close to the farmers market stalls.",
+      "secret": "eyJhbnN3ZXIiOiJBcmFiaWEgU3RlYW1ib2F0IE11c2V1bSIsImxhdCI6MzkuMTA5NDQsImxuZyI6LTk0LjU4MTQ1LCJyYWRpdXMiOjI1MCwid2hlcmUiOiI0MDAgR3JhbmQgQmx2ZC4sIFJpdmVyIE1hcmtldCIsImZhY3QiOiJUaGUgc3RlYW1ib2F0IEFyYWJpYSB3YXMgZm91bmQgaW4gMTk4OCBidXJpZWQgNDUgZmVldCB1bmRlciBhIEthbnNhcyBjb3JuZmllbGQsIGZ1bGwgb2YgdHJlYXN1cmUgZnJvbSB0aGUgZnJvbnRpZXIgZGF5cy4iLCJhcmVhIjoiRG93bnRvd24ifQ=="
+    },
+    {
+      "id": "rid-the-clock-in-the-grand-hall",
+      "title": "The Clock in the Grand Hall",
+      "lines": [
+        "Long ago, a thousand trains came to my doors.",
+        "My ceiling stands taller than nine stacked floors.",
+        "A great big clock hangs high in my hall.",
+        "Find me across from the tallest tower of all."
+      ],
+      "hint": "A giant train station right below the WWI Memorial hill.",
+      "secret": "eyJhbnN3ZXIiOiJVbmlvbiBTdGF0aW9uIiwibGF0IjozOS4wODQ3LCJsbmciOi05NC41ODQwNSwicmFkaXVzIjoyNTAsIndoZXJlIjoiMzAgVy4gUGVyc2hpbmcgUmQuIiwiZmFjdCI6IlVuaW9uIFN0YXRpb24gb3BlbmVkIGluIDE5MTQuIFRoZSBjZWlsaW5nIG9mIGl0cyBHcmFuZCBIYWxsIGlzIDk1IGZlZXQgaGlnaCwgYW5kIFNjaWVuY2UgQ2l0eSBpcyBpbnNpZGUhIiwiYXJlYSI6IlVuaW9uIFN0YXRpb24gJiBDcm93biBDZW50ZXIifQ=="
+    },
+    {
+      "id": "rid-books-you-can-t-check-out",
+      "title": "Books You Can’t Check Out",
+      "lines": [
+        "My books are so big that no one can read them.",
+        "Their spines are taller than a grown-up times three.",
+        "Cars park inside me. Isn’t that weird?",
+        "I’m the biggest bookshelf you ever did see."
+      ],
+      "hint": "Downtown on 10th Street, between Baltimore and Wyandotte, by the big library.",
+      "secret": "eyJhbnN3ZXIiOiJUaGUgQ29tbXVuaXR5IEJvb2tzaGVsZiAoQ2VudHJhbCBMaWJyYXJ5IHBhcmtpbmcgZ2FyYWdlKSIsImxhdCI6MzkuMTAyNDEsImxuZyI6LTk0LjU4NDg0LCJyYWRpdXMiOjIwMCwid2hlcmUiOiIxMHRoIFN0LiAmIFd5YW5kb3R0ZSBTdC4iLCJmYWN0IjoiVGhlIGdhcmFnZSBpcyB3cmFwcGVkIGluIGdpYW50IGJvb2sgc3BpbmVzLiBLYW5zYXMgQ2l0aWFucyB2b3RlZCBvbiB3aGljaCBib29rcyB0byBzaG93ISIsImFyZWEiOiJEb3dudG93biJ9"
+    },
+    {
+      "id": "rid-tuxedo-birds",
+      "title": "Tuxedo Birds",
+      "lines": [
+        "We dress up in tuxedos but never go out.",
+        "We can’t fly at all, but we swim all about.",
+        "We waddle, we dive, and we love the cold.",
+        "Find the plaza that’s named for us. (Bring a zoo ticket!)"
+      ],
+      "hint": "Inside the Kansas City Zoo, in Swope Park.",
+      "secret": "eyJhbnN3ZXIiOiJIZWx6YmVyZyBQZW5ndWluIFBsYXphIGF0IHRoZSBLYW5zYXMgQ2l0eSBab28gJiBBcXVhcml1bSIsImxhdCI6MzkuMDA2NCwibG5nIjotOTQuNTI3MDYsInJhZGl1cyI6MjUwLCJ3aGVyZSI6IkthbnNhcyBDaXR5IFpvbyAmIEFxdWFyaXVtLCA2ODAwIFpvbyBEci4iLCJmYWN0IjoiVGhlIHBlbmd1aW4gcGxhemEgaGFzIGtpbmcsIGdlbnRvbyBhbmQgb3RoZXIgcGVuZ3VpbnMgc3dpbW1pbmcgcmlnaHQgaW4gZnJvbnQgb2YgeW91LiIsImFyZWEiOiJTd29wZSBQYXJrIn0="
+    },
+    {
+      "id": "rid-the-animal-hospital-in-the-woods",
+      "title": "The Animal Hospital in the Woods",
+      "lines": [
+        "Hawks with hurt wings and owls who can’t see,",
+        "turtles and snakes come here to get free.",
+        "Some go back home and some stay to say hi.",
+        "It’s free to come in. Will you stop by?"
+      ],
+      "hint": "In Swope Park, the biggest park in the city, near the lake.",
+      "secret": "eyJhbnN3ZXIiOiJMYWtlc2lkZSBOYXR1cmUgQ2VudGVyIiwibGF0IjozOC45OTUxOCwibG5nIjotOTQuNTMyMDUsInJhZGl1cyI6MzAwLCJ3aGVyZSI6IjQ3MDEgRS4gR3JlZ29yeSBCbHZkLiwgU3dvcGUgUGFyayIsImZhY3QiOiJMYWtlc2lkZSBOYXR1cmUgQ2VudGVyIGNhcmVzIGZvciBpbmp1cmVkIHdpbGQgYW5pbWFscyBhbmQgaXMgb25lIG9mIHRoZSBsYXJnZXN0IHdpbGRsaWZlIHJlaGFiIGNlbnRlcnMgaW4gTWlzc291cmkuIiwiYXJlYSI6IlN3b3BlIFBhcmsifQ=="
+    },
+    {
+      "id": "rid-the-biscuit-family-s-roses",
+      "title": "The Biscuit Family’s Roses",
+      "lines": [
+        "A family that baked biscuits gave the city a park.",
+        "Their name’s on a ghost sign, if you look hard.",
+        "In the middle are thousands of roses in rows.",
+        "Go smell them! Which color do you like the most?"
+      ],
+      "hint": "The park is named after the Loose family, from the \"Takhoma Biscuit\" ghost sign.",
+      "secret": "eyJhbnN3ZXIiOiJUaGUgUm9zZSBHYXJkZW4gaW4gTG9vc2UgUGFyayIsImxhdCI6MzkuMDMzNzQsImxuZyI6LTk0LjU5NTI1LCJyYWRpdXMiOjI1MCwid2hlcmUiOiJMb29zZSBQYXJrLCA1MXN0IFN0LiAmIFdvcm5hbGwgUmQuIiwiZmFjdCI6Ikxvb3NlIFBhcmsgd2FzIGdpdmVuIHRvIHRoZSBjaXR5IGJ5IEVsbGEgTG9vc2UgaW4gbWVtb3J5IG9mIGhlciBodXNiYW5kIEphY29iLCBhIGNvLWZvdW5kZXIgb2YgdGhlIExvb3NlLVdpbGVzIEJpc2N1aXQgQ29tcGFueS4iLCJhcmVhIjoiTG9vc2UgUGFyayAmIFdhcmQgUGFya3dheSJ9"
+    },
+    {
+      "id": "rid-the-players-who-built-their-own-league",
+      "title": "The Players Who Built Their Own League",
+      "lines": [
+        "Long ago, some great players weren’t let in the game,",
+        "so they started their own, right here, and found fame.",
+        "Satchel threw fastballs, Buck smiled and cheered.",
+        "Find the museum where they’re remembered each year."
+      ],
+      "hint": "18th and Vine, the same neighborhood where Kansas City jazz grew up.",
+      "secret": "eyJhbnN3ZXIiOiJOZWdybyBMZWFndWVzIEJhc2ViYWxsIE11c2V1bSIsImxhdCI6MzkuMDkxNDQsImxuZyI6LTk0LjU2MjUxLCJyYWRpdXMiOjIwMCwid2hlcmUiOiIxNjE2IEUuIDE4dGggU3QuIiwiZmFjdCI6IlRoZSBOZWdybyBOYXRpb25hbCBMZWFndWUgd2FzIGZvdW5kZWQgaW4gS2Fuc2FzIENpdHkgaW4gMTkyMC4gQnVjayBP4oCZTmVpbCBoZWxwZWQgYnVpbGQgdGhpcyBtdXNldW0uIiwiYXJlYSI6IkRvd250b3duIn0="
+    },
+    {
+      "id": "rid-the-flame-that-never-burns",
+      "title": "The Flame That Never Burns",
+      "lines": [
+        "I’m a tall stone tower on top of a hill.",
+        "At night my top glows, it’s steam and light still.",
+        "Below me’s a museum about a great war,",
+        "and the best view of downtown that you ever saw."
+      ],
+      "hint": "Across the street from Union Station, up the hill.",
+      "secret": "eyJhbnN3ZXIiOiJMaWJlcnR5IE1lbW9yaWFsIFRvd2VyIChOYXRpb25hbCBXV0kgTXVzZXVtIGFuZCBNZW1vcmlhbCkiLCJsYXQiOjM5LjA4MDY4LCJsbmciOi05NC41ODYwOCwicmFkaXVzIjozMDAsIndoZXJlIjoiMiBNZW1vcmlhbCBEci4iLCJmYWN0IjoiVGhlIHRvd2VyIGlzIDIxNyBmZWV0IHRhbGwuIFRoZSBcImZsYW1lXCIgb24gdG9wIGlzIHJlYWxseSBzdGVhbSBsaXQgdXAgd2l0aCBvcmFuZ2UgbGlnaHRzLiIsImFyZWEiOiJVbmlvbiBTdGF0aW9uICYgQ3Jvd24gQ2VudGVyIn0="
+    },
+    {
+      "id": "rid-four-silver-crowns",
+      "title": "Four Silver Crowns",
+      "lines": [
+        "Four shiny crowns sit on poles in the sky.",
+        "Cars zoom on a highway beneath, way down low.",
+        "Some say they’re hairpins, some say hood ornaments.",
+        "Look up downtown, and you’ll know where to go."
+      ],
+      "hint": "On top of the big convention center downtown, Bartle Hall, near 13th Street.",
+      "secret": "eyJhbnN3ZXIiOiJTa3kgU3RhdGlvbnMgb24gdG9wIG9mIEJhcnRsZSBIYWxsIiwibGF0IjozOS4wOTc1LCJsbmciOi05NC41ODc4LCJyYWRpdXMiOjQ1MCwid2hlcmUiOiJCYXJ0bGUgSGFsbCwgMzAxIFcuIDEzdGggU3QuIiwiZmFjdCI6IlRoZSBmb3VyIHNjdWxwdHVyZXMgYnkgUi5NLiBGaXNjaGVyIHdlbnQgdXAgaW4gMTk5NC4gVGhleSB3ZXJlIGluc3BpcmVkIGJ5IHRoZSBBcnQgRGVjbyBidWlsZGluZ3Mgb2YgMTkzMHMgS2Fuc2FzIENpdHkuIiwiYXJlYSI6IkRvd250b3duIn0="
+    },
+    {
+      "id": "rid-where-the-rivers-shake-hands",
+      "title": "Where the Rivers Shake Hands",
+      "lines": [
+        "Two rivers meet here and become just one.",
+        "In 1804 two explorers camped in the sun.",
+        "They stayed for three days and wrote in their book.",
+        "Stand where the water joins up and take a look."
+      ],
+      "hint": "On the Kansas side, where the Kansas (Kaw) River flows into the Missouri.",
+      "secret": "eyJhbnN3ZXIiOiJLYXcgUG9pbnQgUGFyayIsImxhdCI6MzkuMTE2LCJsbmciOi05NC42MTAxLCJyYWRpdXMiOjMwMCwid2hlcmUiOiIxNDAzIEZhaXJmYXggVHJhZmZpY3dheSwgS2Fuc2FzIENpdHksIEthbnNhcyIsImZhY3QiOiJMZXdpcyBhbmQgQ2xhcmsgY2FtcGVkIGF0IEthdyBQb2ludCBpbiBKdW5lIDE4MDQuIFRoZXJl4oCZcyBhIGdyZWF0IHZpZXcgb2YgdGhlIGRvd250b3duIHNreWxpbmUgZnJvbSBoZXJlLiIsImFyZWEiOiJLYW5zYXMgU2lkZSJ9"
+    }
+  ]
+}

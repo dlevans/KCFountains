@@ -1,0 +1,2100 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T03:50:55Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 358050990,
+  "lat": 39.1009754,
+  "lon": -94.5898963,
+  "tags": {
+    "ele": "286",
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Chouteau’s Church (St. Francis Regis)",
+    "ref:hmdb": "86217"
+  }
+},
+{
+  "type": "node",
+  "id": 440335357,
+  "lat": 39.1130052,
+  "lon": -94.5844198,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 1236541775,
+  "lat": 39.0021610,
+  "lon": -94.5229436,
+  "tags": {
+    "direction": "90",
+    "name": "African Plains Viewpoint",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 2053535579,
+  "lat": 39.0094413,
+  "lon": -94.6852941,
+  "tags": {
+    "name": "Natural Area",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 2106040048,
+  "lat": 38.8825335,
+  "lon": -94.5708356,
+  "tags": {
+    "name": "Prairie Observation Deck",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4886782433,
+  "lat": 39.0034008,
+  "lon": -94.5292342,
+  "tags": {
+    "name": "Elephant Overlook",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4886782871,
+  "lat": 39.0026138,
+  "lon": -94.5259092,
+  "tags": {
+    "direction": "235",
+    "name": "Gorilla Overlook",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4886782887,
+  "lat": 39.0016230,
+  "lon": -94.5222938,
+  "tags": {
+    "direction": "80",
+    "name": "African Plains Viewpoint",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 4886783918,
+  "lat": 39.0005344,
+  "lon": -94.5190406,
+  "tags": {
+    "name": "Chimpanzee Viewpoint",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5155823609,
+  "lat": 39.0362657,
+  "lon": -94.5979998,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Battle of Westport Union Flanking Movement",
+    "website": "https://www.hmdb.org/marker.asp?marker=21702"
+  }
+},
+{
+  "type": "node",
+  "id": 5155899785,
+  "lat": 39.0339458,
+  "lon": -94.5935291,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "First Home of the Kansas City Country Club",
+    "website": "https://www.hmdb.org/marker.asp?marker=88252"
+  }
+},
+{
+  "type": "node",
+  "id": 5155899801,
+  "lat": 39.0352283,
+  "lon": -94.5943986,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Confederate Position",
+    "website": "https://www.hmdb.org/marker.asp?marker=21705"
+  }
+},
+{
+  "type": "node",
+  "id": 5159671530,
+  "lat": 39.0129603,
+  "lon": -94.5710307,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=30291"
+  }
+},
+{
+  "type": "node",
+  "id": 5201183012,
+  "lat": 39.1401149,
+  "lon": -94.5774354,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque"
+  }
+},
+{
+  "type": "node",
+  "id": 5207826779,
+  "lat": 39.1027554,
+  "lon": -94.5924113,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Chez Les Canses or \"Chouteau's\"",
+    "ref:hmdb": "86212"
+  }
+},
+{
+  "type": "node",
+  "id": 5207939840,
+  "lat": 39.1050918,
+  "lon": -94.5922086,
+  "tags": {
+    "direction": "180-45",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5207939841,
+  "lat": 39.1025858,
+  "lon": -94.5933861,
+  "tags": {
+    "direction": "180-10",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5207982428,
+  "lat": 39.0757050,
+  "lon": -94.5928491,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5207987645,
+  "lat": 39.0812456,
+  "lon": -94.5859066,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5218827275,
+  "lat": 39.1004387,
+  "lon": -94.5818762,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The Greater Kansas City Restaurant Association",
+    "ref:hmdb": "252036"
+  }
+},
+{
+  "type": "node",
+  "id": 5224046522,
+  "lat": 39.0135295,
+  "lon": -94.5298889,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=28381"
+  }
+},
+{
+  "type": "node",
+  "id": 5225398018,
+  "lat": 39.0557991,
+  "lon": -94.5794180,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker"
+  }
+},
+{
+  "type": "node",
+  "id": 5233840273,
+  "lat": 39.1064610,
+  "lon": -94.5461068,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=63698"
+  }
+},
+{
+  "type": "node",
+  "id": 5233840289,
+  "lat": 39.1118212,
+  "lon": -94.5458571,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=63919"
+  }
+},
+{
+  "type": "node",
+  "id": 5233840290,
+  "lat": 39.1167514,
+  "lon": -94.5430621,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Scarritt Point",
+    "website": "https://www.hmdb.org/marker.asp?marker=63921"
+  }
+},
+{
+  "type": "node",
+  "id": 5233840291,
+  "lat": 39.1167144,
+  "lon": -94.5431151,
+  "tags": {
+    "name": "Scarrit Point",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5234236637,
+  "lat": 39.0935487,
+  "lon": -94.6051255,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=86358"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364836,
+  "lat": 39.0265077,
+  "lon": -94.5947431,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Battle of Westport Action on the Third Day",
+    "website": "https://www.hmdb.org/marker.asp?marker=28110"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364843,
+  "lat": 39.0290875,
+  "lon": -94.5840988,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=69358"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364844,
+  "lat": 39.0273138,
+  "lon": -94.5846520,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=69375"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364852,
+  "lat": 39.0302053,
+  "lon": -94.5923716,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "McGhee's Charge",
+    "website": "https://www.hmdb.org/marker.asp?marker=29658"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364853,
+  "lat": 39.0323323,
+  "lon": -94.5923680,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The French and the Osage",
+    "website": "https://www.hmdb.org/marker.asp?marker=86416"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364854,
+  "lat": 39.0345087,
+  "lon": -94.5924549,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Union Artillery",
+    "website": "https://www.hmdb.org/marker.asp?marker=21708"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364855,
+  "lat": 39.0390064,
+  "lon": -94.5948500,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Union Position",
+    "website": "https://www.hmdb.org/marker.asp?marker=21725"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364856,
+  "lat": 39.0282446,
+  "lon": -94.6018149,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Bent & Ward Houses",
+    "website": "https://www.hmdb.org/marker.asp?marker=21722"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364857,
+  "lat": 39.0166496,
+  "lon": -94.5925755,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Wornall Homestead - Battle of Westport",
+    "website": "https://www.hmdb.org/marker.asp?marker=28072"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364858,
+  "lat": 39.0136758,
+  "lon": -94.5871758,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Hinkle's Grove",
+    "website": "https://www.hmdb.org/marker.asp?marker=30294"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364859,
+  "lat": 39.0024274,
+  "lon": -94.5746294,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=26692"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364861,
+  "lat": 39.0068749,
+  "lon": -94.5574455,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=28709"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364864,
+  "lat": 39.0005573,
+  "lon": -94.5703940,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave_stone",
+    "name": "Leroy Robert \"Satchel\" Paige",
+    "website": "https://www.hmdb.org/marker.asp?marker=26607"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364865,
+  "lat": 39.0068689,
+  "lon": -94.5405876,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=30301"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364866,
+  "lat": 39.0111304,
+  "lon": -94.5425577,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=30324"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364867,
+  "lat": 39.0124764,
+  "lon": -94.5327705,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=28313"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364868,
+  "lat": 39.0183221,
+  "lon": -94.5300934,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=30304"
+  }
+},
+{
+  "type": "node",
+  "id": 5253292739,
+  "lat": 39.0939052,
+  "lon": -94.4236263,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Truman House",
+    "support": "pole",
+    "website": "https://www.hmdb.org/marker.asp?marker=34731"
+  }
+},
+{
+  "type": "node",
+  "id": 5253292740,
+  "lat": 39.0940790,
+  "lon": -94.4210997,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First Baptist Church",
+    "support": "pole",
+    "website": "https://www.hmdb.org/marker.asp?marker=42881"
+  }
+},
+{
+  "type": "node",
+  "id": 5253455017,
+  "lat": 39.0926313,
+  "lon": -94.4163114,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historic Courthouse",
+    "website": "https://www.hmdb.org/marker.asp?marker=34782"
+  }
+},
+{
+  "type": "node",
+  "id": 5253455019,
+  "lat": 39.0922922,
+  "lon": -94.4166900,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "First Battle of Independence",
+    "tourism": "information",
+    "website": "https://www.hmdb.org/marker.asp?marker=34924"
+  }
+},
+{
+  "type": "node",
+  "id": 5253457333,
+  "lat": 39.0933976,
+  "lon": -94.4155644,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Jackson County Marshal's House and Jail Museum",
+    "support": "pole",
+    "website": "https://www.hmdb.org/marker.asp?marker=34808"
+  }
+},
+{
+  "type": "node",
+  "id": 5257175408,
+  "lat": 39.0852012,
+  "lon": -94.4165549,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Bess Truman Birthplace",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=144518"
+  }
+},
+{
+  "type": "node",
+  "id": 5257175409,
+  "lat": 39.0864961,
+  "lon": -94.4186900,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=34834"
+  }
+},
+{
+  "type": "node",
+  "id": 5278347144,
+  "lat": 39.0932672,
+  "lon": -94.4114352,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker"
+  }
+},
+{
+  "type": "node",
+  "id": 5297244947,
+  "lat": 39.0865610,
+  "lon": -94.4359374,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Woodson House",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 5297244950,
+  "lat": 39.0873130,
+  "lon": -94.4323501,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Battle Line at Railroad Cut",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 5297244953,
+  "lat": 39.0914075,
+  "lon": -94.4283226,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker"
+  }
+},
+{
+  "type": "node",
+  "id": 5297244957,
+  "lat": 39.0925467,
+  "lon": -94.4213542,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First Presbyterian Church",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=121823"
+  }
+},
+{
+  "type": "node",
+  "id": 5321232626,
+  "lat": 38.9515793,
+  "lon": -94.4428706,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque"
+  }
+},
+{
+  "type": "node",
+  "id": 5461141319,
+  "lat": 39.1159524,
+  "lon": -94.6100559,
+  "tags": {
+    "direction": "0-270",
+    "name": "Kaw Point",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5565475143,
+  "lat": 39.2546626,
+  "lon": -94.6006943,
+  "tags": {
+    "historic": "marker"
+  }
+},
+{
+  "type": "node",
+  "id": 6292265455,
+  "lat": 39.0962356,
+  "lon": -94.5808751,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Union Prison Collapse",
+    "ref:hmdb": "42056"
+  }
+},
+{
+  "type": "node",
+  "id": 7703141317,
+  "lat": 39.1833984,
+  "lon": -94.6135594,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "name": "Little Free Library"
+  }
+},
+{
+  "type": "node",
+  "id": 7818683624,
+  "lat": 39.2026348,
+  "lon": -94.6104321,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "check_date": "2023-09-30",
+    "name": "Little Free Library"
+  }
+},
+{
+  "type": "node",
+  "id": 8148054244,
+  "lat": 38.8787312,
+  "lon": -94.6945236,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Miller’s Wood Sports Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 8518534861,
+  "lat": 39.1081448,
+  "lon": -94.5842530,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Trolley Tom"
+  }
+},
+{
+  "type": "node",
+  "id": 8577226727,
+  "lat": 39.2479605,
+  "lon": -94.4118372,
+  "tags": {
+    "amenity": "public_bookcase",
+    "booth": "K6",
+    "covered": "booth",
+    "disused:amenity": "telephone",
+    "man_made": "telephone_box",
+    "note": "Old British red telephone kiosk now used as little book exchange",
+    "public_bookcase:type": "phone_box"
+  }
+},
+{
+  "type": "node",
+  "id": 9098525968,
+  "lat": 39.3123971,
+  "lon": -94.6826242,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "\"In 1931 Emmett Breen built Red Crown Tavern and Tourist Cabins west of here. On July 19, 1933 Platte County Sheriff Hold Coffey led a coalition of lawmen from the Platte County Sheriff's Office, Missouri Highway Patrol and the Jackson County Sheriff's Of",
+    "memorial": "plaque",
+    "name": "Former Site of Red Crown Tavern and Tourist Cabins"
+  }
+},
+{
+  "type": "node",
+  "id": 9217226237,
+  "lat": 38.9637591,
+  "lon": -94.7114840,
+  "tags": {
+    "addr:city": "Overland Park",
+    "addr:housenumber": "10901",
+    "addr:postcode": "66214",
+    "addr:state": "KS",
+    "addr:street": "West 91st Street",
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "email": "aviets@everestkc.net",
+    "name": "Little Free Library (#13406)"
+  }
+},
+{
+  "type": "node",
+  "id": 9879790128,
+  "lat": 39.2167215,
+  "lon": -94.6196699,
+  "tags": {
+    "amenity": "public_bookcase",
+    "check_date": "2024-10-20"
+  }
+},
+{
+  "type": "node",
+  "id": 9887783543,
+  "lat": 39.0617229,
+  "lon": -94.5813852,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The First Golf Course in Kansas City",
+    "support": "post"
+  }
+},
+{
+  "type": "node",
+  "id": 9960256986,
+  "lat": 39.0538900,
+  "lon": -94.5876426,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historic Harris-Kearney House",
+    "support": "post"
+  }
+},
+{
+  "type": "node",
+  "id": 9969191133,
+  "lat": 39.2179264,
+  "lon": -94.5986819,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 9978823539,
+  "lat": 39.1673104,
+  "lon": -94.3867289,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Lewis and Clark in Missouri: The Louisiana Purchase",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9978823541,
+  "lat": 39.1677199,
+  "lon": -94.3808934,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Lewis and Clark in Missouri: The Banks of the MIssouri",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 9978823543,
+  "lat": 39.1675416,
+  "lon": -94.3786011,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Lewis and Clark in Missouri: Hay Cabin Creek",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 10096678280,
+  "lat": 39.0791468,
+  "lon": -94.5771865,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 10096678285,
+  "lat": 39.0789097,
+  "lon": -94.5771983,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 10136249748,
+  "lat": 39.1167390,
+  "lon": -94.5423061,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 10236688671,
+  "lat": 39.1017395,
+  "lon": -94.6012530,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City",
+    "support": "post"
+  }
+},
+{
+  "type": "node",
+  "id": 10279071100,
+  "lat": 39.0929979,
+  "lon": -94.4203244,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First United Methodist Church",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=34749"
+  }
+},
+{
+  "type": "node",
+  "id": 10279107334,
+  "lat": 39.0944738,
+  "lon": -94.4199731,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "The Minor House",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=144551"
+  }
+},
+{
+  "type": "node",
+  "id": 10281544518,
+  "lat": 39.0909623,
+  "lon": -94.4162984,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "1827 Log Courthouse",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=117026"
+  }
+},
+{
+  "type": "node",
+  "id": 10281713803,
+  "lat": 39.0839150,
+  "lon": -94.4153801,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Hughes House",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=140405"
+  }
+},
+{
+  "type": "node",
+  "id": 10281767200,
+  "lat": 39.0936815,
+  "lon": -94.4158268,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Second Battle of Independence October 1864",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=144441"
+  }
+},
+{
+  "type": "node",
+  "id": 10284219362,
+  "lat": 39.0964993,
+  "lon": -94.4269333,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Truman Boyhood Home",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10294155828,
+  "lat": 39.0929469,
+  "lon": -94.4190408,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First Fireproof Building in Independence"
+  }
+},
+{
+  "type": "node",
+  "id": 10294155830,
+  "lat": 39.0930248,
+  "lon": -94.4205032,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Dedicated June 5, 2004. Plaque placed by Independence Pioneers Chapter, Daughters of the American Revolution, November 11, 2009.",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "The City of Independence Veterans Courtyard"
+  }
+},
+{
+  "type": "node",
+  "id": 10294395361,
+  "lat": 39.0915279,
+  "lon": -94.4212028,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First Christian Church",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=121823"
+  }
+},
+{
+  "type": "node",
+  "id": 10294537173,
+  "lat": 39.0950647,
+  "lon": -94.4168274,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Trinity Episcopal Church",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10294605440,
+  "lat": 39.0969720,
+  "lon": -94.4167195,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Saint Mary's Catholic Church",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10295523697,
+  "lat": 39.1074958,
+  "lon": -94.4164835,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Vaile Mansion",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10297518242,
+  "lat": 39.0909768,
+  "lon": -94.4172554,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque"
+  }
+},
+{
+  "type": "node",
+  "id": 10303693855,
+  "lat": 39.0825514,
+  "lon": -94.4570504,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Hill Farm and Cemetery",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10547988539,
+  "lat": 39.0982657,
+  "lon": -94.5749483,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Saint Mary's Church",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 11201431596,
+  "lat": 39.0857609,
+  "lon": -94.3573823,
+  "tags": {
+    "name": "Lookout Point",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 11229587628,
+  "lat": 39.2378192,
+  "lon": -94.5668578,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "check_date": "2026-10-24",
+    "lit": "no",
+    "name": "Little Free Library",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+},
+{
+  "type": "node",
+  "id": 11229587629,
+  "lat": 39.2334597,
+  "lon": -94.5682291,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "lit": "no",
+    "name": "Little Free Library",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+},
+{
+  "type": "node",
+  "id": 11229594885,
+  "lat": 39.2741791,
+  "lon": -94.5772800,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "lit": "no",
+    "name": "Little Free Library",
+    "operator": "North Oak Christian Church",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+},
+{
+  "type": "node",
+  "id": 11406352665,
+  "lat": 39.0492811,
+  "lon": -94.5879820,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Mill Creek Viaduct Historic Marker",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 11497927838,
+  "lat": 39.0479880,
+  "lon": -94.5903877,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "In memory Nancy Richardson RN SLCC \"These are my people\"",
+    "material": "metal",
+    "memorial": "plaque"
+  }
+},
+{
+  "type": "node",
+  "id": 11497935264,
+  "lat": 39.0479699,
+  "lon": -94.5903254,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "In Honor Of Doris And David Rubin Peggy And Michael Borkon, MD, Charitable Trust",
+    "material": "metal",
+    "memorial": "plaque",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 11497992437,
+  "lat": 39.0480135,
+  "lon": -94.5901812,
+  "tags": {
+    "description": "Attached to an artwork (not a building).",
+    "historic": "memorial",
+    "inscription": "In honor of Doris and David Rubin Peggy and Michael Borkon, MD, charitable trust",
+    "material": "metal",
+    "memorial": "plaque"
+  }
+},
+{
+  "type": "node",
+  "id": 11498029730,
+  "lat": 39.0474067,
+  "lon": -94.5907049,
+  "tags": {
+    "description": "Attached to an artwork (not to building).",
+    "historic": "memorial",
+    "inscription": "Dr. and Mrs. Geoffrey Hartzler",
+    "material": "metal",
+    "memorial": "plaque"
+  }
+},
+{
+  "type": "node",
+  "id": 11537842623,
+  "lat": 39.2645646,
+  "lon": -94.7168311,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 11557756701,
+  "lat": 39.0485781,
+  "lon": -94.5607560,
+  "tags": {
+    "amenity": "public_bookcase",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+},
+{
+  "type": "node",
+  "id": 11611089538,
+  "lat": 39.0431480,
+  "lon": -94.5866488,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Steeple Of Light"
+  }
+},
+{
+  "type": "node",
+  "id": 11611089539,
+  "lat": 39.0430571,
+  "lon": -94.5865871,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Community Christian Church"
+  }
+},
+{
+  "type": "node",
+  "id": 11611335665,
+  "lat": 39.0386147,
+  "lon": -94.5873159,
+  "tags": {
+    "fixme": "Please merge me into a nearby building",
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Board Of Trade"
+  }
+},
+{
+  "type": "node",
+  "id": 11638903186,
+  "lat": 39.0324796,
+  "lon": -94.5875606,
+  "tags": {
+    "amenity": "public_bookcase",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+},
+{
+  "type": "node",
+  "id": 11642369985,
+  "lat": 38.9981914,
+  "lon": -94.5891815,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 11642378714,
+  "lat": 38.9940509,
+  "lon": -94.5895673,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 11688511921,
+  "lat": 39.0549617,
+  "lon": -94.5859303,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Time Capsule: Thomas G Patterson Plaza"
+  }
+},
+{
+  "type": "node",
+  "id": 11688679082,
+  "lat": 39.0497667,
+  "lon": -94.5867295,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 11709003926,
+  "lat": 39.0605716,
+  "lon": -94.5856572,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "National Registry Of Historic Places"
+  }
+},
+{
+  "type": "node",
+  "id": 11838732157,
+  "lat": 39.0268826,
+  "lon": -94.6342474,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "name": "Little Free Library"
+  }
+},
+{
+  "type": "node",
+  "id": 12022788111,
+  "lat": 39.0163202,
+  "lon": -94.5837167,
+  "tags": {
+    "amenity": "public_bookcase",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+},
+{
+  "type": "node",
+  "id": 12385768555,
+  "lat": 39.0973440,
+  "lon": -94.5839287,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Metropolitan Crime Commission",
+    "ref:hmdb": "134079"
+  }
+},
+{
+  "type": "node",
+  "id": 12385842892,
+  "lat": 39.1027211,
+  "lon": -94.5842992,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Future Farmers of America",
+    "ref:hmdb": "252077"
+  }
+},
+{
+  "type": "node",
+  "id": 12385885644,
+  "lat": 39.1010534,
+  "lon": -94.5917782,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The Old French Cemetery",
+    "ref:hmdb": "86273"
+  }
+},
+{
+  "type": "node",
+  "id": 12385885645,
+  "lat": 39.1028693,
+  "lon": -94.5933065,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Lynching in America",
+    "ref:hmdb": "258883"
+  }
+},
+{
+  "type": "node",
+  "id": 12387729706,
+  "lat": 39.1060749,
+  "lon": -94.5947203,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Slavery in Kansas City",
+    "ref:hmdb": "199291",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 12387768506,
+  "lat": 39.0928950,
+  "lon": -94.6063934,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Stock Yards",
+    "ref:hmdb": "199289",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 12752859563,
+  "lat": 39.1081608,
+  "lon": -94.5842265,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Streetcars And Trolleys"
+  }
+},
+{
+  "type": "node",
+  "id": 12752860528,
+  "lat": 39.1088860,
+  "lon": -94.5845101,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "General Orders No 11",
+    "panoramax": "58cb861d-982c-4860-acb3-225fffbcac92"
+  }
+},
+{
+  "type": "node",
+  "id": 12752860871,
+  "lat": 39.1088373,
+  "lon": -94.5842285,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Pacific House Built 1868"
+  }
+},
+{
+  "type": "node",
+  "id": 12752926438,
+  "lat": 39.1112341,
+  "lon": -94.5837297,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Town Of Kansas"
+  }
+},
+{
+  "type": "node",
+  "id": 12765986789,
+  "lat": 39.0834585,
+  "lon": -94.5853373,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Liberty Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 12832854103,
+  "lat": 39.0265156,
+  "lon": -94.4597179,
+  "tags": {
+    "direction": "0",
+    "historic": "memorial",
+    "inscription": "Brooking Cemetery. Family Cemetery of Alvan Brooking (1796-1857), Jackson county judge (1842-48), Missouri state senator (1850-54).\nBrooking Township was named in his honor, March 13, 1872.\nBurials in the early 1840's.\nErected - Raytown Hist Soc, 1970.",
+    "mapillary": "1222029796299901",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Brooking Cemetery",
+    "website": "https://www.findagrave.com/cemetery/27764/brooking-cemetery"
+  }
+},
+{
+  "type": "node",
+  "id": 12840224790,
+  "lat": 39.1966918,
+  "lon": -94.6775250,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12885571914,
+  "lat": 39.0024171,
+  "lon": -94.5234581,
+  "tags": {
+    "direction": "90",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12890247318,
+  "lat": 39.0088334,
+  "lon": -94.5253557,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12894265185,
+  "lat": 39.0036866,
+  "lon": -94.5201692,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12895274886,
+  "lat": 39.0008955,
+  "lon": -94.5217907,
+  "tags": {
+    "direction": "90",
+    "name": "African Plains Viewpoint",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12895350897,
+  "lat": 39.0020903,
+  "lon": -94.5191505,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12895911443,
+  "lat": 39.0022353,
+  "lon": -94.5258945,
+  "tags": {
+    "direction": "320",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12895987343,
+  "lat": 39.0005642,
+  "lon": -94.5219412,
+  "tags": {
+    "direction": "95",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12895987344,
+  "lat": 39.0033276,
+  "lon": -94.5225122,
+  "tags": {
+    "direction": "155",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12895987345,
+  "lat": 39.0029302,
+  "lon": -94.5232996,
+  "tags": {
+    "direction": "120",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 12900232644,
+  "lat": 39.0034049,
+  "lon": -94.5215760,
+  "tags": {
+    "direction": "215",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 13003701090,
+  "lat": 39.2329633,
+  "lon": -94.3872470,
+  "tags": {
+    "board_type": "sport;history",
+    "information": "board",
+    "inscription": "Nixon's Run Cross Country Course",
+    "operator": "Liberty Parks & Rec",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13003869211,
+  "lat": 39.2334813,
+  "lon": -94.3888037,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "material": "bronze",
+    "name": "Ruth Stocksdale Park",
+    "operator": "Liberty Parks & Rec",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13004790621,
+  "lat": 38.9701423,
+  "lon": -94.7584588,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "support": "stone"
+  }
+},
+{
+  "type": "node",
+  "id": 13287380677,
+  "lat": 39.0785522,
+  "lon": -94.5869852,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque"
+  }
+},
+{
+  "type": "node",
+  "id": 13398143294,
+  "lat": 39.0535650,
+  "lon": -94.5877556,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Restoration Of Native Grassland"
+  }
+},
+{
+  "type": "node",
+  "id": 13459500345,
+  "lat": 39.0605093,
+  "lon": -94.5799437,
+  "tags": {
+    "amenity": "public_bookcase",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13465490031,
+  "lat": 39.0314863,
+  "lon": -94.5723553,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "With thanks to God, this Commons is dedicated to the Rev. Edward Kinerk, S.J., '64, the thirteenth president of Rockhurst University, 1998-2006, who taught us how to love, serve, and lead God's people.",
+    "material": "bronze",
+    "memorial": "plaque",
+    "name": "Kinerk Commons",
+    "start_date": "2007-06-07"
+  }
+},
+{
+  "type": "node",
+  "id": 13482396920,
+  "lat": 39.0502239,
+  "lon": -94.5881007,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Vietnam Veterans Memorial Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13681064230,
+  "lat": 39.0391610,
+  "lon": -94.3892403,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Ashley and Vicki Bernard"
+  }
+},
+{
+  "type": "node",
+  "id": 13681064231,
+  "lat": 39.0391613,
+  "lon": -94.3892577,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Jimmy Golden"
+  }
+},
+{
+  "type": "node",
+  "id": 13704420088,
+  "lat": 39.2213924,
+  "lon": -94.4949114,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101"
+  }
+},
+{
+  "type": "node",
+  "id": 13729214736,
+  "lat": 39.2536477,
+  "lon": -94.5015221,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Arnold House",
+    "operator": "Kansas City Parks and Recreation",
+    "start_date": "1830",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13729214737,
+  "lat": 39.2536629,
+  "lon": -94.5014190,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Fox Cabin",
+    "operator": "Kansas City Parks and Recreation",
+    "start_date": "1830",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13729214738,
+  "lat": 39.2538318,
+  "lon": -94.5014123,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Mt. Ararat Baptist Church",
+    "operator": "Kansas City Parks and Recreation",
+    "start_date": "1884",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13881189332,
+  "lat": 39.0900466,
+  "lon": -94.5676302,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Richard Thomas Coles",
+    "ref:hmdb": "200145",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13890156876,
+  "lat": 39.1110002,
+  "lon": -94.5687586,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The Garrison Field House",
+    "ref:hmdb": "242814",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13908802958,
+  "lat": 39.1049984,
+  "lon": -94.5923332,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "The French and the Lewis & Clark Expedition",
+    "ref:hmdb": "86207",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13908834888,
+  "lat": 39.1050428,
+  "lon": -94.5918227,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Lewis and Clark Memorial",
+    "ref:hmdb": "86117",
+    "website": "https://kcparks.org/places/lewis-and-clark-memorial/"
+  }
+},
+{
+  "type": "node",
+  "id": 13908834889,
+  "lat": 39.1051078,
+  "lon": -94.5920202,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "The French and the Lewis & Clark Expedition",
+    "ref:hmdb": "86207",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13908834890,
+  "lat": 39.1051848,
+  "lon": -94.5921813,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Lewis and Clark Expedition Across Missouri",
+    "ref:hmdb": "86206",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13911052971,
+  "lat": 39.0793510,
+  "lon": -94.5976879,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 13915257328,
+  "lat": 39.2172658,
+  "lon": -94.4831408,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617050,
+  "lat": 39.0536496,
+  "lon": -94.5906145,
+  "tags": {
+    "historic": "memorial",
+    "hmdb:ref": "87330",
+    "memorial": "plaque",
+    "name": "Alexander Majors"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617051,
+  "lat": 39.0536546,
+  "lon": -94.5905980,
+  "tags": {
+    "historic": "memorial",
+    "hmdb:ref": "87333",
+    "memorial": "plaque",
+    "name": "John Calvin McCoy"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617052,
+  "lat": 39.0536621,
+  "lon": -94.5905826,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "James Bridger",
+    "ref:hmdb": "87334"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617102,
+  "lat": 39.0538957,
+  "lon": -94.5907439,
+  "tags": {
+    "historic": "memorial",
+    "hmdb:ref": "87329",
+    "memorial": "plaque",
+    "name": "West Port, Missouri"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617103,
+  "lat": 39.0534593,
+  "lon": -94.5904411,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Pioneer Park"
+  }
+},
+{
+  "type": "node",
+  "id": 13916749945,
+  "lat": 39.0631589,
+  "lon": -94.5834765,
+  "tags": {
+    "amenity": "public_bookcase"
+  }
+},
+{
+  "type": "node",
+  "id": 13999340517,
+  "lat": 39.1750498,
+  "lon": -94.4865829,
+  "tags": {
+    "direction": "170",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 14060593594,
+  "lat": 39.1352202,
+  "lon": -94.4247611,
+  "tags": {
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 14060593595,
+  "lat": 39.1352140,
+  "lon": -94.4247267,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Jumping Off The RIver",
+    "operator": "National Park Service",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14060593596,
+  "lat": 39.1351564,
+  "lon": -94.4247497,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "The Lewis and Clark Expedition",
+    "operator": "National Park Service",
+    "subject:wikidata": "Q505802",
+    "subject:wikipedia": "en:Lewis and Clark Expedition",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14060593598,
+  "lat": 39.1347697,
+  "lon": -94.4246597,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Highway Between Nations",
+    "operator": "National Park Service",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14060593600,
+  "lat": 39.1346220,
+  "lon": -94.4247155,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Walking West from Missouri",
+    "operator": "National Park Service",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14060601801,
+  "lat": 39.1344053,
+  "lon": -94.4246782,
+  "tags": {
+    "board_type": "history",
+    "information": "board",
+    "name": "Trails",
+    "operator": "National Park Service",
+    "subject:wikidata": "Q7989796",
+    "subject:wikipedia": "en:Westward expansion trails",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14360575993,
+  "lat": 39.0176839,
+  "lon": -94.5213191,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Byram's Ford historic site",
+    "mapillary": "532830519574335",
+    "memorial": "plaque",
+    "name": "Byram's Ford",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Byram%27s_Ford"
+  }
+},
+{
+  "type": "node",
+  "id": 14361068372,
+  "lat": 38.8683048,
+  "lon": -94.7449376,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "name": "Beano’s Books",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+},
+{
+  "type": "node",
+  "id": 14361068373,
+  "lat": 38.8638017,
+  "lon": -94.7574851,
+  "tags": {
+    "amenity": "public_bookcase",
+    "brand": "Little Free Library",
+    "brand:wikidata": "Q6650101",
+    "lit": "yes",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+},
+{
+  "type": "node",
+  "id": 14361068374,
+  "lat": 38.8628444,
+  "lon": -94.7560612,
+  "tags": {
+    "amenity": "public_bookcase",
+    "lit": "no",
+    "name": "Green Springs Elementary School",
+    "public_bookcase:type": "wooden_cabinet"
+  }
+}
+
+  ]
+}

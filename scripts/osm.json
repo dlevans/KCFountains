@@ -1,0 +1,3696 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-28T02:16:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 358088319,
+  "lat": 39.2453095,
+  "lon": -94.4104774,
+  "tags": {
+    "amenity": "fountain",
+    "ele": "271",
+    "gnis:feature_id": "2477743",
+    "name": "Barnes Memorial Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 439180513,
+  "lat": 39.0838426,
+  "lon": -94.5849332,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Henry W. Bloch Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 768257736,
+  "lat": 38.8888533,
+  "lon": -94.7965288,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 768257737,
+  "lat": 38.8889133,
+  "lon": -94.7982739,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 768257740,
+  "lat": 38.8888334,
+  "lon": -94.7985927,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 768257741,
+  "lat": 38.8887854,
+  "lon": -94.7989978,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 817321101,
+  "lat": 39.0404110,
+  "lon": -94.5890895,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "node",
+  "id": 817321189,
+  "lat": 39.0403904,
+  "lon": -94.5876449,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "node",
+  "id": 817321361,
+  "lat": 39.0396371,
+  "lon": -94.5846706,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "node",
+  "id": 822748210,
+  "lat": 38.9073650,
+  "lon": -94.6452482,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 822748281,
+  "lat": 38.9077206,
+  "lon": -94.6460680,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 823569811,
+  "lat": 38.8933862,
+  "lon": -94.6716763,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "node",
+  "id": 823569852,
+  "lat": 38.8938246,
+  "lon": -94.6724970,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "node",
+  "id": 1149513619,
+  "lat": 39.1267794,
+  "lon": -94.7683607,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1149513752,
+  "lat": 39.1267166,
+  "lon": -94.7683613,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1149513771,
+  "lat": 39.1266546,
+  "lon": -94.7683619,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1160917652,
+  "lat": 39.0503858,
+  "lon": -94.7688792,
+  "tags": {
+    "amenity": "fountain",
+    "source": "Bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1228701030,
+  "lat": 38.9131128,
+  "lon": -94.7664611,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 1240402145,
+  "lat": 38.9664232,
+  "lon": -94.8364212,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 1312259090,
+  "lat": 39.1807826,
+  "lon": -94.5757605,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Spirit of the Northland Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 1786887751,
+  "lat": 38.8564872,
+  "lon": -94.7999790,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 1813367248,
+  "lat": 39.2202622,
+  "lon": -94.5008405,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 1890293890,
+  "lat": 39.2874482,
+  "lon": -94.5418402,
+  "tags": {
+    "amenity": "fountain",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 2038565534,
+  "lat": 39.0112887,
+  "lon": -94.6851737,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 2053538005,
+  "lat": 39.0086793,
+  "lon": -94.6838764,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 2053538008,
+  "lat": 39.0087869,
+  "lon": -94.6844029,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 2419356395,
+  "lat": 39.2374650,
+  "lon": -94.4283884,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 2958060120,
+  "lat": 38.9179164,
+  "lon": -94.6627015,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3254208509,
+  "lat": 38.8863128,
+  "lon": -94.6422448,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3257628609,
+  "lat": 38.9060997,
+  "lon": -94.7764821,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3257628610,
+  "lat": 38.9058471,
+  "lon": -94.7778756,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3260090107,
+  "lat": 38.9074620,
+  "lon": -94.6859192,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3260090108,
+  "lat": 38.9074091,
+  "lon": -94.6855528,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3505283291,
+  "lat": 39.2211672,
+  "lon": -94.5713633,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Central Park Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3505283693,
+  "lat": 39.2211877,
+  "lon": -94.5758963,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3618230408,
+  "lat": 39.0310624,
+  "lon": -94.5721185,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3625984906,
+  "lat": 39.0376115,
+  "lon": -94.5904107,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3625984907,
+  "lat": 39.0375969,
+  "lon": -94.5900701,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3625984908,
+  "lat": 39.0375906,
+  "lon": -94.5897777,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 3798199285,
+  "lat": 39.0371735,
+  "lon": -94.5763140,
+  "tags": {
+    "amenity": "fountain",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 3798199325,
+  "lat": 39.0374996,
+  "lon": -94.5767948,
+  "tags": {
+    "amenity": "fountain",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 3798199637,
+  "lat": 39.0375310,
+  "lon": -94.5764481,
+  "tags": {
+    "amenity": "fountain",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 3806838709,
+  "lat": 38.8696584,
+  "lon": -94.6428345,
+  "tags": {
+    "amenity": "fountain",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 4220781342,
+  "lat": 39.2616386,
+  "lon": -94.5933326,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4569738749,
+  "lat": 39.1188029,
+  "lon": -94.5318602,
+  "tags": {
+    "amenity": "fountain",
+    "drinking_water": "no",
+    "fountain": "waterfall",
+    "name": "Carl J. Dicapo Fountain",
+    "operator": "Kansas City Parks & Recreation",
+    "website": "https://kcparks.org/places/carl-dicapo-fountain-2"
+  }
+},
+{
+  "type": "node",
+  "id": 4644624242,
+  "lat": 38.9151744,
+  "lon": -94.6521726,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4644624244,
+  "lat": 38.9167775,
+  "lon": -94.6586363,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4693879316,
+  "lat": 39.2577959,
+  "lon": -94.6646463,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4693879317,
+  "lat": 39.2586017,
+  "lon": -94.6632435,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4705720251,
+  "lat": 38.8814843,
+  "lon": -94.6632504,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4705720252,
+  "lat": 38.8811317,
+  "lon": -94.6632539,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4705720253,
+  "lat": 38.8817270,
+  "lon": -94.6639404,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4705720271,
+  "lat": 38.8820905,
+  "lon": -94.6657090,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4705750250,
+  "lat": 38.8723584,
+  "lon": -94.6602497,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4886268680,
+  "lat": 39.0075084,
+  "lon": -94.5442217,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Delbert J. Haff Circle Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4886316370,
+  "lat": 39.0074446,
+  "lon": -94.5334258,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Jack and Martha Steadman Fountain",
+    "website": "https://kcparks.org/places/steadman-jack-martha-fountain-2/"
+  }
+},
+{
+  "type": "node",
+  "id": 4886316371,
+  "lat": 38.9840680,
+  "lon": -94.5666668,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Marlborough Plaza Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4886316372,
+  "lat": 38.9974651,
+  "lon": -94.5647887,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Harold D. Rice Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4886316373,
+  "lat": 39.0159896,
+  "lon": -94.6021492,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Mirror Pool Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4893153056,
+  "lat": 39.0500837,
+  "lon": -94.5879900,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Vietnam Veterans Memorial Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4915701537,
+  "lat": 39.0076139,
+  "lon": -94.3587626,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4915701538,
+  "lat": 39.0070616,
+  "lon": -94.3588109,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4917865798,
+  "lat": 38.9752040,
+  "lon": -94.3619966,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920665,
+  "lat": 38.9119662,
+  "lon": -94.6368758,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920666,
+  "lat": 38.9119837,
+  "lon": -94.6368814,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920667,
+  "lat": 38.9120043,
+  "lon": -94.6368794,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920668,
+  "lat": 38.9120202,
+  "lon": -94.6368671,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920669,
+  "lat": 38.9120356,
+  "lon": -94.6368518,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920670,
+  "lat": 38.9120467,
+  "lon": -94.6368299,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920671,
+  "lat": 38.9120495,
+  "lon": -94.6368060,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920672,
+  "lat": 38.9120491,
+  "lon": -94.6367835,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4921920673,
+  "lat": 38.9120444,
+  "lon": -94.6367596,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4922715922,
+  "lat": 38.9302857,
+  "lon": -94.6180184,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4929421028,
+  "lat": 38.8832647,
+  "lon": -94.8176816,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4929421029,
+  "lat": 38.8838023,
+  "lon": -94.8178214,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4934676253,
+  "lat": 38.9157470,
+  "lon": -94.7910860,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4940154783,
+  "lat": 39.0270331,
+  "lon": -94.6037375,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4958121698,
+  "lat": 39.0177183,
+  "lon": -94.6080409,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4959642536,
+  "lat": 39.1108872,
+  "lon": -94.5256344,
+  "tags": {
+    "amenity": "fountain",
+    "name": "American Legion Memorial Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4962696483,
+  "lat": 39.1125744,
+  "lon": -94.5450086,
+  "tags": {
+    "amenity": "fountain",
+    "name": "The Concourse Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5118338840,
+  "lat": 39.0753209,
+  "lon": -94.5574561,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Bernard Powell Memorial Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5129551611,
+  "lat": 39.0758361,
+  "lon": -94.5648874,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5129551612,
+  "lat": 39.0764123,
+  "lon": -94.5647174,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5165800322,
+  "lat": 39.0481677,
+  "lon": -94.3332944,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5165800327,
+  "lat": 39.0349368,
+  "lon": -94.3040100,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5181176155,
+  "lat": 39.0035916,
+  "lon": -94.5922151,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Armour Center Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5187358275,
+  "lat": 39.0029907,
+  "lon": -94.5862425,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Armour Green Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5189883990,
+  "lat": 39.0052690,
+  "lon": -94.6028556,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Sixty-Ninth Street Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5192935173,
+  "lat": 39.0035622,
+  "lon": -94.5943588,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Romanelli Gardens Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5198840026,
+  "lat": 39.0024583,
+  "lon": -94.6030413,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Romany Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5207982509,
+  "lat": 39.0815508,
+  "lon": -94.5860429,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Liberty Memorial North Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5207983535,
+  "lat": 39.0814603,
+  "lon": -94.5855762,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Liberty Memorial North Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5207983792,
+  "lat": 39.0804348,
+  "lon": -94.5861553,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Liberty Memorial South Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5286477298,
+  "lat": 38.9541484,
+  "lon": -94.7016353,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5312765831,
+  "lat": 38.9148130,
+  "lon": -94.4382135,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5317623393,
+  "lat": 39.0139216,
+  "lon": -94.6610730,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5459992229,
+  "lat": 39.1247804,
+  "lon": -94.7405786,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5569993639,
+  "lat": 39.2605476,
+  "lon": -94.6007824,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Fountain Hills"
+  }
+},
+{
+  "type": "node",
+  "id": 5619129508,
+  "lat": 39.0429969,
+  "lon": -94.5685857,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5797164311,
+  "lat": 39.1693686,
+  "lon": -94.5984942,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5797164758,
+  "lat": 39.1695158,
+  "lon": -94.5986196,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5797297857,
+  "lat": 39.1757108,
+  "lon": -94.6000699,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5805062220,
+  "lat": 39.0145159,
+  "lon": -94.6903521,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5809960249,
+  "lat": 38.9477950,
+  "lon": -94.4065112,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5809960276,
+  "lat": 38.9471306,
+  "lon": -94.4078818,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5809975986,
+  "lat": 38.9472733,
+  "lon": -94.4061237,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5821504648,
+  "lat": 39.0150420,
+  "lon": -94.7148392,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5849728854,
+  "lat": 39.2161483,
+  "lon": -94.7477567,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5854303235,
+  "lat": 38.9859067,
+  "lon": -94.7241760,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5861470951,
+  "lat": 38.9713059,
+  "lon": -94.7291533,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5899890800,
+  "lat": 38.9737243,
+  "lon": -94.7106179,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5927493531,
+  "lat": 39.0230549,
+  "lon": -94.7151512,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5973322325,
+  "lat": 38.9749022,
+  "lon": -94.7782092,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5973322326,
+  "lat": 38.9747365,
+  "lon": -94.7782475,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 5980030813,
+  "lat": 38.9743576,
+  "lon": -94.7419708,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6309655448,
+  "lat": 39.0715070,
+  "lon": -94.5911348,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Firefighters Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6313323949,
+  "lat": 39.0381050,
+  "lon": -94.5414885,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6324356867,
+  "lat": 39.0415193,
+  "lon": -94.5906562,
+  "tags": {
+    "amenity": "fountain",
+    "artist:wikipedia": "Raffaello_Romanelli",
+    "artist_name": "Raffaello Romanelli",
+    "name": "Boy and Frog"
+  }
+},
+{
+  "type": "node",
+  "id": 6324356877,
+  "lat": 39.0408851,
+  "lon": -94.5900772,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6602155096,
+  "lat": 39.1027104,
+  "lon": -94.5636254,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6604824142,
+  "lat": 39.0569316,
+  "lon": -94.5794799,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6611833915,
+  "lat": 39.0368438,
+  "lon": -94.5745330,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6611893258,
+  "lat": 38.9244642,
+  "lon": -94.3767422,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 6665909670,
+  "lat": 39.0245526,
+  "lon": -94.8396697,
+  "tags": {
+    "addr:city": "Shawnee",
+    "addr:postcode": "66226",
+    "amenity": "fountain",
+    "height": "1.5",
+    "lit": "yes",
+    "name": "Grey Oaks Neighborhood Entrance",
+    "operator": "Grey Oaks Home Owners Association"
+  }
+},
+{
+  "type": "node",
+  "id": 7598779564,
+  "lat": 38.9578562,
+  "lon": -94.6687002,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7598779565,
+  "lat": 38.9584493,
+  "lon": -94.6691518,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7598864780,
+  "lat": 38.9592060,
+  "lon": -94.6441124,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7598864781,
+  "lat": 38.9602498,
+  "lon": -94.6446675,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7598864782,
+  "lat": 38.9581050,
+  "lon": -94.6423152,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7598864986,
+  "lat": 38.9236497,
+  "lon": -94.7102549,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7598864987,
+  "lat": 38.9239731,
+  "lon": -94.7102871,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7598910456,
+  "lat": 38.9322969,
+  "lon": -94.7265869,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7599208627,
+  "lat": 38.9183060,
+  "lon": -94.7454960,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7599208628,
+  "lat": 38.9181839,
+  "lon": -94.7453786,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7599208629,
+  "lat": 38.9177733,
+  "lon": -94.7444931,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7703141552,
+  "lat": 39.1979163,
+  "lon": -94.7380956,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7788628146,
+  "lat": 39.1699710,
+  "lon": -94.4902181,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7788628147,
+  "lat": 39.1702936,
+  "lon": -94.4898345,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7805599539,
+  "lat": 39.1750587,
+  "lon": -94.4878229,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7816188888,
+  "lat": 39.1748122,
+  "lon": -94.4886095,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7844642131,
+  "lat": 39.1971716,
+  "lon": -94.6689878,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7844643065,
+  "lat": 39.2097961,
+  "lon": -94.6341910,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7844643066,
+  "lat": 39.2095257,
+  "lon": -94.6341240,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7844643236,
+  "lat": 39.2085118,
+  "lon": -94.6337596,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7844643284,
+  "lat": 39.2079183,
+  "lon": -94.6328486,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7844643312,
+  "lat": 39.2073654,
+  "lon": -94.6325135,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7844643720,
+  "lat": 39.2040246,
+  "lon": -94.6338504,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7847519304,
+  "lat": 39.2050968,
+  "lon": -94.6840427,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7847519573,
+  "lat": 39.2045555,
+  "lon": -94.6791114,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7847519616,
+  "lat": 39.2049185,
+  "lon": -94.6790219,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7847519636,
+  "lat": 39.2040284,
+  "lon": -94.6770796,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7855241784,
+  "lat": 39.2266532,
+  "lon": -94.7364219,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7855241793,
+  "lat": 39.2267811,
+  "lon": -94.7353708,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7862778615,
+  "lat": 39.1673253,
+  "lon": -94.6036085,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7862778896,
+  "lat": 39.1612652,
+  "lon": -94.6214917,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7862846371,
+  "lat": 39.1630748,
+  "lon": -94.5964211,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7862846488,
+  "lat": 39.1665107,
+  "lon": -94.5959507,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7862846512,
+  "lat": 39.1691850,
+  "lon": -94.6001368,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7863050305,
+  "lat": 39.1507795,
+  "lon": -94.5777575,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7866545588,
+  "lat": 39.2300556,
+  "lon": -94.7810507,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7873972370,
+  "lat": 39.1985254,
+  "lon": -94.5913991,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7887662716,
+  "lat": 39.2139854,
+  "lon": -94.5831553,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7887662717,
+  "lat": 39.2142516,
+  "lon": -94.5872315,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7888248599,
+  "lat": 39.2538908,
+  "lon": -94.5413144,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7888248612,
+  "lat": 39.2652023,
+  "lon": -94.6533746,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 7982483104,
+  "lat": 39.2259941,
+  "lon": -94.7209794,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8169232778,
+  "lat": 38.8407621,
+  "lon": -94.7291315,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8169232779,
+  "lat": 38.8373313,
+  "lon": -94.7310083,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8172474310,
+  "lat": 38.8497467,
+  "lon": -94.6408053,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8195699037,
+  "lat": 38.9270677,
+  "lon": -94.6663394,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8197882323,
+  "lat": 38.9271188,
+  "lon": -94.6594231,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8204604129,
+  "lat": 38.9291991,
+  "lon": -94.6708373,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8204604161,
+  "lat": 38.9286508,
+  "lon": -94.6710114,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8262497633,
+  "lat": 38.8355412,
+  "lon": -94.7207689,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8262497634,
+  "lat": 38.8282226,
+  "lon": -94.7123658,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8400726280,
+  "lat": 38.9343495,
+  "lon": -94.6514510,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8401379125,
+  "lat": 38.9310243,
+  "lon": -94.6415456,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8449335166,
+  "lat": 39.0224501,
+  "lon": -94.7811986,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8464966989,
+  "lat": 39.0239485,
+  "lon": -94.8390364,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8464966990,
+  "lat": 39.0248570,
+  "lon": -94.8390484,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8464966991,
+  "lat": 39.0245048,
+  "lon": -94.8329323,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8501953906,
+  "lat": 38.9696012,
+  "lon": -94.7719938,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8515722420,
+  "lat": 38.9641002,
+  "lon": -94.7927673,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8542929236,
+  "lat": 38.9581174,
+  "lon": -94.7765011,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8542929325,
+  "lat": 38.9592894,
+  "lon": -94.7769550,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8567817988,
+  "lat": 38.9686804,
+  "lon": -94.7752101,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8567817989,
+  "lat": 38.9677015,
+  "lon": -94.7750390,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294750,
+  "lat": 39.0522752,
+  "lon": -94.4801351,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294751,
+  "lat": 39.0522983,
+  "lon": -94.4802810,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294752,
+  "lat": 39.0522371,
+  "lon": -94.4799920,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294753,
+  "lat": 39.0521832,
+  "lon": -94.4798578,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294754,
+  "lat": 39.0522176,
+  "lon": -94.4798082,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294755,
+  "lat": 39.0519270,
+  "lon": -94.4795612,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294756,
+  "lat": 39.0518187,
+  "lon": -94.4794941,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294757,
+  "lat": 39.0517847,
+  "lon": -94.4793622,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294758,
+  "lat": 39.0517054,
+  "lon": -94.4794538,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294759,
+  "lat": 39.0515907,
+  "lon": -94.4794375,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294760,
+  "lat": 39.0516868,
+  "lon": -94.4793978,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294761,
+  "lat": 39.0517588,
+  "lon": -94.4794165,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294762,
+  "lat": 39.0518404,
+  "lon": -94.4794486,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8699294763,
+  "lat": 39.0519148,
+  "lon": -94.4794848,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8789393741,
+  "lat": 38.9844714,
+  "lon": -94.8455311,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 8826977344,
+  "lat": 38.9146720,
+  "lon": -94.8404047,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9160253436,
+  "lat": 38.8557143,
+  "lon": -94.7521089,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9178896721,
+  "lat": 38.8410993,
+  "lon": -94.8120639,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9212982342,
+  "lat": 38.8133841,
+  "lon": -94.7111905,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9212982343,
+  "lat": 38.8134173,
+  "lon": -94.7101528,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9212982414,
+  "lat": 38.8177494,
+  "lon": -94.7090687,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9252769747,
+  "lat": 38.8460266,
+  "lon": -94.8322242,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9380945013,
+  "lat": 38.9153509,
+  "lon": -94.7833202,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9380945014,
+  "lat": 38.9153513,
+  "lon": -94.7832894,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9380945015,
+  "lat": 38.9153513,
+  "lon": -94.7832571,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9380945016,
+  "lat": 38.9153511,
+  "lon": -94.7832278,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9380945017,
+  "lat": 38.9153511,
+  "lon": -94.7831938,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9398138417,
+  "lat": 38.9269041,
+  "lon": -94.7800943,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9426925839,
+  "lat": 38.9252260,
+  "lon": -94.7717585,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9443891809,
+  "lat": 38.9245022,
+  "lon": -94.7640579,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9500022433,
+  "lat": 38.9086391,
+  "lon": -94.7788225,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9882470886,
+  "lat": 39.0253304,
+  "lon": -94.5674649,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9882470887,
+  "lat": 39.0254909,
+  "lon": -94.5670297,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9882470888,
+  "lat": 39.0253396,
+  "lon": -94.5670324,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 9958424498,
+  "lat": 38.8262242,
+  "lon": -94.7789922,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Stonebridge Water Feature",
+    "operator": "Stonebridge Community Association, Inc."
+  }
+},
+{
+  "type": "node",
+  "id": 9959456156,
+  "lat": 38.8280253,
+  "lon": -94.7968159,
+  "tags": {
+    "access": "residents",
+    "access_control": "yes",
+    "amenity": "fountain",
+    "drinking_water": "no",
+    "fountain": "splash_pad",
+    "operator": "Stonebridge Community Association, Inc."
+  }
+},
+{
+  "type": "node",
+  "id": 10577617233,
+  "lat": 39.0449593,
+  "lon": -94.5787253,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 10601979182,
+  "lat": 39.2430682,
+  "lon": -94.6517931,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 10671944728,
+  "lat": 39.2517323,
+  "lon": -94.4877662,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 10705908679,
+  "lat": 38.9121371,
+  "lon": -94.8367269,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 10773562473,
+  "lat": 38.8423203,
+  "lon": -94.6255307,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11086714777,
+  "lat": 38.9586074,
+  "lon": -94.6670384,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11140217414,
+  "lat": 39.0162622,
+  "lon": -94.6495171,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11173050197,
+  "lat": 38.9672976,
+  "lon": -94.7913497,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11175683568,
+  "lat": 38.9657877,
+  "lon": -94.6315193,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11251426850,
+  "lat": 38.8241724,
+  "lon": -94.7074896,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11352213362,
+  "lat": 38.9759643,
+  "lon": -94.6823374,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11363960032,
+  "lat": 39.3086769,
+  "lon": -94.7118561,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11363960040,
+  "lat": 39.3050034,
+  "lon": -94.7143965,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11363960041,
+  "lat": 39.3069500,
+  "lon": -94.7144650,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11363960043,
+  "lat": 39.3105215,
+  "lon": -94.7124267,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11463733524,
+  "lat": 39.2993601,
+  "lon": -94.7184718,
+  "tags": {
+    "amenity": "fountain",
+    "lit": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11611008476,
+  "lat": 39.0487758,
+  "lon": -94.5863906,
+  "tags": {
+    "amenity": "fountain",
+    "fountain": "decorative"
+  }
+},
+{
+  "type": "node",
+  "id": 11703422719,
+  "lat": 39.0223896,
+  "lon": -94.6581102,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11752491278,
+  "lat": 38.9985194,
+  "lon": -94.7351608,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11752491288,
+  "lat": 38.9986334,
+  "lon": -94.7332803,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11774848259,
+  "lat": 39.0187409,
+  "lon": -94.6151335,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11774848260,
+  "lat": 39.0187092,
+  "lon": -94.6151115,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11774848261,
+  "lat": 39.0187330,
+  "lon": -94.6151007,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11804045800,
+  "lat": 39.0373617,
+  "lon": -94.6020976,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Westwood Park Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11812730300,
+  "lat": 39.0149125,
+  "lon": -94.6127941,
+  "tags": {
+    "amenity": "fountain",
+    "fountain": "decorative"
+  }
+},
+{
+  "type": "node",
+  "id": 11812730301,
+  "lat": 39.0146725,
+  "lon": -94.6127824,
+  "tags": {
+    "amenity": "fountain",
+    "fountain": "decorative"
+  }
+},
+{
+  "type": "node",
+  "id": 11860686840,
+  "lat": 39.0111742,
+  "lon": -94.6835651,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11868094757,
+  "lat": 39.0414651,
+  "lon": -94.5910300,
+  "tags": {
+    "amenity": "fountain",
+    "artwork_type": "sculpture",
+    "name": "Allen Memorial Fountain",
+    "start_date": "1962-06"
+  }
+},
+{
+  "type": "node",
+  "id": 11873347239,
+  "lat": 39.0420323,
+  "lon": -94.5888705,
+  "tags": {
+    "amenity": "fountain",
+    "artwork_type": "sculpture",
+    "name": "Fountain of Bacchus",
+    "name_2": "Pan and the Nymphs Fountain",
+    "start_date": "1967",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252604,
+  "lat": 39.0388166,
+  "lon": -94.5814035,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252605,
+  "lat": 39.0388140,
+  "lon": -94.5815205,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252606,
+  "lat": 39.0388059,
+  "lon": -94.5811600,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252607,
+  "lat": 39.0387993,
+  "lon": -94.5810511,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11940359021,
+  "lat": 38.9826762,
+  "lon": -94.6720495,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11941146658,
+  "lat": 39.0119798,
+  "lon": -94.7521524,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11950488153,
+  "lat": 38.9720977,
+  "lon": -94.7844720,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 11950929628,
+  "lat": 38.8820210,
+  "lon": -94.8200783,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12128726719,
+  "lat": 38.9606976,
+  "lon": -94.6450459,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12128756092,
+  "lat": 38.9589719,
+  "lon": -94.6439076,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12397389147,
+  "lat": 39.1037987,
+  "lon": -94.5868309,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12415296159,
+  "lat": 39.1014507,
+  "lon": -94.5876273,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12439503675,
+  "lat": 39.1017174,
+  "lon": -94.5778317,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Ilus W. Davis Fountain",
+    "operator": "Kansas City Parks and Recreation",
+    "start_date": "2001",
+    "website": "https://kcparks.org/places/davis-ilus-w-fountain-2/"
+  }
+},
+{
+  "type": "node",
+  "id": 12468264833,
+  "lat": 39.0423843,
+  "lon": -94.5882178,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Seville Light Fountain",
+    "start_date": "1967-10-12"
+  }
+},
+{
+  "type": "node",
+  "id": 12748814954,
+  "lat": 39.2483527,
+  "lon": -94.4131135,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12748851825,
+  "lat": 39.2459272,
+  "lon": -94.4192233,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12869929892,
+  "lat": 39.0395624,
+  "lon": -94.5792095,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12870562604,
+  "lat": 38.9553859,
+  "lon": -94.8365734,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12876371368,
+  "lat": 39.0072734,
+  "lon": -94.5318273,
+  "tags": {
+    "amenity": "fountain",
+    "name": "Shirley Bush Helzberg Garden of the Stars and Fountain",
+    "website": "https://kcparks.org/places/helzberg-shirley-bush-fountain-2/"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410301,
+  "lat": 38.9688290,
+  "lon": -94.7540397,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410302,
+  "lat": 38.9688394,
+  "lon": -94.7540629,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410303,
+  "lat": 38.9688552,
+  "lon": -94.7540851,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410304,
+  "lat": 38.9690814,
+  "lon": -94.7540570,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410305,
+  "lat": 38.9690835,
+  "lon": -94.7540440,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410306,
+  "lat": 38.9690857,
+  "lon": -94.7540342,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410307,
+  "lat": 38.9690878,
+  "lon": -94.7540250,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410308,
+  "lat": 38.9690908,
+  "lon": -94.7540150,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410309,
+  "lat": 38.9692273,
+  "lon": -94.7539190,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410310,
+  "lat": 38.9692301,
+  "lon": -94.7539364,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410311,
+  "lat": 38.9692304,
+  "lon": -94.7539539,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410312,
+  "lat": 38.9692257,
+  "lon": -94.7539674,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12918410313,
+  "lat": 38.9692174,
+  "lon": -94.7539809,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12925051511,
+  "lat": 38.9698584,
+  "lon": -94.7850576,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12961385427,
+  "lat": 38.8436992,
+  "lon": -94.8014270,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12961385918,
+  "lat": 38.8587411,
+  "lon": -94.7033986,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 12991003734,
+  "lat": 39.1266860,
+  "lon": -94.8405932,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13025996240,
+  "lat": 38.8485452,
+  "lon": -94.5171841,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13309721218,
+  "lat": 39.2801153,
+  "lon": -94.5422016,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13309820190,
+  "lat": 39.2411593,
+  "lon": -94.6454492,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13309820191,
+  "lat": 39.2413089,
+  "lon": -94.6332264,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13309820197,
+  "lat": 39.2480848,
+  "lon": -94.6385908,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13327514172,
+  "lat": 39.2664486,
+  "lon": -94.4645050,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13668276295,
+  "lat": 38.8687347,
+  "lon": -94.3421114,
+  "tags": {
+    "amenity": "fountain",
+    "drinking_water": "no",
+    "fountain": "decorative",
+    "lit": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13816798279,
+  "lat": 39.1253091,
+  "lon": -94.8053085,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13989562186,
+  "lat": 39.1740497,
+  "lon": -94.4885237,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13999467804,
+  "lat": 39.1747033,
+  "lon": -94.4863596,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13999467805,
+  "lat": 39.1747033,
+  "lon": -94.4857199,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 14046267945,
+  "lat": 39.3249703,
+  "lon": -94.7887237,
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 14049796675,
+  "lat": 39.1704995,
+  "lon": -94.5649224,
+  "tags": {
+    "amenity": "fountain",
+    "drinking_water": "no",
+    "lit": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 50902100,
+  "center": {
+    "lat": 39.0827695,
+    "lon": -94.5814887
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Crown Center Square Fountain",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 98665197,
+  "center": {
+    "lat": 39.0456494,
+    "lon": -94.5807595
+  },
+  "tags": {
+    "amenity": "fountain",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 113102940,
+  "center": {
+    "lat": 39.0426221,
+    "lon": -94.5875421
+  },
+  "tags": {
+    "amenity": "fountain",
+    "barrier": "retaining_wall",
+    "name": "Fountain in Mill Creek Park",
+    "natural": "water",
+    "old_name": "JC Nichols Memorial Fountain",
+    "start_date": "1960",
+    "website": "https://kcparks.org/places/fountain-millcreek/"
+  }
+},
+{
+  "type": "way",
+  "id": 257777972,
+  "center": {
+    "lat": 39.1516542,
+    "lon": -94.5802508
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Children's Fountain",
+    "source": "bing;KCMO GIS"
+  }
+},
+{
+  "type": "way",
+  "id": 285179493,
+  "center": {
+    "lat": 39.0829034,
+    "lon": -94.5820460
+  },
+  "tags": {
+    "amenity": "fountain",
+    "barrier": "retaining_wall",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 285179494,
+  "center": {
+    "lat": 39.0826725,
+    "lon": -94.5820581
+  },
+  "tags": {
+    "amenity": "fountain",
+    "barrier": "retaining_wall",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 317982360,
+  "center": {
+    "lat": 39.1740523,
+    "lon": -94.4885226
+  },
+  "tags": {
+    "name": "Sunken Fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 331464067,
+  "center": {
+    "lat": 39.0396293,
+    "lon": -94.5919556
+  },
+  "tags": {
+    "amenity": "fountain",
+    "artist_name": "Bernhard Zuckerman",
+    "artwork_type": "sculpture",
+    "name": "Diana"
+  }
+},
+{
+  "type": "way",
+  "id": 331464068,
+  "center": {
+    "lat": 39.0407368,
+    "lon": -94.5914667
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 331470067,
+  "center": {
+    "lat": 39.0411903,
+    "lon": -94.5940731
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 331470068,
+  "center": {
+    "lat": 39.0411828,
+    "lon": -94.5938455
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 340311467,
+  "center": {
+    "lat": 39.1021782,
+    "lon": -94.5832428
+  },
+  "tags": {
+    "amenity": "fountain",
+    "barrier": "retaining_wall",
+    "name": "William T. and Charlotte Kemper Memorial Fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 340311468,
+  "center": {
+    "lat": 39.1040748,
+    "lon": -94.5831059
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Muse of Missouri Fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 344576664,
+  "center": {
+    "lat": 39.2211517,
+    "lon": -94.5727148
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Linden Square Fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 468778590,
+  "center": {
+    "lat": 38.9564262,
+    "lon": -94.7037307
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 468808898,
+  "center": {
+    "lat": 38.8832944,
+    "lon": -94.6672726
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 469559354,
+  "center": {
+    "lat": 38.9313886,
+    "lon": -94.6971152
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 471935858,
+  "center": {
+    "lat": 39.1105457,
+    "lon": -94.8174398
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 471935874,
+  "center": {
+    "lat": 39.1261302,
+    "lon": -94.8261416
+  },
+  "tags": {
+    "amenity": "fountain",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 474256139,
+  "center": {
+    "lat": 39.2527622,
+    "lon": -94.6649938
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 495165027,
+  "center": {
+    "lat": 39.1807858,
+    "lon": -94.5757615
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Spirit of the Northland Fountain",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 496841067,
+  "center": {
+    "lat": 39.0128220,
+    "lon": -94.6023331
+  },
+  "tags": {
+    "amenity": "fountain",
+    "barrier": "retaining_wall",
+    "name": "Meyer Circle Sea Horse Fountain",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 527932496,
+  "center": {
+    "lat": 39.0827498,
+    "lon": -94.5809331
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 527935672,
+  "center": {
+    "lat": 39.0823245,
+    "lon": -94.5805154
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 539705798,
+  "center": {
+    "lat": 38.9541495,
+    "lon": -94.7016342
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 554101585,
+  "center": {
+    "lat": 38.9551050,
+    "lon": -94.7020725
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 605424555,
+  "center": {
+    "lat": 39.1264023,
+    "lon": -94.8240710
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Dwight D. Eisenhower Fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 613533758,
+  "center": {
+    "lat": 39.0145862,
+    "lon": -94.6903510
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 614154922,
+  "center": {
+    "lat": 38.9465640,
+    "lon": -94.4065219
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 618104067,
+  "center": {
+    "lat": 39.1884970,
+    "lon": -94.6819645
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 618290411,
+  "center": {
+    "lat": 38.9953263,
+    "lon": -94.7233486
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 618312849,
+  "center": {
+    "lat": 38.9897253,
+    "lon": -94.7240962
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 618619012,
+  "center": {
+    "lat": 39.2180472,
+    "lon": -94.7429099
+  },
+  "tags": {
+    "amenity": "fountain",
+    "water": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 618619019,
+  "center": {
+    "lat": 39.2180513,
+    "lon": -94.7464887
+  },
+  "tags": {
+    "amenity": "fountain",
+    "water": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 618708981,
+  "center": {
+    "lat": 39.2048504,
+    "lon": -94.7474740
+  },
+  "tags": {
+    "amenity": "fountain",
+    "multipolygon": "inner"
+  }
+},
+{
+  "type": "way",
+  "id": 620665843,
+  "center": {
+    "lat": 38.8443557,
+    "lon": -94.6619900
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 620665844,
+  "center": {
+    "lat": 38.8422911,
+    "lon": -94.6610735
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 621039929,
+  "center": {
+    "lat": 38.8841724,
+    "lon": -94.6683187
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 623070951,
+  "center": {
+    "lat": 38.9302834,
+    "lon": -94.6745957
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 625127287,
+  "center": {
+    "lat": 38.9995457,
+    "lon": -94.6936477
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 626247959,
+  "center": {
+    "lat": 39.0230940,
+    "lon": -94.7212925
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 635801622,
+  "center": {
+    "lat": 38.9713088,
+    "lon": -94.7291494
+  },
+  "tags": {
+    "amenity": "fountain",
+    "area": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 646089876,
+  "center": {
+    "lat": 38.9557607,
+    "lon": -94.7024441
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 672429214,
+  "center": {
+    "lat": 39.1047396,
+    "lon": -94.5883730
+  },
+  "tags": {
+    "amenity": "fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 672429216,
+  "center": {
+    "lat": 39.1047389,
+    "lon": -94.5883352
+  },
+  "tags": {
+    "amenity": "fountain",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 672445413,
+  "center": {
+    "lat": 39.1044452,
+    "lon": -94.5905362
+  },
+  "tags": {
+    "amenity": "fountain",
+    "barrier": "wall",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 697004464,
+  "center": {
+    "lat": 39.1014580,
+    "lon": -94.5815489
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "UMB Waterpad Fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 842844908,
+  "center": {
+    "lat": 39.1622469,
+    "lon": -94.6206649
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 914887257,
+  "center": {
+    "lat": 39.0033228,
+    "lon": -94.5172396
+  },
+  "tags": {
+    "amenity": "fountain",
+    "drinking_water": "no",
+    "fountain": "water",
+    "lit": "yes",
+    "name": "Thomas H. Swope Memorial Fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 938224124,
+  "center": {
+    "lat": 39.0523613,
+    "lon": -94.4792817
+  },
+  "tags": {
+    "amenity": "fountain",
+    "fountain": "splash_pad",
+    "layer": "1",
+    "location": "outdoor"
+  }
+},
+{
+  "type": "way",
+  "id": 941059998,
+  "center": {
+    "lat": 39.0497862,
+    "lon": -94.4829560
+  },
+  "tags": {
+    "amenity": "fountain",
+    "fountain": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 941059999,
+  "center": {
+    "lat": 39.0496869,
+    "lon": -94.4828378
+  },
+  "tags": {
+    "amenity": "fountain",
+    "fountain": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1008662332,
+  "center": {
+    "lat": 38.9133897,
+    "lon": -94.7965440
+  },
+  "tags": {
+    "amenity": "fountain",
+    "description": "Man-made waterfall",
+    "name": "Ridgeview Falls"
+  }
+},
+{
+  "type": "way",
+  "id": 1059977300,
+  "center": {
+    "lat": 38.9122794,
+    "lon": -94.3777507
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1258956225,
+  "center": {
+    "lat": 39.0221284,
+    "lon": -94.6493263
+  },
+  "tags": {
+    "amenity": "fountain",
+    "fountain": "decorative"
+  }
+},
+{
+  "type": "way",
+  "id": 1271069204,
+  "center": {
+    "lat": 39.0122578,
+    "lon": -94.6165379
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Belinder Fountain",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1278387438,
+  "center": {
+    "lat": 39.0414280,
+    "lon": -94.5913089
+  },
+  "tags": {
+    "amenity": "fountain",
+    "artwork_type": "sculpture",
+    "name": "Pool of Four Fauns",
+    "start_date": "1958"
+  }
+},
+{
+  "type": "way",
+  "id": 1278390936,
+  "center": {
+    "lat": 39.0410786,
+    "lon": -94.5914839
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Mermaid Fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1278975345,
+  "center": {
+    "lat": 39.0044567,
+    "lon": -94.6304155
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1278975346,
+  "center": {
+    "lat": 39.0339675,
+    "lon": -94.5942694
+  },
+  "tags": {
+    "amenity": "fountain",
+    "artwork_type": "sculpture",
+    "name": "Adam Fountain",
+    "website": "https://kcparks.org/places/adam-and-eve-fountains-2/"
+  }
+},
+{
+  "type": "way",
+  "id": 1278975347,
+  "center": {
+    "lat": 39.0339629,
+    "lon": -94.5941121
+  },
+  "tags": {
+    "amenity": "fountain",
+    "artwork_type": "sculpture",
+    "name": "Eve Fountain",
+    "website": "https://kcparks.org/places/adam-and-eve-fountains-2/"
+  }
+},
+{
+  "type": "way",
+  "id": 1278975348,
+  "center": {
+    "lat": 39.0424425,
+    "lon": -94.5904666
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Neptune Fountain",
+    "start_date": "1953"
+  }
+},
+{
+  "type": "way",
+  "id": 1278975349,
+  "center": {
+    "lat": 39.0373400,
+    "lon": -94.6121763
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1278975350,
+  "center": {
+    "lat": 39.0439270,
+    "lon": -94.6210529
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1278975632,
+  "center": {
+    "lat": 39.0337313,
+    "lon": -94.5953376
+  },
+  "tags": {
+    "amenity": "fountain",
+    "name": "Laura Conyers Smith Fountain",
+    "source": "Bing",
+    "website": "https://kcparks.org/places/smith-laura-conyers-fountain-2/"
+  }
+},
+{
+  "type": "way",
+  "id": 1313641472,
+  "center": {
+    "lat": 38.9934379,
+    "lon": -94.6306209
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1361020669,
+  "center": {
+    "lat": 38.9241186,
+    "lon": -94.7290153
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1364418087,
+  "center": {
+    "lat": 38.9145136,
+    "lon": -94.3780262
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1364418109,
+  "center": {
+    "lat": 38.9126873,
+    "lon": -94.3756896
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1381912841,
+  "center": {
+    "lat": 39.0157203,
+    "lon": -94.4632348
+  },
+  "tags": {
+    "amenity": "fountain",
+    "description": "Triple fountain on a traffic island. Dedicated to Dillard M. Eubank, M.D., a community leader and doctor. Currently inactive.",
+    "drinking_water": "no",
+    "name": "Eubank Memorial Fountain",
+    "operator": "Raytown City",
+    "website": "https://cityoffountains.org/eubank-memorial-fountain/"
+  }
+},
+{
+  "type": "way",
+  "id": 1459152416,
+  "center": {
+    "lat": 38.9016975,
+    "lon": -94.4520845
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "way",
+  "id": 1532159180,
+  "center": {
+    "lat": 39.0025033,
+    "lon": -94.6305128
+  },
+  "tags": {
+    "amenity": "fountain"
+  }
+},
+{
+  "type": "relation",
+  "id": 17559103,
+  "center": {
+    "lat": 39.0388045,
+    "lon": -94.5812869
+  },
+  "tags": {
+    "artist:wikipedia": "Carl_Milles",
+    "artist_name": "Carl Milles",
+    "intermittent": "yes",
+    "name": "William Volker Memorial Fountain",
+    "natural": "water",
+    "source": "bing",
+    "type": "multipolygon",
+    "water": "basin",
+    "website": "https://kcparks.org/places/volker-william-memorial-fountain-2/"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,4552 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-27T22:17:17Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 358050990,
+  "lat": 39.1009754,
+  "lon": -94.5898963,
+  "tags": {
+    "ele": "286",
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Chouteau’s Church (St. Francis Regis)",
+    "ref:hmdb": "86217"
+  }
+},
+{
+  "type": "node",
+  "id": 358645341,
+  "lat": 38.8743000,
+  "lon": -94.7815000,
+  "tags": {
+    "gnis:feature_id": "2476853",
+    "name": "Harvest Prayer Sculpture and Campus Mall",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 1458111666,
+  "lat": 39.1044081,
+  "lon": -94.5924845,
+  "tags": {
+    "artist:wikidata": "Q5498025",
+    "artist_name": "Frederick Cleveland Hibbard",
+    "historic": "memorial",
+    "material": "bronze",
+    "memorial": "statue",
+    "name": "James Pendergast",
+    "source": "wiki",
+    "subject:wikidata": "Q6141146",
+    "subject:wikipedia": "en:James Pendergast",
+    "website": "https://kcparks.org/places/pendergast-james-memorial/"
+  }
+},
+{
+  "type": "node",
+  "id": 1458111789,
+  "lat": 39.1049036,
+  "lon": -94.5920932,
+  "tags": {
+    "alt_name": "Lewis & Clark Monument",
+    "artist_name": "Eugene Daub",
+    "historic": "memorial",
+    "material": "bronze",
+    "memorial": "statue",
+    "name": "Corps of Discovery",
+    "source": "wiki",
+    "website": "https://kcparks.org/places/corps-of-discovery/"
+  }
+},
+{
+  "type": "node",
+  "id": 1458132791,
+  "lat": 39.0918767,
+  "lon": -94.5637973,
+  "tags": {
+    "historic": "memorial",
+    "name": "Charlie Parker Memorial",
+    "source": "wiki"
+  }
+},
+{
+  "type": "node",
+  "id": 1692598322,
+  "lat": 39.0765877,
+  "lon": -94.5876742,
+  "tags": {
+    "historic": "memorial",
+    "name": "The Hiker"
+  }
+},
+{
+  "type": "node",
+  "id": 1801094024,
+  "lat": 39.0991410,
+  "lon": -94.5638503,
+  "tags": {
+    "historic": "memorial",
+    "name": "Spanish-American War Memorial",
+    "note": "cannon"
+  }
+},
+{
+  "type": "node",
+  "id": 1806766337,
+  "lat": 39.0994449,
+  "lon": -94.5637610,
+  "tags": {
+    "historic": "memorial",
+    "name": "William T. Fitzsimons Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 1859498217,
+  "lat": 39.0993725,
+  "lon": -94.5628335,
+  "tags": {
+    "historic": "monument",
+    "name": "The Rebirth of 12th & Vine"
+  }
+},
+{
+  "type": "node",
+  "id": 2038538478,
+  "lat": 39.0110952,
+  "lon": -94.6853063,
+  "tags": {
+    "historic": "memorial",
+    "name": "Helen S. Cuddy Rose Garden"
+  }
+},
+{
+  "type": "node",
+  "id": 2038565427,
+  "lat": 39.0098167,
+  "lon": -94.6831526,
+  "tags": {
+    "historic": "memorial",
+    "name": "Vietnam War Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 2263954617,
+  "lat": 39.0072847,
+  "lon": -94.5561801,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Statue of Liberty Replica",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 2263969224,
+  "lat": 39.0215793,
+  "lon": -94.6733626,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Statue of Liberty Replica",
+    "tourism": "artwork",
+    "website": "https://www.cheyennetroop101.org/liberty/"
+  }
+},
+{
+  "type": "node",
+  "id": 2670074215,
+  "lat": 38.9142556,
+  "lon": -94.6376646,
+  "tags": {
+    "name": "Leawood Fine Art Gallery",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 3227538952,
+  "lat": 39.0756656,
+  "lon": -94.5927983,
+  "tags": {
+    "artist_name": "Cyrus E. Dallin",
+    "artwork_type": "sculpture",
+    "name": "The Scout",
+    "tourism": "artwork",
+    "wikidata": "Q7762663",
+    "wikipedia": "en:The Scout (Kansas City, Missouri statue)"
+  }
+},
+{
+  "type": "node",
+  "id": 3229053015,
+  "lat": 39.0994284,
+  "lon": -94.5944673,
+  "tags": {
+    "artist_name": "Paul Decker",
+    "artwork_type": "statue",
+    "name": "The Hereford Bull",
+    "tourism": "artwork",
+    "website": "https://kcparks.org/attraction/the-hereford-bull-2/",
+    "wikidata": "Q4743981",
+    "wikipedia": "en:American Hereford Association"
+  }
+},
+{
+  "type": "node",
+  "id": 3254654902,
+  "lat": 38.9125647,
+  "lon": -94.6773524,
+  "tags": {
+    "historic": "memorial",
+    "name": "Korean War Veterans Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 3257581611,
+  "lat": 38.9027675,
+  "lon": -94.6831837,
+  "tags": {
+    "historic": "memorial",
+    "name": "9/11 Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 3491669866,
+  "lat": 39.0906536,
+  "lon": -94.4289697,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "UN Peace Plaza",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 3505217158,
+  "lat": 39.2210222,
+  "lon": -94.5713659,
+  "tags": {
+    "artist_name": "Beth Nybeck",
+    "artwork_type": "sculpture",
+    "name": "Nestle",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 3582054821,
+  "lat": 39.2221452,
+  "lon": -94.5713823,
+  "tags": {
+    "artist_name": "Joshua Wiener",
+    "artwork_type": "sculpture",
+    "name": "Threshold",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 3809763204,
+  "lat": 39.0422229,
+  "lon": -94.5970167,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Transformed Flower",
+    "source": "Bing",
+    "tourism": "artwork",
+    "website": "https://cityoffountains.org/sculptures-and-monuments/"
+  }
+},
+{
+  "type": "node",
+  "id": 4569889197,
+  "lat": 39.1135127,
+  "lon": -94.5456540,
+  "tags": {
+    "description": "“John Fitzgerald Kennedy, 1917-1963, President and Legionnaire.”\n\n“Dedicated by Campo-Manfre-Barbiere, Post 151 American Legion, Department of Missouri, May 29, 1965.”",
+    "historic": "memorial",
+    "name": "John F. Kennedy Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4613355949,
+  "lat": 39.1000005,
+  "lon": -94.5779525,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Abraham Lincoln"
+  }
+},
+{
+  "type": "node",
+  "id": 4771164354,
+  "lat": 38.8827704,
+  "lon": -94.6509961,
+  "tags": {
+    "artist_name": "Scribe",
+    "artwork_type": "mural",
+    "name": "Prairie Fire",
+    "tourism": "artwork",
+    "website": "https://scribeswalk.com/wp-content/gallery/scribe-walls/10403453_10152851973165558_6971624963088647546_n.jpg"
+  }
+},
+{
+  "type": "node",
+  "id": 4877166004,
+  "lat": 39.0569818,
+  "lon": -94.5794787,
+  "tags": {
+    "historic": "memorial",
+    "name": "Eagle Scout Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4879671175,
+  "lat": 39.0068035,
+  "lon": -94.5395914,
+  "tags": {
+    "historic": "memorial",
+    "name": "American Legion Memorial II"
+  }
+},
+{
+  "type": "node",
+  "id": 4879716498,
+  "lat": 39.0084020,
+  "lon": -94.5356345,
+  "tags": {
+    "historic": "memorial",
+    "name": "Alfred Benjamin Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4880947750,
+  "lat": 39.0336461,
+  "lon": -94.5929450,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Jacob L. Loose Monument",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 4880947751,
+  "lat": 39.0283874,
+  "lon": -94.5944943,
+  "tags": {
+    "historic": "memorial",
+    "image": "https://en.wikipedia.org/wiki/Battle_of_Westport#/media/File:Loose-park-westport.jpg",
+    "memorial": "war_memorial",
+    "name": "Battle of Westport Cannon"
+  }
+},
+{
+  "type": "node",
+  "id": 4880947752,
+  "lat": 39.0345514,
+  "lon": -94.5952678,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Battle of Westport Monument"
+  }
+},
+{
+  "type": "node",
+  "id": 4883182689,
+  "lat": 39.0671609,
+  "lon": -94.5903731,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "VFW Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047369,
+  "lat": 39.0123349,
+  "lon": -94.6023866,
+  "tags": {
+    "historic": "memorial",
+    "name": "Gateway to the Avenue of Trees Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047372,
+  "lat": 39.0744504,
+  "lon": -94.5663457,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Mormon Memorial",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047373,
+  "lat": 39.1004032,
+  "lon": -94.5637265,
+  "tags": {
+    "historic": "memorial",
+    "name": "Black Veterans Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047374,
+  "lat": 39.1019545,
+  "lon": -94.5636528,
+  "tags": {
+    "historic": "memorial",
+    "name": "August Meyer Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047375,
+  "lat": 39.0812846,
+  "lon": -94.5779798,
+  "tags": {
+    "historic": "memorial",
+    "name": "Gulf War Veterans Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047376,
+  "lat": 39.0144711,
+  "lon": -94.5701585,
+  "tags": {
+    "historic": "memorial",
+    "name": "Mrs. Bea Davis Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047377,
+  "lat": 39.0953481,
+  "lon": -94.5642791,
+  "tags": {
+    "historic": "memorial",
+    "name": "Rev. John W. Williams Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047378,
+  "lat": 39.0940497,
+  "lon": -94.5643502,
+  "tags": {
+    "historic": "memorial",
+    "name": "Salvatore Grisafe Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047379,
+  "lat": 39.1133265,
+  "lon": -94.5442858,
+  "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "stele",
+    "name": "Sen. Thomas Hart Benton Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047381,
+  "lat": 39.0418850,
+  "lon": -94.5862057,
+  "tags": {
+    "artist:wikipedia": "Cyrus_Edwin_Dallin",
+    "artist_name": "Cyrus E. Dallin",
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Massasoit",
+    "start_date": "1997",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 4885047382,
+  "lat": 39.0076443,
+  "lon": -94.6026942,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "The Eagle",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 4886268679,
+  "lat": 39.0075251,
+  "lon": -94.5446388,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "bust",
+    "name": "Delbert J. Haff Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4886316369,
+  "lat": 39.0070877,
+  "lon": -94.5620652,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "American War Mothers Memorial Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 4886557199,
+  "lat": 39.0089220,
+  "lon": -94.5267998,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Terra Cotta Warriors",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 4893153055,
+  "lat": 39.0501277,
+  "lon": -94.5878485,
+  "tags": {
+    "historic": "memorial",
+    "name": "Vietnam Veterans Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4914109866,
+  "lat": 39.1634530,
+  "lon": -94.5669245,
+  "tags": {
+    "addr:city": "Kansas City",
+    "addr:housenumber": "3848",
+    "addr:postcode": "64116",
+    "addr:state": "MO",
+    "addr:street": "North Forest Avenue",
+    "artwork_type": "statue",
+    "name": "Divine Mercy Statue",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 4923101065,
+  "lat": 38.9130566,
+  "lon": -94.5918293,
+  "tags": {
+    "historic": "memorial",
+    "name": "Statue of Saint Teresa"
+  }
+},
+{
+  "type": "node",
+  "id": 4931720592,
+  "lat": 38.9113079,
+  "lon": -94.6330290,
+  "tags": {
+    "historic": "memorial",
+    "name": "Ali Kemp Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 4963326637,
+  "lat": 39.0995747,
+  "lon": -94.5779666,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Andrew Jackson"
+  }
+},
+{
+  "type": "node",
+  "id": 5001012413,
+  "lat": 39.0693549,
+  "lon": -94.5489334,
+  "tags": {
+    "historic": "memorial",
+    "name": "Leon M. Jordan"
+  }
+},
+{
+  "type": "node",
+  "id": 5125934177,
+  "lat": 39.0379745,
+  "lon": -94.5683877,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "49/63 Neighborhood Monument",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5125934178,
+  "lat": 39.0392401,
+  "lon": -94.5686747,
+  "tags": {
+    "historic": "memorial",
+    "name": "Fitzsimons-Battenfeld Monument"
+  }
+},
+{
+  "type": "node",
+  "id": 5146418635,
+  "lat": 39.0422172,
+  "lon": -94.5790025,
+  "tags": {
+    "artist_name": "Henry Moore",
+    "artwork_type": "sculpture",
+    "name": "Large Interior Form",
+    "tourism": "artwork",
+    "wikidata": "Q19759073"
+  }
+},
+{
+  "type": "node",
+  "id": 5146418675,
+  "lat": 39.0448524,
+  "lon": -94.5799540,
+  "tags": {
+    "artist_name": "Alexander Calder",
+    "artwork_type": "sculpture",
+    "name": "Tom's Cubicle",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146418676,
+  "lat": 39.0458669,
+  "lon": -94.5799909,
+  "tags": {
+    "artist_name": "Mark Di Suvero",
+    "artwork_type": "sculpture",
+    "name": "Rumi",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146418677,
+  "lat": 39.0425500,
+  "lon": -94.5799607,
+  "tags": {
+    "artist_name": "Henry Spencer Moore",
+    "artwork_type": "sculpture",
+    "name": "Sheep Piece",
+    "tourism": "artwork",
+    "wikidata": "Q19759380"
+  }
+},
+{
+  "type": "node",
+  "id": 5146418678,
+  "lat": 39.0427541,
+  "lon": -94.5797649,
+  "tags": {
+    "artist_name": "Roxy Paine",
+    "artwork_type": "sculpture",
+    "name": "Ferment",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146418679,
+  "lat": 39.0431552,
+  "lon": -94.5798776,
+  "tags": {
+    "artist_name": "Ursula von Rydingsvard",
+    "artwork_type": "sculpture",
+    "name": "Three Bowls",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146418681,
+  "lat": 39.0437562,
+  "lon": -94.5799312,
+  "tags": {
+    "artist_name": "Tony Cragg",
+    "artwork_type": "sculpture",
+    "name": "Turbo",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146418708,
+  "lat": 39.0444025,
+  "lon": -94.5809914,
+  "tags": {
+    "artist_name": "Auguste Rodin",
+    "artwork_type": "sculpture",
+    "name": "The Thinker",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146624737,
+  "lat": 39.0458384,
+  "lon": -94.5816913,
+  "tags": {
+    "artist_name": "Magdalena Abakanowicz",
+    "artwork_type": "sculpture",
+    "name": "Standing Figures",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146624738,
+  "lat": 39.0427199,
+  "lon": -94.5802818,
+  "tags": {
+    "artist_name": "Robert Morris",
+    "artwork_type": "sculpture",
+    "name": "Glass Labyrinth",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146624748,
+  "lat": 39.0452280,
+  "lon": -94.5802671,
+  "tags": {
+    "artist_name": "George Segal",
+    "artwork_type": "sculpture",
+    "name": "Rush Hour",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5146624749,
+  "lat": 39.0444843,
+  "lon": -94.5805406,
+  "tags": {
+    "artist_name": "Judith Shea",
+    "artwork_type": "sculpture",
+    "name": "Storage",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5153017622,
+  "lat": 39.0406299,
+  "lon": -94.5902348,
+  "tags": {
+    "name": "Chinese Warriors",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5153017623,
+  "lat": 39.0380862,
+  "lon": -94.5323168,
+  "tags": {
+    "artist_name": "William Reed",
+    "name": "Green Wings",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5153017624,
+  "lat": 39.0475190,
+  "lon": -94.5879015,
+  "tags": {
+    "artist_name": "Kim Hamisky",
+    "name": "Le Grande Noeud",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5153017625,
+  "lat": 39.0367143,
+  "lon": -94.5381519,
+  "tags": {
+    "artist_name": "Dick Hollander",
+    "artwork_type": "sculpture",
+    "material": "steel",
+    "name": "Cantilever Drum",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5155823609,
+  "lat": 39.0362657,
+  "lon": -94.5979998,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Battle of Westport Union Flanking Movement",
+    "website": "https://www.hmdb.org/marker.asp?marker=21702"
+  }
+},
+{
+  "type": "node",
+  "id": 5155899785,
+  "lat": 39.0339458,
+  "lon": -94.5935291,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "First Home of the Kansas City Country Club",
+    "website": "https://www.hmdb.org/marker.asp?marker=88252"
+  }
+},
+{
+  "type": "node",
+  "id": 5155899801,
+  "lat": 39.0352283,
+  "lon": -94.5943986,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Confederate Position",
+    "website": "https://www.hmdb.org/marker.asp?marker=21705"
+  }
+},
+{
+  "type": "node",
+  "id": 5159671530,
+  "lat": 39.0129603,
+  "lon": -94.5710307,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=30291"
+  }
+},
+{
+  "type": "node",
+  "id": 5198835611,
+  "lat": 39.0102973,
+  "lon": -94.6025303,
+  "tags": {
+    "name": "Venetian Relief",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5201052894,
+  "lat": 39.1454611,
+  "lon": -94.5723736,
+  "tags": {
+    "historic": "memorial",
+    "name": "Honor Roll"
+  }
+},
+{
+  "type": "node",
+  "id": 5201053147,
+  "lat": 39.1456088,
+  "lon": -94.5723937,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Statue of Liberty",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5207536603,
+  "lat": 39.0726847,
+  "lon": -94.6072762,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Firefighters Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 5207826779,
+  "lat": 39.1027554,
+  "lon": -94.5924113,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Chez Les Canses or \"Chouteau's\"",
+    "ref:hmdb": "86212"
+  }
+},
+{
+  "type": "node",
+  "id": 5207983544,
+  "lat": 39.0812781,
+  "lon": -94.5858947,
+  "tags": {
+    "artist_name": "Edmond Amateis",
+    "artwork_type": "sculpture",
+    "name": "The Great Frieze",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5207983923,
+  "lat": 39.0809210,
+  "lon": -94.5862505,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Memory Sphinx",
+    "tourism": "artwork",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5207983924,
+  "lat": 39.0808294,
+  "lon": -94.5857663,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Future Sphinx",
+    "tourism": "artwork",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5218827275,
+  "lat": 39.1004387,
+  "lon": -94.5818762,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The Greater Kansas City Restaurant Association",
+    "ref:hmdb": "252036"
+  }
+},
+{
+  "type": "node",
+  "id": 5222528246,
+  "lat": 39.0544012,
+  "lon": -94.5910897,
+  "tags": {
+    "historic": "memorial",
+    "name": "Historical Marker"
+  }
+},
+{
+  "type": "node",
+  "id": 5224045717,
+  "lat": 39.0155413,
+  "lon": -94.5274145,
+  "tags": {
+    "historic": "memorial",
+    "name": "Civil War Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 5224045719,
+  "lat": 39.0154673,
+  "lon": -94.5258950,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Battle of the Big BlueOct. 22, 1864Union General Curtis set up a defensive line on the west side of the Big Blue River from the Missouri River upstream for 15 miles to stop Confederate General Price advancing from the east.Full inscription on website.",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=28694"
+  }
+},
+{
+  "type": "node",
+  "id": 5224046521,
+  "lat": 39.0151381,
+  "lon": -94.5275431,
+  "tags": {
+    "historic": "memorial",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=28705"
+  }
+},
+{
+  "type": "node",
+  "id": 5224046522,
+  "lat": 39.0135295,
+  "lon": -94.5298889,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=28381"
+  }
+},
+{
+  "type": "node",
+  "id": 5224046523,
+  "lat": 39.0135785,
+  "lon": -94.5298943,
+  "tags": {
+    "historic": "memorial",
+    "name": "Civil War Cannon"
+  }
+},
+{
+  "type": "node",
+  "id": 5224046532,
+  "lat": 39.0183096,
+  "lon": -94.5305254,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Civil War Battlefield Marker"
+  }
+},
+{
+  "type": "node",
+  "id": 5225398018,
+  "lat": 39.0557991,
+  "lon": -94.5794180,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker"
+  }
+},
+{
+  "type": "node",
+  "id": 5233840273,
+  "lat": 39.1064610,
+  "lon": -94.5461068,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=63698"
+  }
+},
+{
+  "type": "node",
+  "id": 5233840289,
+  "lat": 39.1118212,
+  "lon": -94.5458571,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=63919"
+  }
+},
+{
+  "type": "node",
+  "id": 5233840290,
+  "lat": 39.1167514,
+  "lon": -94.5430621,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Scarritt Point",
+    "website": "https://www.hmdb.org/marker.asp?marker=63921"
+  }
+},
+{
+  "type": "node",
+  "id": 5233877531,
+  "lat": 39.0766463,
+  "lon": -94.5852194,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Sisters of Saint Mary Monument"
+  }
+},
+{
+  "type": "node",
+  "id": 5234236637,
+  "lat": 39.0935487,
+  "lon": -94.6051255,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=86358"
+  }
+},
+{
+  "type": "node",
+  "id": 5234257861,
+  "lat": 39.0910410,
+  "lon": -94.6045870,
+  "tags": {
+    "artist_name": "Robert Morris",
+    "artwork_type": "sculpture",
+    "name": "Bull Wall",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364836,
+  "lat": 39.0265077,
+  "lon": -94.5947431,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Battle of Westport Action on the Third Day",
+    "website": "https://www.hmdb.org/marker.asp?marker=28110"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364843,
+  "lat": 39.0290875,
+  "lon": -94.5840988,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=69358"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364844,
+  "lat": 39.0273138,
+  "lon": -94.5846520,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=69375"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364852,
+  "lat": 39.0302053,
+  "lon": -94.5923716,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "McGhee's Charge",
+    "website": "https://www.hmdb.org/marker.asp?marker=29658"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364853,
+  "lat": 39.0323323,
+  "lon": -94.5923680,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The French and the Osage",
+    "website": "https://www.hmdb.org/marker.asp?marker=86416"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364854,
+  "lat": 39.0345087,
+  "lon": -94.5924549,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Union Artillery",
+    "website": "https://www.hmdb.org/marker.asp?marker=21708"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364855,
+  "lat": 39.0390064,
+  "lon": -94.5948500,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Union Position",
+    "website": "https://www.hmdb.org/marker.asp?marker=21725"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364856,
+  "lat": 39.0282446,
+  "lon": -94.6018149,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Bent & Ward Houses",
+    "website": "https://www.hmdb.org/marker.asp?marker=21722"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364857,
+  "lat": 39.0166496,
+  "lon": -94.5925755,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Wornall Homestead - Battle of Westport",
+    "website": "https://www.hmdb.org/marker.asp?marker=28072"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364858,
+  "lat": 39.0136758,
+  "lon": -94.5871758,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Hinkle's Grove",
+    "website": "https://www.hmdb.org/marker.asp?marker=30294"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364859,
+  "lat": 39.0024274,
+  "lon": -94.5746294,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=26692"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364861,
+  "lat": 39.0068749,
+  "lon": -94.5574455,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=28709"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364862,
+  "lat": 39.0124476,
+  "lon": -94.5704513,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "G.A.R. Battle of Westport Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364864,
+  "lat": 39.0005573,
+  "lon": -94.5703940,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave_stone",
+    "name": "Leroy Robert \"Satchel\" Paige",
+    "website": "https://www.hmdb.org/marker.asp?marker=26607"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364865,
+  "lat": 39.0068689,
+  "lon": -94.5405876,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=30301"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364866,
+  "lat": 39.0111304,
+  "lon": -94.5425577,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=30324"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364867,
+  "lat": 39.0124764,
+  "lon": -94.5327705,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=28313"
+  }
+},
+{
+  "type": "node",
+  "id": 5237364868,
+  "lat": 39.0183221,
+  "lon": -94.5300934,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=30304"
+  }
+},
+{
+  "type": "node",
+  "id": 5253292739,
+  "lat": 39.0939052,
+  "lon": -94.4236263,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Truman House",
+    "support": "pole",
+    "website": "https://www.hmdb.org/marker.asp?marker=34731"
+  }
+},
+{
+  "type": "node",
+  "id": 5253292740,
+  "lat": 39.0940790,
+  "lon": -94.4210997,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First Baptist Church",
+    "support": "pole",
+    "website": "https://www.hmdb.org/marker.asp?marker=42881"
+  }
+},
+{
+  "type": "node",
+  "id": 5253455014,
+  "lat": 39.0924571,
+  "lon": -94.4159396,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Harry S Truman"
+  }
+},
+{
+  "type": "node",
+  "id": 5253455017,
+  "lat": 39.0926313,
+  "lon": -94.4163114,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historic Courthouse",
+    "website": "https://www.hmdb.org/marker.asp?marker=34782"
+  }
+},
+{
+  "type": "node",
+  "id": 5253455018,
+  "lat": 39.0923071,
+  "lon": -94.4161719,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Jackson County Pioneers Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=34857"
+  }
+},
+{
+  "type": "node",
+  "id": 5253457330,
+  "lat": 39.0924759,
+  "lon": -94.4169002,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Andrew Jackson"
+  }
+},
+{
+  "type": "node",
+  "id": 5253457331,
+  "lat": 39.0923857,
+  "lon": -94.4168605,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Santa Fe Trail Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=34755"
+  }
+},
+{
+  "type": "node",
+  "id": 5253457332,
+  "lat": 39.0925699,
+  "lon": -94.4168545,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Oregon Trail Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=34753"
+  }
+},
+{
+  "type": "node",
+  "id": 5253457333,
+  "lat": 39.0933976,
+  "lon": -94.4155644,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Jackson County Marshal's House and Jail Museum",
+    "support": "pole",
+    "website": "https://www.hmdb.org/marker.asp?marker=34808"
+  }
+},
+{
+  "type": "node",
+  "id": 5257175408,
+  "lat": 39.0852012,
+  "lon": -94.4165549,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Bess Truman Birthplace",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=144518"
+  }
+},
+{
+  "type": "node",
+  "id": 5257175409,
+  "lat": 39.0864961,
+  "lon": -94.4186900,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker",
+    "website": "https://www.hmdb.org/marker.asp?marker=34834"
+  }
+},
+{
+  "type": "node",
+  "id": 5261619713,
+  "lat": 39.0364133,
+  "lon": -94.4387120,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "World War Memorial",
+    "website": "https://www.hmdb.org/marker.asp?marker=70277"
+  }
+},
+{
+  "type": "node",
+  "id": 5267379090,
+  "lat": 39.0458785,
+  "lon": -94.5853861,
+  "tags": {
+    "artist_name": "Tom Otterness",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "Crying Giant",
+    "panoramax": "abefe851-259f-4eec-bbf5-889f78448de1",
+    "start_date": "2002",
+    "tourism": "artwork",
+    "website": "https://www.kemperart.org/collection/crying-giant"
+  }
+},
+{
+  "type": "node",
+  "id": 5272615348,
+  "lat": 39.1035045,
+  "lon": -94.4210217,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Pearl Harbor Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 5272659622,
+  "lat": 39.1024848,
+  "lon": -94.4208886,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Liberty Bell"
+  }
+},
+{
+  "type": "node",
+  "id": 5272659675,
+  "lat": 39.1024322,
+  "lon": -94.4209717,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Bicentennial Time Capsule"
+  }
+},
+{
+  "type": "node",
+  "id": 5278347144,
+  "lat": 39.0932672,
+  "lon": -94.4114352,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker"
+  }
+},
+{
+  "type": "node",
+  "id": 5297244947,
+  "lat": 39.0865610,
+  "lon": -94.4359374,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Woodson House",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 5297244950,
+  "lat": 39.0873130,
+  "lon": -94.4323501,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Battle Line at Railroad Cut",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 5297244953,
+  "lat": 39.0914075,
+  "lon": -94.4283226,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historical Marker"
+  }
+},
+{
+  "type": "node",
+  "id": 5297244957,
+  "lat": 39.0925467,
+  "lon": -94.4213542,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First Presbyterian Church",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=121823"
+  }
+},
+{
+  "type": "node",
+  "id": 5343231668,
+  "lat": 38.8902863,
+  "lon": -94.6895972,
+  "tags": {
+    "historic": "memorial",
+    "name": "Austin's Park Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 5385129132,
+  "lat": 38.9269743,
+  "lon": -94.6652889,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "I Beam Tuning Fork",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5406565150,
+  "lat": 38.9691272,
+  "lon": -94.7588446,
+  "tags": {
+    "artwork_type": "sculpture",
+    "material": "metal",
+    "name": "\"The Serpent\"",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5461141318,
+  "lat": 39.1159205,
+  "lon": -94.6100275,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Preceding On",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5489469375,
+  "lat": 39.1490410,
+  "lon": -94.6592686,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "John Brown",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5716195741,
+  "lat": 39.1763255,
+  "lon": -94.4862655,
+  "tags": {
+    "name": "Worlds of Fun Balloon Sculpture",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5764089857,
+  "lat": 39.1806338,
+  "lon": -94.5736134,
+  "tags": {
+    "historic": "memorial",
+    "name": "Veterans Monument"
+  }
+},
+{
+  "type": "node",
+  "id": 5805062219,
+  "lat": 39.0146465,
+  "lon": -94.6903593,
+  "tags": {
+    "artist_name": "Kwan Wu",
+    "artwork_type": "sculpture",
+    "description": "A waterfall with bear sculptures.",
+    "name": "MOTHERHOOD",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5809740367,
+  "lat": 39.0759185,
+  "lon": -94.5811186,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "Campbell Family"
+  }
+},
+{
+  "type": "node",
+  "id": 5809740368,
+  "lat": 39.0756267,
+  "lon": -94.5806465,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "John Calvin McCoy"
+  }
+},
+{
+  "type": "node",
+  "id": 5809740369,
+  "lat": 39.0755962,
+  "lon": -94.5807297,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "Richard H. Nelson"
+  }
+},
+{
+  "type": "node",
+  "id": 5809740370,
+  "lat": 39.0757720,
+  "lon": -94.5806372,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "George Caleb Bingham"
+  }
+},
+{
+  "type": "node",
+  "id": 5809740371,
+  "lat": 39.0758687,
+  "lon": -94.5811190,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "William Gillis"
+  }
+},
+{
+  "type": "node",
+  "id": 5818908442,
+  "lat": 39.0247632,
+  "lon": -94.6943465,
+  "tags": {
+    "artist_name": "Christopher Weed",
+    "artwork_type": "sculpture",
+    "material": "metal,_chrome",
+    "name": "PLANTING THE SEEDS",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5818908443,
+  "lat": 39.0223786,
+  "lon": -94.6944086,
+  "tags": {
+    "artist_name": "Dan Maginn, DRAW Architecture + Urban Design",
+    "name": "STILL TIME",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 5912294813,
+  "lat": 39.0231042,
+  "lon": -94.7212937,
+  "tags": {
+    "artwork_type": "statue",
+    "description": "A life-size bronze statue depicting Chief Charles Bluejacket - a Shawnee Indian Chief, minister and farmer in the town's early days was created by local artist Charles Goslin and placed on the northeast corner of Johnson Drive and Cody, at Herman Laird Pa",
+    "name": "Chief Charles Bluejacket Statue",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 6292265455,
+  "lat": 39.0962356,
+  "lon": -94.5808751,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Union Prison Collapse",
+    "ref:hmdb": "42056"
+  }
+},
+{
+  "type": "node",
+  "id": 6296864323,
+  "lat": 39.1047218,
+  "lon": -94.5889007,
+  "tags": {
+    "artist_name": "Dave Stevens",
+    "artwork_type": "sculpture",
+    "material": "steel",
+    "name": "The Needle",
+    "tourism": "artwork",
+    "website": "https://kcparks.org/places/the-needle/"
+  }
+},
+{
+  "type": "node",
+  "id": 6311767124,
+  "lat": 39.0543375,
+  "lon": -94.5859748,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Major Murray Davis Memorial",
+    "website": "https://kcparks.org/places/davis-mjr-murray-memorial-2/"
+  }
+},
+{
+  "type": "node",
+  "id": 7703116742,
+  "lat": 39.1890826,
+  "lon": -94.6100254,
+  "tags": {
+    "artwork_type": "installation",
+    "name": "Monarch Sculpture",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 7818683625,
+  "lat": 39.2025007,
+  "lon": -94.6105756,
+  "tags": {
+    "artwork_type": "installation",
+    "name": "Giant Chair",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8148054244,
+  "lat": 38.8787312,
+  "lon": -94.6945236,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Miller’s Wood Sports Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 8518534861,
+  "lat": 39.1081448,
+  "lon": -94.5842530,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Trolley Tom"
+  }
+},
+{
+  "type": "node",
+  "id": 8692005787,
+  "lat": 39.0519562,
+  "lon": -94.4793304,
+  "tags": {
+    "artwork_type": "statue",
+    "layer": "1",
+    "name": "Frank White",
+    "subject:wikidata": "Q3299372",
+    "subject:wikipedia": "en:Frank White (baseball)",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8692005788,
+  "lat": 39.0518534,
+  "lon": -94.4792654,
+  "tags": {
+    "artwork_type": "statue",
+    "layer": "1",
+    "name": "Dick Howser",
+    "subject:wikidata": "Q5273030",
+    "subject:wikipedia": "en:Dick Howser",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8692005789,
+  "lat": 39.0517447,
+  "lon": -94.4792229,
+  "tags": {
+    "artwork_type": "statue",
+    "layer": "1",
+    "name": "George Brett",
+    "subject:wikidata": "Q1152442",
+    "subject:wikipedia": "en:George Brett",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8692005791,
+  "lat": 39.0523564,
+  "lon": -94.4798048,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Ewing and Muriel Kauffman",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 8715259418,
+  "lat": 39.0498046,
+  "lon": -94.4828042,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Lamar Hunt",
+    "subject:wikidata": "Q187912",
+    "subject:wikipedia": "en:Lamar Hunt",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9766024418,
+  "lat": 38.9266766,
+  "lon": -94.6280366,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Monarchs Cow Parade",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9866172007,
+  "lat": 39.0445426,
+  "lon": -94.5812457,
+  "tags": {
+    "artist_name": "Claes Oldenburg and Coosje van Bruggen",
+    "artwork_type": "sculpture",
+    "material": "aluminium",
+    "name": "Shuttlecocks",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9866172008,
+  "lat": 39.0454914,
+  "lon": -94.5813448,
+  "tags": {
+    "artist_name": "Claes Oldenburg and Coosje van Bruggen",
+    "artwork_type": "sculpture",
+    "material": "aluminium",
+    "name": "Shuttlecocks",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9866172009,
+  "lat": 39.0434256,
+  "lon": -94.5812539,
+  "tags": {
+    "artist_name": "Claes Oldenburg and Coosje van Bruggen",
+    "artwork_type": "sculpture",
+    "material": "aluminium",
+    "name": "Shuttlecocks",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9866172010,
+  "lat": 39.0425783,
+  "lon": -94.5808667,
+  "tags": {
+    "artist_name": "Claes Oldenburg and Coosje van Bruggen",
+    "artwork_type": "sculpture",
+    "material": "aluminium",
+    "name": "Shuttlecocks",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9882344008,
+  "lat": 39.0414462,
+  "lon": -94.5933863,
+  "tags": {
+    "artwork_type": "statue",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric",
+    "light:count": "3",
+    "light:shape": "cylindrical",
+    "name": "Granada Light",
+    "support": "pole",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9882344009,
+  "lat": 39.0412038,
+  "lon": -94.5937039,
+  "tags": {
+    "artwork_type": "statue",
+    "lamp_mount": "straight_mast",
+    "lamp_type": "electric",
+    "light:count": "1",
+    "light:shape": "cylindrical",
+    "name": "Santa Maria Light",
+    "support": "pole",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9887783543,
+  "lat": 39.0617229,
+  "lon": -94.5813852,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The First Golf Course in Kansas City",
+    "support": "post"
+  }
+},
+{
+  "type": "node",
+  "id": 9888861293,
+  "lat": 39.0837000,
+  "lon": -94.5821074,
+  "tags": {
+    "artist_name": "Alexander Calder",
+    "artwork_type": "sculpture",
+    "name": "Shiva",
+    "start_date": "1965",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9890161728,
+  "lat": 39.0785249,
+  "lon": -94.5841164,
+  "tags": {
+    "artist_name": "Kenneth Snelson",
+    "artwork_type": "sculpture",
+    "material": "metal",
+    "name": "Triple Crown",
+    "start_date": "1991",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9890161729,
+  "lat": 39.0785565,
+  "lon": -94.5788882,
+  "tags": {
+    "artist_name": "Gordon MacKenzie",
+    "artwork_type": "sculpture",
+    "name": "Bringing the Pieces Together",
+    "start_date": "1986",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9898180815,
+  "lat": 38.9225169,
+  "lon": -94.5091096,
+  "tags": {
+    "historic": "memorial",
+    "name": "Ruskin Heights Tornado Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 9960256986,
+  "lat": 39.0538900,
+  "lon": -94.5876426,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Historic Harris-Kearney House",
+    "support": "post"
+  }
+},
+{
+  "type": "node",
+  "id": 9981967871,
+  "lat": 39.1068266,
+  "lon": -94.5615064,
+  "tags": {
+    "artist_name": "Teresia Harding",
+    "artwork_type": "statue",
+    "name": "Buttons and Bovine",
+    "source": "https://kansascity.libguides.com/blog/About-That-Cow",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9984077747,
+  "lat": 39.0399267,
+  "lon": -94.5919072,
+  "tags": {
+    "artist_name": "Oscar Nemon",
+    "artwork_type": "statue",
+    "description": "Statue of Winston and Clementine Churchill",
+    "material": "bronze",
+    "name": "Married Love",
+    "source": "https://cityoffountains.org/married-love/",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9984129991,
+  "lat": 39.0411514,
+  "lon": -94.5947187,
+  "tags": {
+    "artist_name": "George Lundeen",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "Benjamin Franklin",
+    "source": "https://cityoffountains.org/ben-franklin/;https://theclio.com/entry/144043",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 9984235427,
+  "lat": 39.0731943,
+  "lon": -94.6660680,
+  "tags": {
+    "artwork_type": "mural",
+    "name": "Anthology of Argentine Mural",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10236688671,
+  "lat": 39.1017395,
+  "lon": -94.6012530,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City",
+    "support": "post"
+  }
+},
+{
+  "type": "node",
+  "id": 10279071072,
+  "lat": 39.0929922,
+  "lon": -94.4204760,
+  "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Independence Veterans Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 10279071100,
+  "lat": 39.0929979,
+  "lon": -94.4203244,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First United Methodist Church",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=34749"
+  }
+},
+{
+  "type": "node",
+  "id": 10279107334,
+  "lat": 39.0944738,
+  "lon": -94.4199731,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "The Minor House",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=144551"
+  }
+},
+{
+  "type": "node",
+  "id": 10281544518,
+  "lat": 39.0909623,
+  "lon": -94.4162984,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "1827 Log Courthouse",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=117026"
+  }
+},
+{
+  "type": "node",
+  "id": 10281713803,
+  "lat": 39.0839150,
+  "lon": -94.4153801,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Hughes House",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=140405"
+  }
+},
+{
+  "type": "node",
+  "id": 10281767155,
+  "lat": 39.0928983,
+  "lon": -94.4169292,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Harry S Truman",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10281767200,
+  "lat": 39.0936815,
+  "lon": -94.4158268,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Second Battle of Independence October 1864",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=144441"
+  }
+},
+{
+  "type": "node",
+  "id": 10284219362,
+  "lat": 39.0964993,
+  "lon": -94.4269333,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Truman Boyhood Home",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10294155828,
+  "lat": 39.0929469,
+  "lon": -94.4190408,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First Fireproof Building in Independence"
+  }
+},
+{
+  "type": "node",
+  "id": 10294155830,
+  "lat": 39.0930248,
+  "lon": -94.4205032,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Dedicated June 5, 2004. Plaque placed by Independence Pioneers Chapter, Daughters of the American Revolution, November 11, 2009.",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "The City of Independence Veterans Courtyard"
+  }
+},
+{
+  "type": "node",
+  "id": 10294155831,
+  "lat": 39.0929963,
+  "lon": -94.4206083,
+  "tags": {
+    "artwork_type": "sculpture",
+    "material": "metal",
+    "name": "Bertoldie Memorial",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10294155832,
+  "lat": 39.0930469,
+  "lon": -94.4206214,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Sacred to the memory of our sons who paid the supreme sacrifice in World War II, 1941-1945. Erected by Navy Mother's Club No. 185, Independence, Missouri - 1954.",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "World War II Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 10294155833,
+  "lat": 39.0930685,
+  "lon": -94.4205901,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "They Carried The Torch of Freedom"
+  }
+},
+{
+  "type": "node",
+  "id": 10294395361,
+  "lat": 39.0915279,
+  "lon": -94.4212028,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "First Christian Church",
+    "support": "pole",
+    "website": "https://www.hmdb.org/m.asp?m=121823"
+  }
+},
+{
+  "type": "node",
+  "id": 10294434506,
+  "lat": 39.0933606,
+  "lon": -94.4129535,
+  "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "memorial",
+    "name": "Independence Police Memorial",
+    "website": "https://www.ci.independence.mo.us/IPD/Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 10294537173,
+  "lat": 39.0950647,
+  "lon": -94.4168274,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Trinity Episcopal Church",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10294605440,
+  "lat": 39.0969720,
+  "lon": -94.4167195,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Saint Mary's Catholic Church",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10295523697,
+  "lat": 39.1074958,
+  "lon": -94.4164835,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Vaile Mansion",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10303693855,
+  "lat": 39.0825514,
+  "lon": -94.4570504,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Hill Farm and Cemetery",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10547988539,
+  "lat": 39.0982657,
+  "lon": -94.5749483,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Saint Mary's Church",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 10628314306,
+  "lat": 39.0978074,
+  "lon": -94.4708081,
+  "tags": {
+    "historic": "memorial",
+    "name": "Jim Bridger Monument"
+  }
+},
+{
+  "type": "node",
+  "id": 10687040575,
+  "lat": 39.2983181,
+  "lon": -94.7192147,
+  "tags": {
+    "name": "Molten Swing",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10751277191,
+  "lat": 38.9747560,
+  "lon": -94.6840046,
+  "tags": {
+    "artist_name": "Larry Young",
+    "artwork_type": "statue",
+    "material": "metal",
+    "name": "Blackbird",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10844251746,
+  "lat": 38.9414918,
+  "lon": -94.6679929,
+  "tags": {
+    "artist_name": "Matt Kirby",
+    "artwork_type": "sculpture",
+    "name": "Pierced Sky",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10844251747,
+  "lat": 38.9132715,
+  "lon": -94.6691518,
+  "tags": {
+    "artist_name": "David Stromeyer",
+    "artwork_type": "sculpture",
+    "name": "Shim Sham Shimmy",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10844251748,
+  "lat": 38.9248425,
+  "lon": -94.7098392,
+  "tags": {
+    "artist_name": "Devin Laurence Field",
+    "artwork_type": "sculpture",
+    "name": "Hybrid Circle",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10844251749,
+  "lat": 38.9280933,
+  "lon": -94.6559911,
+  "tags": {
+    "artist_name": "Steven Richardson",
+    "artwork_type": "sculpture",
+    "name": "Converge",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10878224752,
+  "lat": 38.9398181,
+  "lon": -94.6414495,
+  "tags": {
+    "artist_name": "Dennis Smith",
+    "artwork_type": "sculpture",
+    "material": "metal",
+    "name": "Soaring",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10912806204,
+  "lat": 38.9823564,
+  "lon": -94.6734775,
+  "tags": {
+    "artist_name": "Gary Kahle",
+    "artwork_type": "sculpture",
+    "material": "steel",
+    "name": "A Great Place to Land",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979978915,
+  "lat": 39.0504590,
+  "lon": -94.6170044,
+  "tags": {
+    "artist_name": "E.S. Schubert",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "Marcus Aurelius",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990921,
+  "lat": 39.0281784,
+  "lon": -94.6439748,
+  "tags": {
+    "artist:wikidata": "Q3496600",
+    "artist_name": "Jorge Blanco",
+    "artwork_type": "installation",
+    "name": "See Red Run",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990926,
+  "lat": 39.0434206,
+  "lon": -94.6432535,
+  "tags": {
+    "artist_name": "Joe Willams and Michael Wilkerson",
+    "artwork_type": "installation",
+    "name": "Ukraine Hedgehog",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990928,
+  "lat": 39.0397458,
+  "lon": -94.6386091,
+  "tags": {
+    "artwork_type": "mural",
+    "name": "Aldi Staircase",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990929,
+  "lat": 39.0423319,
+  "lon": -94.6383945,
+  "tags": {
+    "amenity": "bench",
+    "artist:wikipedia": "en:Jorge_Blanco_(artist)",
+    "artist_name": "Jorge Blanco",
+    "artwork_type": "bench",
+    "name": "Yellow Bench",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990938,
+  "lat": 39.0364732,
+  "lon": -94.6385476,
+  "tags": {
+    "artist_name": "John Northington",
+    "artwork_type": "installation",
+    "name": "Pylon",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990939,
+  "lat": 39.0364671,
+  "lon": -94.6382994,
+  "tags": {
+    "artist_name": "Amie Jacobson;Dierk van Keppel",
+    "artwork_type": "installation",
+    "name": "Damsel in Blue",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990951,
+  "lat": 39.0393476,
+  "lon": -94.6403183,
+  "tags": {
+    "artist_name": "Laura Rendlen",
+    "artwork_type": "installation",
+    "name": "Sunflowers",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990952,
+  "lat": 39.0356956,
+  "lon": -94.6387836,
+  "tags": {
+    "artist:wikidata": "Q5931900",
+    "artist_name": "Hugh Merrill",
+    "artwork_type": "sculpture",
+    "name": "Surfing 3",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990953,
+  "lat": 39.0408034,
+  "lon": -94.6411802,
+  "tags": {
+    "artist_name": "Cindy Heller",
+    "artwork_type": "installation",
+    "name": "Growing Peace, Love, and Harmony in KC",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10979990958,
+  "lat": 39.0286707,
+  "lon": -94.6430178,
+  "tags": {
+    "artist_name": "Darren Miller",
+    "artwork_type": "sculpture",
+    "name": "Kinetic Sculpture",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 10981281976,
+  "lat": 38.9621188,
+  "lon": -94.6470727,
+  "tags": {
+    "artist_name": "Ami Jacobson",
+    "artwork_type": "installation",
+    "name": "Gateway",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11105732188,
+  "lat": 39.0918747,
+  "lon": -94.5772420,
+  "tags": {
+    "artist_name": "Various",
+    "artwork_type": "graffiti",
+    "name": "Art Alley",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11106017971,
+  "lat": 38.9989793,
+  "lon": -94.6994473,
+  "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "stele",
+    "name": "AT&T Pocket Park"
+  }
+},
+{
+  "type": "node",
+  "id": 11140125175,
+  "lat": 39.0253069,
+  "lon": -94.6399958,
+  "tags": {
+    "artist:wikidata": "Q6311471",
+    "artist_name": "Jun Kaneko",
+    "artwork_type": "sculpture",
+    "name": "Untitled Dango 2009",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11140125176,
+  "lat": 39.0241271,
+  "lon": -94.6439748,
+  "tags": {
+    "artist_name": "Eric Candee",
+    "artwork_type": "sculpture",
+    "name": "River Totem 1",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11140125177,
+  "lat": 39.0241383,
+  "lon": -94.6438812,
+  "tags": {
+    "artist_name": "Eric Candee",
+    "artwork_type": "sculpture",
+    "name": "River Totem 2",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11140125185,
+  "lat": 39.0348042,
+  "lon": -94.6422494,
+  "tags": {
+    "artist_name": "Ian Cochran",
+    "artwork_type": "sculpture",
+    "name": "Lines of Corona",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11140125186,
+  "lat": 39.0421169,
+  "lon": -94.6384468,
+  "tags": {
+    "artist_name": "Thomas S. Smith",
+    "artwork_type": "sculpture",
+    "name": "Blockhead",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11140179824,
+  "lat": 38.9838551,
+  "lon": -94.6722101,
+  "tags": {
+    "artist_name": "Kwan Wu",
+    "artwork_type": "statue",
+    "name": "William Strang",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11140179825,
+  "lat": 38.9302912,
+  "lon": -94.6745985,
+  "tags": {
+    "artist_name": "A. Regier",
+    "artwork_type": "sculpture",
+    "name": "Spirit of Dick Molamphy",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11148399588,
+  "lat": 39.0404685,
+  "lon": -94.6467032,
+  "tags": {
+    "artist_name": "John Northington",
+    "artwork_type": "sculpture",
+    "name": "Scourge",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11148399590,
+  "lat": 39.0405705,
+  "lon": -94.6469658,
+  "tags": {
+    "artist_name": "John Northington",
+    "artwork_type": "sculpture",
+    "name": "Scourge",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11406352665,
+  "lat": 39.0492811,
+  "lon": -94.5879820,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Mill Creek Viaduct Historic Marker",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 11406352667,
+  "lat": 39.0494695,
+  "lon": -94.5869878,
+  "tags": {
+    "artwork_type": "mural",
+    "name": "True Blue Community",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11408295797,
+  "lat": 39.0496696,
+  "lon": -94.5984253,
+  "tags": {
+    "artwork_type": "mural",
+    "name": "RBG",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11447368355,
+  "lat": 39.0504308,
+  "lon": -94.6048127,
+  "tags": {
+    "artwork_type": "mural",
+    "name": "KC Skyline Mural",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11447466308,
+  "lat": 39.0494846,
+  "lon": -94.5858946,
+  "tags": {
+    "name": "Artspace Featured Art",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11469894369,
+  "lat": 39.0501432,
+  "lon": -94.6175659,
+  "tags": {
+    "artwork_type": "graffiti",
+    "name": "Rosedale",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11480647870,
+  "lat": 39.1130705,
+  "lon": -94.5449844,
+  "tags": {
+    "amenity": "bicycle_parking",
+    "artist_name": "Dick Jobe;Beth Nygard",
+    "artwork_type": "sculpture",
+    "covered": "no",
+    "name": "Constrained Chaos",
+    "opening_hours": "24/7",
+    "tourism": "artwork",
+    "website": "https://northeastnews.net/pages/constrained-chaos-unveiled/"
+  }
+},
+{
+  "type": "node",
+  "id": 11497935265,
+  "lat": 39.0479697,
+  "lon": -94.5903033,
+  "tags": {
+    "artist_name": "Kar Woo and Artists Helping the Homeless",
+    "name": "Steps Of Life",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11497992436,
+  "lat": 39.0479998,
+  "lon": -94.5901888,
+  "tags": {
+    "artist_name": "Kar Woo and Artists Helping the Homeless",
+    "artwork_type": "sculpture",
+    "name": "Awakening",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11498029729,
+  "lat": 39.0474363,
+  "lon": -94.5907700,
+  "tags": {
+    "artist_name": "Matt Kirby",
+    "artwork_type": "sculpture",
+    "name": "Wisdom's Pearl",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11560873374,
+  "lat": 39.0478189,
+  "lon": -94.5454613,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "roadside_memorial",
+    "name": "Roadside Accident Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 11611089538,
+  "lat": 39.0431480,
+  "lon": -94.5866488,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Steeple Of Light"
+  }
+},
+{
+  "type": "node",
+  "id": 11611089539,
+  "lat": 39.0430571,
+  "lon": -94.5865871,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Community Christian Church"
+  }
+},
+{
+  "type": "node",
+  "id": 11611335665,
+  "lat": 39.0386147,
+  "lon": -94.5873159,
+  "tags": {
+    "fixme": "Please merge me into a nearby building",
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Board Of Trade"
+  }
+},
+{
+  "type": "node",
+  "id": 11688511921,
+  "lat": 39.0549617,
+  "lon": -94.5859303,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Time Capsule: Thomas G Patterson Plaza"
+  }
+},
+{
+  "type": "node",
+  "id": 11689445301,
+  "lat": 39.0247341,
+  "lon": -94.6944129,
+  "tags": {
+    "artist_name": "Christopher Weed",
+    "artwork_type": "sculpture",
+    "material": "metal,_chrome",
+    "name": "PLANTING THE SEEDS",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11689445302,
+  "lat": 39.0246826,
+  "lon": -94.6942656,
+  "tags": {
+    "artist_name": "Christopher Weed",
+    "artwork_type": "sculpture",
+    "material": "metal,_chrome",
+    "name": "PLANTING THE SEEDS",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11709003926,
+  "lat": 39.0605716,
+  "lon": -94.5856572,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "National Registry Of Historic Places"
+  }
+},
+{
+  "type": "node",
+  "id": 11717486129,
+  "lat": 39.0429304,
+  "lon": -94.6427568,
+  "tags": {
+    "artist_name": "Nathan S. Pierce",
+    "artwork_type": "sculpture",
+    "name": "Origin",
+    "note": "approimate location, not sure exactly without satellite",
+    "operator": "City of Roeland Park",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11804015764,
+  "lat": 39.0397384,
+  "lon": -94.5911557,
+  "tags": {
+    "artist_name": "Bernhard Zuckerman",
+    "artwork_type": "statue",
+    "name": "Lo Spinario Statue",
+    "name_2": "Boy With The Thorn",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868073764,
+  "lat": 39.0424262,
+  "lon": -94.5906488,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Wild Boar of Florence",
+    "start_date": "1962",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868094746,
+  "lat": 39.0424228,
+  "lon": -94.5901782,
+  "tags": {
+    "artist_name": "J. Seward Johnson, Jr.",
+    "artwork_type": "sculpture",
+    "name": "Out to Lunch",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868117062,
+  "lat": 39.0411194,
+  "lon": -94.5916488,
+  "tags": {
+    "artist_name": "Paul McGovney",
+    "artwork_type": "sculpture",
+    "name": "Pegasus",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868141420,
+  "lat": 39.0410006,
+  "lon": -94.5934463,
+  "tags": {
+    "artist:wikipedia": "Glenna_Goodacre",
+    "artist_name": "Glenna Goodacre",
+    "artwork_type": "sculpture",
+    "name": "April",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868141421,
+  "lat": 39.0403617,
+  "lon": -94.5934083,
+  "tags": {
+    "artist_name": "Paul McGovney",
+    "artwork_type": "sculpture",
+    "name": "Mercury",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868141425,
+  "lat": 39.0394137,
+  "lon": -94.5931179,
+  "tags": {
+    "artist_name": "L.E. Shafer",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "The Wagon Master",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868141426,
+  "lat": 39.0404570,
+  "lon": -94.5911879,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "New Friends",
+    "start_date": "1997-06-20",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868141427,
+  "lat": 39.0406240,
+  "lon": -94.5902686,
+  "tags": {
+    "name": "Chinese Warriors",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868141428,
+  "lat": 39.0407376,
+  "lon": -94.5914671,
+  "tags": {
+    "artist_name": "Donatello Gabriella",
+    "artwork_type": "sculpture",
+    "name": "Pomona",
+    "start_date": "1969",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11868141446,
+  "lat": 39.0407313,
+  "lon": -94.5911778,
+  "tags": {
+    "artist_name": "Mark Lundeen",
+    "artwork_type": "sculpture",
+    "name": "Monkey Business",
+    "start_date": "1990",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11873347180,
+  "lat": 39.0044593,
+  "lon": -94.6304163,
+  "tags": {
+    "artist_name": "Anna Belle Campbell",
+    "artwork_type": "sculpture",
+    "name": "Homesteaders",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11873347199,
+  "lat": 39.0339678,
+  "lon": -94.5942699,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Adam",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11873347218,
+  "lat": 39.0339638,
+  "lon": -94.5941134,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Eve",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11873347239,
+  "lat": 39.0420323,
+  "lon": -94.5888705,
+  "tags": {
+    "amenity": "fountain",
+    "artwork_type": "sculpture",
+    "name": "Fountain of Bacchus",
+    "name_2": "Pan and the Nymphs Fountain",
+    "start_date": "1967",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880171837,
+  "lat": 39.0423305,
+  "lon": -94.5917275,
+  "tags": {
+    "artist_name": "Paul McGovney",
+    "artwork_type": "sculpture",
+    "name": "Sleeping Child",
+    "start_date": "1963",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880171838,
+  "lat": 39.0421848,
+  "lon": -94.5910905,
+  "tags": {
+    "artist_name": "Raffaello Romanelli",
+    "artwork_type": "sculpture",
+    "name": "Michaelangelo as Apprentice",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880171841,
+  "lat": 39.0424619,
+  "lon": -94.5914296,
+  "tags": {
+    "artist_name": "Dennis Smith",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "Quiet Talk",
+    "start_date": "1987",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252608,
+  "lat": 39.0388124,
+  "lon": -94.5812938,
+  "tags": {
+    "artist_name": "Carl Milles",
+    "artwork_type": "sculpture",
+    "name": "St. Martin of Tours",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252609,
+  "lat": 39.0388126,
+  "lon": -94.5813166,
+  "tags": {
+    "artist_name": "Carl Milles",
+    "artwork_type": "sculpture",
+    "name": "Angel Playing Flute",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252610,
+  "lat": 39.0388169,
+  "lon": -94.5812673,
+  "tags": {
+    "artist_name": "Carl Milles",
+    "artwork_type": "sculpture",
+    "name": "Seated Angel",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252611,
+  "lat": 39.0388046,
+  "lon": -94.5812835,
+  "tags": {
+    "artist_name": "Carl Milles",
+    "artwork_type": "sculpture",
+    "name": "Beggar",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11880252612,
+  "lat": 39.0387815,
+  "lon": -94.5812399,
+  "tags": {
+    "artist_name": "Carl Milles",
+    "artwork_type": "sculpture",
+    "name": "Faun",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11913888399,
+  "lat": 39.0029093,
+  "lon": -94.5728795,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "John \"Buck\" O'Neil\nNov. 13, 1911 - Oct. 6, 2006\n\"A Life of Learning & Loving\"\n\"If I'm a Hall of Famer for you, that's all right with me. Just keep loving old Buck. Don't weep for Buck. No, man, be happy, be thankful!\"",
+    "memorial": "grave",
+    "name": "Buck O'Neil",
+    "subject:wikidata": "Q2398459",
+    "subject:wikipedia": "en:Buck O'Neil"
+  }
+},
+{
+  "type": "node",
+  "id": 11914179373,
+  "lat": 39.0026266,
+  "lon": -94.5661553,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Joyce C. Hall",
+    "memorial": "grave",
+    "name": "Joyce Clyde Hall",
+    "subject:wikidata": "Q6297503",
+    "subject:wikipedia": "en:J. C. Hall (businessman)"
+  }
+},
+{
+  "type": "node",
+  "id": 11914181560,
+  "lat": 39.1088876,
+  "lon": -94.5086030,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "BELOVED FATHER, GRANDFATHER\nUNCLE, BROTHER AND SON OF\nKANSAS CITY\nHE HAD SPUNK",
+    "memorial": "grave",
+    "name": "Ed Asner",
+    "subject:wikidata": "Q154421",
+    "subject:wikipedia": "en:Ed Asner"
+  }
+},
+{
+  "type": "node",
+  "id": 11914208396,
+  "lat": 39.0959941,
+  "lon": -94.4809445,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "Charlie \"Bird\" Parker",
+    "subject:wikidata": "Q103767",
+    "subject:wikipedia": "en:Charlie Parker"
+  }
+},
+{
+  "type": "node",
+  "id": 11914223142,
+  "lat": 39.0394614,
+  "lon": -94.5794166,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "Ewing Marion Kauffman",
+    "subject:wikidata": "Q1383223",
+    "subject:wikipedia": "en:Ewing Kauffman"
+  }
+},
+{
+  "type": "node",
+  "id": 11932195022,
+  "lat": 39.0017904,
+  "lon": -94.6314028,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Wild Boar of Florence",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11952710450,
+  "lat": 39.0762009,
+  "lon": -94.5865197,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "The Spirit Of industry",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 11952710451,
+  "lat": 39.0761962,
+  "lon": -94.5866035,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "The Spirit of Commerce",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12385768555,
+  "lat": 39.0973440,
+  "lon": -94.5839287,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Metropolitan Crime Commission",
+    "ref:hmdb": "134079"
+  }
+},
+{
+  "type": "node",
+  "id": 12385842892,
+  "lat": 39.1027211,
+  "lon": -94.5842992,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Future Farmers of America",
+    "ref:hmdb": "252077"
+  }
+},
+{
+  "type": "node",
+  "id": 12385885644,
+  "lat": 39.1010534,
+  "lon": -94.5917782,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The Old French Cemetery",
+    "ref:hmdb": "86273"
+  }
+},
+{
+  "type": "node",
+  "id": 12385885645,
+  "lat": 39.1028693,
+  "lon": -94.5933065,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Lynching in America",
+    "ref:hmdb": "258883"
+  }
+},
+{
+  "type": "node",
+  "id": 12387729706,
+  "lat": 39.1060749,
+  "lon": -94.5947203,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Slavery in Kansas City",
+    "ref:hmdb": "199291",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 12387768506,
+  "lat": 39.0928950,
+  "lon": -94.6063934,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Stock Yards",
+    "ref:hmdb": "199289",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 12392356955,
+  "lat": 39.1024167,
+  "lon": -94.5867704,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Mark Twain",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12439503670,
+  "lat": 39.1011504,
+  "lon": -94.5782493,
+  "tags": {
+    "artist_name": "Bruce Wolfe",
+    "artwork_type": "statue",
+    "material": "bronze",
+    "name": "Ilus W. Davis Memorial",
+    "start_date": "2004",
+    "tourism": "artwork",
+    "website": "https://kcparks.org/places/davis-ilus-w-memorial-2/"
+  }
+},
+{
+  "type": "node",
+  "id": 12439503671,
+  "lat": 39.1018643,
+  "lon": -94.5781826,
+  "tags": {
+    "historic": "memorial",
+    "name": "The Native Sons and Daughters of Greater Kansas City Monument",
+    "start_date": "2018",
+    "website": "https://kcparks.org/places/nsdgkc-monument/"
+  }
+},
+{
+  "type": "node",
+  "id": 12439503674,
+  "lat": 39.1032655,
+  "lon": -94.5774541,
+  "tags": {
+    "artist_name": "Kwan Wu",
+    "historic": "memorial",
+    "material": "bronze",
+    "name": "Bill Of Rights Monument",
+    "start_date": "1991",
+    "website": "https://kcparks.org/places/bill-of-rights-monument-2/"
+  }
+},
+{
+  "type": "node",
+  "id": 12442065276,
+  "lat": 39.0859835,
+  "lon": -94.5786627,
+  "tags": {
+    "artist_name": "Rita Blitt",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "Sending Love",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12456431161,
+  "lat": 39.0416787,
+  "lon": -94.5892488,
+  "tags": {
+    "artist_name": "Pasquale Romanelli",
+    "artwork_type": "statue",
+    "name": "Ruth",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12477216123,
+  "lat": 39.0410033,
+  "lon": -94.5892016,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Diane",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12485792578,
+  "lat": 38.9013142,
+  "lon": -94.6484094,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Cloud Gate",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12486723300,
+  "lat": 38.9262803,
+  "lon": -94.5764553,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Hygeia",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12752859563,
+  "lat": 39.1081608,
+  "lon": -94.5842265,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Streetcars And Trolleys"
+  }
+},
+{
+  "type": "node",
+  "id": 12752860528,
+  "lat": 39.1088860,
+  "lon": -94.5845101,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "General Orders No 11",
+    "panoramax": "58cb861d-982c-4860-acb3-225fffbcac92"
+  }
+},
+{
+  "type": "node",
+  "id": 12752860871,
+  "lat": 39.1088373,
+  "lon": -94.5842285,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Pacific House Built 1868"
+  }
+},
+{
+  "type": "node",
+  "id": 12752911111,
+  "lat": 39.1111825,
+  "lon": -94.5838040,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Abstract Sculpture",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12752926438,
+  "lat": 39.1112341,
+  "lon": -94.5837297,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Town Of Kansas"
+  }
+},
+{
+  "type": "node",
+  "id": 12765986789,
+  "lat": 39.0834585,
+  "lon": -94.5853373,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Liberty Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 12832854103,
+  "lat": 39.0265156,
+  "lon": -94.4597179,
+  "tags": {
+    "direction": "0",
+    "historic": "memorial",
+    "inscription": "Brooking Cemetery. Family Cemetery of Alvan Brooking (1796-1857), Jackson county judge (1842-48), Missouri state senator (1850-54).\nBrooking Township was named in his honor, March 13, 1872.\nBurials in the early 1840's.\nErected - Raytown Hist Soc, 1970.",
+    "mapillary": "1222029796299901",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Brooking Cemetery",
+    "website": "https://www.findagrave.com/cemetery/27764/brooking-cemetery"
+  }
+},
+{
+  "type": "node",
+  "id": 12865931168,
+  "lat": 39.0462110,
+  "lon": -94.5847884,
+  "tags": {
+    "artist_name": "Louise Bourgeois",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "Spider",
+    "start_date": "1996",
+    "tourism": "artwork",
+    "website": "https://www.kemperart.org/collection/spider"
+  }
+},
+{
+  "type": "node",
+  "id": 12865931169,
+  "lat": 39.0466618,
+  "lon": -94.5845661,
+  "tags": {
+    "artist_name": "Claes Oldenburg;Coosje van Bruggen",
+    "artwork_type": "sculpture",
+    "material": "polyurethane",
+    "name": "Architect's Handkerchief",
+    "start_date": "1999",
+    "tourism": "artwork",
+    "website": "https://www.kemperart.org/collection/architects-handkerchief"
+  }
+},
+{
+  "type": "node",
+  "id": 12865931170,
+  "lat": 39.0461401,
+  "lon": -94.5854018,
+  "tags": {
+    "artist_name": "Jacques Lipchitz",
+    "artwork_type": "sculpture",
+    "material": "bronze",
+    "name": "Bellerophon Taming Pegasus: Large Version",
+    "start_date": "1964",
+    "tourism": "artwork",
+    "website": "https://www.kemperart.org/collection/bellerophon-taming-pegasus-large-version"
+  }
+},
+{
+  "type": "node",
+  "id": 12869806050,
+  "lat": 39.0682097,
+  "lon": -94.3923868,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Andrew Drumm",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12869929726,
+  "lat": 39.0398114,
+  "lon": -94.5773004,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Ewing and Muriel Kauffman",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 12869929896,
+  "lat": 39.0394613,
+  "lon": -94.5793999,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "Muriel McBrien Kauffman"
+  }
+},
+{
+  "type": "node",
+  "id": 12876371340,
+  "lat": 39.0083696,
+  "lon": -94.5327284,
+  "tags": {
+    "artist_name": "Douglas Kornfeld",
+    "artwork_type": "sculpture",
+    "material": "steel",
+    "name": "The mind is not a vessel to be filled but a fire to be kindled",
+    "start_date": "2023",
+    "tourism": "artwork",
+    "website": "https://kcparks.org/places/vessel/"
+  }
+},
+{
+  "type": "node",
+  "id": 13357844732,
+  "lat": 38.9704056,
+  "lon": -94.7523043,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Rolling Magic",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 13398042389,
+  "lat": 39.0508137,
+  "lon": -94.5866037,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "KC Heart",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 13398143294,
+  "lat": 39.0535650,
+  "lon": -94.5877556,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Restoration Of Native Grassland"
+  }
+},
+{
+  "type": "node",
+  "id": 13398158552,
+  "lat": 39.0545394,
+  "lon": -94.5875894,
+  "tags": {
+    "artwork_type": "sculpture",
+    "name": "Antique Car At Pryde's",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 13463502483,
+  "lat": 39.0320522,
+  "lon": -94.5719429,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Sacred Heart of Jesus",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 13463691433,
+  "lat": 39.0320034,
+  "lon": -94.5726508,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Saint Ignatius of Loyola",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 13465371201,
+  "lat": 39.0321936,
+  "lon": -94.5717369,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Mary, Mother of God",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 13465490031,
+  "lat": 39.0314863,
+  "lon": -94.5723553,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "With thanks to God, this Commons is dedicated to the Rev. Edward Kinerk, S.J., '64, the thirteenth president of Rockhurst University, 1998-2006, who taught us how to love, serve, and lead God's people.",
+    "material": "bronze",
+    "memorial": "plaque",
+    "name": "Kinerk Commons",
+    "start_date": "2007-06-07"
+  }
+},
+{
+  "type": "node",
+  "id": 13482396920,
+  "lat": 39.0502239,
+  "lon": -94.5881007,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Kansas City Vietnam Veterans Memorial Fountain"
+  }
+},
+{
+  "type": "node",
+  "id": 13537051227,
+  "lat": 38.9554531,
+  "lon": -94.6517276,
+  "tags": {
+    "name": "Cobalt Colts Ambulance",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 13681064230,
+  "lat": 39.0391610,
+  "lon": -94.3892403,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Ashley and Vicki Bernard"
+  }
+},
+{
+  "type": "node",
+  "id": 13681064231,
+  "lat": 39.0391613,
+  "lon": -94.3892577,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Jimmy Golden"
+  }
+},
+{
+  "type": "node",
+  "id": 13860672209,
+  "lat": 38.9420495,
+  "lon": -94.5837889,
+  "tags": {
+    "name": "The Boy Scout by Robert Tait McKenzie",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 13881189332,
+  "lat": 39.0900466,
+  "lon": -94.5676302,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Richard Thomas Coles",
+    "ref:hmdb": "200145",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13890156876,
+  "lat": 39.1110002,
+  "lon": -94.5687586,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "The Garrison Field House",
+    "ref:hmdb": "242814",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13908802958,
+  "lat": 39.1049984,
+  "lon": -94.5923332,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "The French and the Lewis & Clark Expedition",
+    "ref:hmdb": "86207",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13908834884,
+  "lat": 39.1050951,
+  "lon": -94.5914267,
+  "tags": {
+    "artist_name": "Stacey Sharpe",
+    "artwork_type": "sculpture",
+    "material": "steel",
+    "name": "Air Play",
+    "tourism": "artwork",
+    "website": "https://kcparks.org/places/air-play/"
+  }
+},
+{
+  "type": "node",
+  "id": 13908834888,
+  "lat": 39.1050428,
+  "lon": -94.5918227,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Lewis and Clark Memorial",
+    "ref:hmdb": "86117",
+    "website": "https://kcparks.org/places/lewis-and-clark-memorial/"
+  }
+},
+{
+  "type": "node",
+  "id": 13908834889,
+  "lat": 39.1051078,
+  "lon": -94.5920202,
+  "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "The French and the Lewis & Clark Expedition",
+    "ref:hmdb": "86207",
+    "support": "pole"
+  }
+},
+{
+  "type": "node",
+  "id": 13911053057,
+  "lat": 39.0788893,
+  "lon": -94.5990418,
+  "tags": {
+    "artwork_type": "installation",
+    "description": "Mounted DC-3 aircraft displayed above The Roasterie",
+    "name": "Betty",
+    "subject": "aircraft",
+    "tourism": "artwork",
+    "website": "https://theroasterie.com/pages/about-betty"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617032,
+  "lat": 39.0537046,
+  "lon": -94.5906340,
+  "tags": {
+    "artist_name": "Tom Beard",
+    "historic": "memorial",
+    "material": "bronze",
+    "memorial": "statue",
+    "name": "The Pioneers",
+    "website": "https://kcparks.org/places/pioneers/"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617033,
+  "lat": 39.0535259,
+  "lon": -94.5904942,
+  "tags": {
+    "description": "Map embedded in plaza showing historic California, Santa Fe, and Oregon Trails routes into the western territories of the United States",
+    "historic": "memorial",
+    "information": "board",
+    "material": "stone",
+    "name": "Three Trails West",
+    "ref:hmdb": "87320",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617050,
+  "lat": 39.0536496,
+  "lon": -94.5906145,
+  "tags": {
+    "historic": "memorial",
+    "hmdb:ref": "87330",
+    "memorial": "plaque",
+    "name": "Alexander Majors"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617051,
+  "lat": 39.0536546,
+  "lon": -94.5905980,
+  "tags": {
+    "historic": "memorial",
+    "hmdb:ref": "87333",
+    "memorial": "plaque",
+    "name": "John Calvin McCoy"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617052,
+  "lat": 39.0536621,
+  "lon": -94.5905826,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "James Bridger",
+    "ref:hmdb": "87334"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617102,
+  "lat": 39.0538957,
+  "lon": -94.5907439,
+  "tags": {
+    "historic": "memorial",
+    "hmdb:ref": "87329",
+    "memorial": "plaque",
+    "name": "West Port, Missouri"
+  }
+},
+{
+  "type": "node",
+  "id": 13915617103,
+  "lat": 39.0534593,
+  "lon": -94.5904411,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Pioneer Park"
+  }
+},
+{
+  "type": "node",
+  "id": 13925283677,
+  "lat": 39.0760497,
+  "lon": -94.5812308,
+  "tags": {
+    "historic": "memorial",
+    "memorial": "grave",
+    "name": "Alexander Majors"
+  }
+},
+{
+  "type": "node",
+  "id": 14007960740,
+  "lat": 39.1722123,
+  "lon": -94.4879233,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Snoopy",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 14013588394,
+  "lat": 39.1718417,
+  "lon": -94.4879040,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Snoopy",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 14024265373,
+  "lat": 39.2468488,
+  "lon": -94.4202673,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Benjamin Franklin Statue",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 14024265374,
+  "lat": 39.2445950,
+  "lon": -94.4170921,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "George Washington Statue",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 14066696686,
+  "lat": 39.2467681,
+  "lon": -94.4193907,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Mark Twain Statue",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "node",
+  "id": 14360575993,
+  "lat": 39.0176839,
+  "lon": -94.5213191,
+  "tags": {
+    "historic": "memorial",
+    "inscription": "Byram's Ford historic site",
+    "mapillary": "532830519574335",
+    "memorial": "plaque",
+    "name": "Byram's Ford",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Byram%27s_Ford"
+  }
+},
+{
+  "type": "node",
+  "id": 14368774116,
+  "lat": 39.0523502,
+  "lon": -94.3878066,
+  "tags": {
+    "artwork_type": "statue",
+    "name": "Saint Mark the Evangelist",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 157031911,
+  "center": {
+    "lat": 39.0772448,
+    "lon": -94.5895666
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "Pioneer Mother"
+  }
+},
+{
+  "type": "way",
+  "id": 168084898,
+  "center": {
+    "lat": 39.0638536,
+    "lon": -94.6150267
+  },
+  "tags": {
+    "built": "1923-1924",
+    "height": "10.5",
+    "historic": "memorial",
+    "name": "Rosedale World War I Memorial Arch",
+    "wikidata": "Q7368178",
+    "wikipedia": "en:Rosedale World War I Memorial Arch"
+  }
+},
+{
+  "type": "way",
+  "id": 195165351,
+  "center": {
+    "lat": 39.2911368,
+    "lon": -94.6720889
+  },
+  "tags": {
+    "addr:city": "Kansas City",
+    "addr:housenumber": "10900",
+    "addr:postcode": "64153",
+    "addr:state": "MO",
+    "addr:street": "North Pomona Avenue",
+    "building": "yes",
+    "name": "United Federation of Doll Clubs, Inc.",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 288033209,
+  "center": {
+    "lat": 39.0845301,
+    "lon": -94.5821214
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "George Washington Memorial"
+  }
+},
+{
+  "type": "way",
+  "id": 338427485,
+  "center": {
+    "lat": 39.1806366,
+    "lon": -94.5736136
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Veterans Monument"
+  }
+},
+{
+  "type": "way",
+  "id": 343600030,
+  "center": {
+    "lat": 39.1024145,
+    "lon": -94.5848379
+  },
+  "tags": {
+    "artwork_type": "mural",
+    "name": "Community Bookshelf",
+    "tourism": "artwork",
+    "website": "https://kclibrary.org/locations/central/parking"
+  }
+},
+{
+  "type": "way",
+  "id": 457097002,
+  "center": {
+    "lat": 38.9902497,
+    "lon": -94.5821667
+  },
+  "tags": {
+    "alt_name": "Waldo Water Tower",
+    "building": "yes",
+    "disused:man_made": "water_tower",
+    "height": "41",
+    "historic": "monument",
+    "material": "concrete",
+    "name": "Frank T. Riley Memorial",
+    "ref:nrhp": "77000810",
+    "wikidata": "Q7961591",
+    "wikipedia": "en:Waldo Water Tower (Kansas City, Missouri)"
+  }
+},
+{
+  "type": "way",
+  "id": 466820799,
+  "center": {
+    "lat": 39.0810660,
+    "lon": -94.5859530
+  },
+  "tags": {
+    "building": "yes",
+    "height": "66",
+    "historic": "monument",
+    "name": "Liberty Memorial",
+    "wikidata": "Q6303624",
+    "wikipedia": "en:National World War I Museum and Memorial"
+  }
+},
+{
+  "type": "way",
+  "id": 468778592,
+  "center": {
+    "lat": 38.9564651,
+    "lon": -94.6962956
+  },
+  "tags": {
+    "artist_name": "David Platter",
+    "artwork_type": "sculpture",
+    "name": "Embracing Heart",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 499897904,
+  "center": {
+    "lat": 39.0845975,
+    "lon": -94.5833513
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "Missouri Korean War Memorial",
+    "website": "https://mokoreanwarmemorial.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 506560752,
+  "center": {
+    "lat": 39.1135686,
+    "lon": -94.5456532
+  },
+  "tags": {
+    "building": "roof",
+    "historic": "monument",
+    "layer": "1",
+    "name": "The Colonnade"
+  }
+},
+{
+  "type": "way",
+  "id": 546195005,
+  "center": {
+    "lat": 39.0210770,
+    "lon": -94.6500332
+  },
+  "tags": {
+    "historic": "memorial",
+    "leisure": "park",
+    "name": "Pearl Harbor Park",
+    "wikidata": "Q49540666"
+  }
+},
+{
+  "type": "way",
+  "id": 587083043,
+  "center": {
+    "lat": 39.0809908,
+    "lon": -94.5859572
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "monument",
+    "layer": "1",
+    "name": "Liberty Memorial",
+    "name:fr": "Mémorial de la Liberté",
+    "not:brand:wikidata": "Q96781174"
+  }
+},
+{
+  "type": "way",
+  "id": 614152378,
+  "center": {
+    "lat": 39.0735288,
+    "lon": -94.5815955
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "yes",
+    "name": "McGee Family Mausoleum"
+  }
+},
+{
+  "type": "way",
+  "id": 614152379,
+  "center": {
+    "lat": 39.0735452,
+    "lon": -94.5814458
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "Gregg Family Mausoleum"
+  }
+},
+{
+  "type": "way",
+  "id": 844094886,
+  "center": {
+    "lat": 39.2199799,
+    "lon": -94.5713027
+  },
+  "tags": {
+    "historic": "memorial",
+    "name": "Teacher's Memorial"
+  }
+},
+{
+  "type": "way",
+  "id": 1153395447,
+  "center": {
+    "lat": 38.9848360,
+    "lon": -94.6715621
+  },
+  "tags": {
+    "historic": "monument",
+    "name": "Clock Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 1182389001,
+  "center": {
+    "lat": 39.0420300,
+    "lon": -94.6383038
+  },
+  "tags": {
+    "artist_name": "Various Artists",
+    "artwork_type": "mural",
+    "name": "Mural",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 1284236096,
+  "center": {
+    "lat": 39.0947698,
+    "lon": -94.5252769
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "mausoleum",
+    "name": "Jacob Loose Mausoleum",
+    "subject:wikidata": "Q65923750",
+    "subject:wikipedia": "en:Jacob Loose"
+  }
+},
+{
+  "type": "way",
+  "id": 1344623355,
+  "center": {
+    "lat": 39.1015023,
+    "lon": -94.5774819
+  },
+  "tags": {
+    "architect": "Frewen Architects",
+    "historic": "memorial",
+    "inscription": "Honoring dedicated public servants who have lost their lives in the line of duty",
+    "material": "granite",
+    "name": "City Employees' Memorial",
+    "start_date": "1998",
+    "website": "https://kcparks.org/places/city-employees-memorial/"
+  }
+},
+{
+  "type": "way",
+  "id": 1521844725,
+  "center": {
+    "lat": 39.2268764,
+    "lon": -94.7210659
+  },
+  "tags": {
+    "description": "A memorial for deceased pets in the center of a pet cemetary.",
+    "historic": "memorial",
+    "memorial": "garden",
+    "name": "Remembrance Garden"
+  }
+},
+{
+  "type": "way",
+  "id": 1521844726,
+  "center": {
+    "lat": 39.2265526,
+    "lon": -94.7231256
+  },
+  "tags": {
+    "description": "Where pet cremains are spread on the property of Trusted Journey Rolling Acres.",
+    "historic": "memorial",
+    "memorial": "garden",
+    "name": "Prairie View Garden"
+  }
+},
+{
+  "type": "way",
+  "id": 1583862190,
+  "center": {
+    "lat": 39.1491068,
+    "lon": -94.7882073
+  },
+  "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Korean-Vietnam War Memorial",
+    "source": "WyCo Lake Park Map"
+  }
+},
+{
+  "type": "relation",
+  "id": 12418340,
+  "center": {
+    "lat": 39.0033008,
+    "lon": -94.5168902
+  },
+  "tags": {
+    "covered": "colonnade",
+    "historic": "memorial",
+    "memorial": "memorial",
+    "name": "Thomas H. Swope Memorial",
+    "type": "multipolygon",
+    "website": "https://kcparks.org/places/swope-thomas-h-memorial/"
+  }
+}
+
+  ]
+}
